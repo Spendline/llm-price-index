@@ -1,0 +1,139 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { dirname, resolve } from 'node:path';
+
+import { generate } from '../scripts/generate.mjs';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const REPO_ROOT = resolve(__dirname, '..');
+const FIXTURE_PATH = resolve(__dirname, 'fixtures/sample-catalog.json');
+const PRICES_JSON_PATH = resolve(REPO_ROOT, 'data/prices.json');
+const PRICES_CSV_PATH = resolve(REPO_ROOT, 'data/prices.csv');
+
+const FIXTURE_DATA = JSON.parse(readFileSync(FIXTURE_PATH, 'utf8'));
+
+// Strings that only exist in the fixture's internal-commentary fields (rates[].note,
+// pricingNote). If these ever show up in generated output, an internal field leaked.
+const FIXTURE_SECRETS = [
+  'Internal commentary',
+  'internal/test paths',
+];
+
+test('generate() strips internal-only fields from the fixture', () => {
+  const { json, csv } = generate(FIXTURE_DATA);
+  const jsonText = JSON.stringify(json);
+
+  for (const secret of FIXTURE_SECRETS) {
+    assert.ok(!jsonText.includes(secret), `prices.json leaked internal text: "${secret}"`);
+    assert.ok(!csv.includes(secret), `prices.csv leaked internal text: "${secret}"`);
+  }
+
+  for (const model of json.models) {
+    for (const forbiddenKey of ['quality', 'speed', 'bestFor', 'rates', 'pricingNote', 'autoAdded', 'addedAt']) {
+      assert.ok(!(forbiddenKey in model), `public model record should not contain "${forbiddenKey}"`);
+    }
+  }
+});
+
+test('generate() is deterministic across repeated runs', () => {
+  const first = generate(FIXTURE_DATA);
+  const second = generate(FIXTURE_DATA);
+  assert.equal(JSON.stringify(first.json), JSON.stringify(second.json));
+  assert.equal(first.csv, second.csv);
+});
+
+test('generate() drops records with an empty id or empty display name', () => {
+  const { json, excludedCount } = generate(FIXTURE_DATA);
+  assert.equal(excludedCount, 1);
+  assert.ok(!json.models.some((m) => !m.id || !m.name));
+  assert.ok(!json.models.some((m) => m.provider === 'BrokenProvider'));
+});
+
+test('generate() sorts models by provider then id', () => {
+  const { json } = generate(FIXTURE_DATA);
+  const ids = json.models.map((m) => `${m.provider}/${m.id}`);
+  const sorted = [...ids].sort();
+  assert.deepEqual(ids, sorted);
+});
+
+test('generate() throws on a catalog with zero models instead of writing an empty index', () => {
+  assert.throws(() => generate({ last_updated: '2026-01-01', models: {} }));
+});
+
+test('generate() throws when last_updated is missing', () => {
+  assert.throws(() => generate({ models: { x: { provider: 'P', displayName: 'X', input: 1, output: 1, contextWindow: 1000 } } }));
+});
+
+test('CLI exits non-zero and writes nothing when the source file does not exist', () => {
+  assert.throws(() => {
+    execFileSync('node', [resolve(REPO_ROOT, 'scripts/generate.mjs'), '--source', resolve(__dirname, 'fixtures/does-not-exist.json')], {
+      stdio: 'pipe',
+    });
+  });
+});
+
+// --- The following tests validate the actual committed data/ output, per the repo's
+// acceptance criteria (valid, no secrets, sane prices, plausible row count). ---
+
+test('data/prices.json exists and parses', () => {
+  assert.ok(existsSync(PRICES_JSON_PATH), 'data/prices.json is missing — run scripts/generate.mjs');
+  const data = JSON.parse(readFileSync(PRICES_JSON_PATH, 'utf8'));
+  assert.ok(Array.isArray(data.models));
+  assert.ok(typeof data.source_last_updated === 'string' && data.source_last_updated.length > 0);
+  assert.equal(data.model_count, data.models.length);
+  assert.ok(!data.models.some((m) => !m.id || !m.name), 'a model with no id/name was published');
+});
+
+test('data/prices.csv has a consistent column count on every row', () => {
+  assert.ok(existsSync(PRICES_CSV_PATH), 'data/prices.csv is missing — run scripts/generate.mjs');
+  const text = readFileSync(PRICES_CSV_PATH, 'utf8');
+  const lines = text.trim().split('\n');
+  assert.ok(lines.length > 1, 'CSV has no data rows');
+  const headerCols = lines[0].split(',').length;
+  for (const line of lines.slice(1)) {
+    assert.equal(line.split(',').length, headerCols, `row has wrong column count: ${line}`);
+  }
+});
+
+test('data/prices.json row count is above the plausibility floor', () => {
+  const data = JSON.parse(readFileSync(PRICES_JSON_PATH, 'utf8'));
+  assert.ok(data.model_count >= 500, `expected at least 500 models, got ${data.model_count}`);
+});
+
+test('every model has a non-negative numeric input and output price', () => {
+  const data = JSON.parse(readFileSync(PRICES_JSON_PATH, 'utf8'));
+  for (const model of data.models) {
+    assert.equal(typeof model.input_usd_per_million_tokens, 'number', `${model.id}: input price is not a number`);
+    assert.equal(typeof model.output_usd_per_million_tokens, 'number', `${model.id}: output price is not a number`);
+    assert.ok(Number.isFinite(model.input_usd_per_million_tokens), `${model.id}: input price is not finite`);
+    assert.ok(Number.isFinite(model.output_usd_per_million_tokens), `${model.id}: output price is not finite`);
+    assert.ok(model.input_usd_per_million_tokens >= 0, `${model.id}: negative input price`);
+    assert.ok(model.output_usd_per_million_tokens >= 0, `${model.id}: negative output price`);
+  }
+});
+
+test('generated output contains no key-shaped secrets or internal hostnames', () => {
+  const jsonText = readFileSync(PRICES_JSON_PATH, 'utf8');
+  const csvText = readFileSync(PRICES_CSV_PATH, 'utf8');
+
+  const secretPatterns = [
+    /sk-[A-Za-z0-9_-]{16,}/, // OpenAI-style secret keys
+    /ac_[A-Za-z0-9_-]{12,}/, // internal Spendline API key prefix
+    /\b[0-9a-f]{32,}\b/i, // long hex strings (raw hashes/tokens)
+    /spendline/i,
+    /agentcost/i,
+    /\.internal\b/i,
+    /localhost/i,
+    /railway\.app/i,
+  ];
+
+  for (const text of [jsonText, csvText]) {
+    for (const pattern of secretPatterns) {
+      const match = text.match(pattern);
+      assert.equal(match, null, `found a key-shaped or internal string matching ${pattern}: ${match?.[0]}`);
+    }
+  }
+});

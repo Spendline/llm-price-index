@@ -1,0 +1,57 @@
+{
+  "last_updated": "2026-01-15",
+  "models": {
+    "example-large": {
+      "provider": "ExampleAI",
+      "displayName": "Example Large",
+      "apiModelId": "example-large-v1",
+      "input": 5,
+      "output": 15,
+      "rates": [
+        { "input": 5, "output": 15, "note": "Internal commentary that must never appear in public output" }
+      ],
+      "quality": 91,
+      "speed": 70,
+      "contextWindow": 128000,
+      "tier": "premium",
+      "bestFor": ["Reasoning", "Coding"]
+    },
+    "example-small": {
+      "provider": "ExampleAI",
+      "displayName": "Example Small",
+      "input": 0.15,
+      "output": 0.6,
+      "quality": 75,
+      "speed": 95,
+      "contextWindow": 32000,
+      "tier": "budget",
+      "bestFor": ["Fast tasks"]
+    },
+    "another-model": {
+      "provider": "AnotherProvider",
+      "displayName": "Another Model",
+      "apiModelId": "another-model-2026",
+      "input": 1,
+      "output": 3,
+      "pricingNote": "Internal-only caveat referencing internal/test paths that must never be published",
+      "quality": 82,
+      "speed": 88,
+      "contextWindow": 200000,
+      "tier": "standard",
+      "bestFor": ["Everyday work"]
+    },
+    "": {
+      "provider": "BrokenProvider",
+      "displayName": "",
+      "input": 0.1,
+      "output": 0,
+      "quality": 80,
+      "speed": 95,
+      "contextWindow": 40960,
+      "tier": "budget",
+      "bestFor": [],
+      "autoAdded": true
+    }
+  },
+  "aliases": {}
+}

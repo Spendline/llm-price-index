@@ -1,0 +1,1136 @@
+id,provider,name,api_model_id,input_usd_per_million_tokens,output_usd_per_million_tokens,context_window,tier
+ai21.j2-mid-v1,AI21 Labs,Ai21.J2 Mid V1,ai21.j2-mid-v1,12.5,12.5,8191,premium
+ai21.j2-ultra-v1,AI21 Labs,Ai21.J2 Ultra V1,ai21.j2-ultra-v1,18.8,18.8,8191,premium
+ai21.jamba-1-5-large-v1:0,AI21 Labs,Ai21.Jamba 1 5 Large V1:0,ai21.jamba-1-5-large-v1:0,2,8,256000,standard
+ai21.jamba-1-5-mini-v1:0,AI21 Labs,Ai21.Jamba 1 5 Mini V1:0,ai21.jamba-1-5-mini-v1:0,0.2,0.4,256000,budget
+ai21.jamba-instruct-v1:0,AI21 Labs,Ai21.Jamba Instruct V1:0,ai21.jamba-instruct-v1:0,0.5,0.7,70000,budget
+j2-light,AI21 Labs,J2 Light,j2-light,3,3,8192,standard
+j2-mid,AI21 Labs,J2 Mid,j2-mid,10,10,8192,premium
+j2-ultra,AI21 Labs,J2 Ultra,j2-ultra,15,15,8192,premium
+jamba-large-1.6,AI21 Labs,Jamba Large 1.6,jamba-large-1.6,2,8,256000,standard
+jamba-large-1.7,AI21 Labs,Jamba Large 1.7,jamba-large-1.7,2,8,256000,standard
+jamba-mini-1.6,AI21 Labs,Jamba Mini 1.6,jamba-mini-1.6,0.2,0.4,256000,budget
+jamba-mini-1.7,AI21 Labs,Jamba Mini 1.7,jamba-mini-1.7,0.2,0.4,256000,budget
+amazon.nova-pro-v1:0,AWS Bedrock,Amazon.Nova Pro V1:0,amazon.nova-pro-v1:0,0.8,3.2,300000,standard
+amazon.titan-text-express-v1,AWS Bedrock,Amazon.Titan Text Express V1,amazon.titan-text-express-v1,1.3,1.7,42000,budget
+amazon.titan-text-lite-v1,AWS Bedrock,Amazon.Titan Text Lite V1,amazon.titan-text-lite-v1,0.3,0.4,42000,budget
+amazon.titan-text-premier-v1:0,AWS Bedrock,Amazon.Titan Text Premier V1:0,amazon.titan-text-premier-v1:0,0.5,1.5,42000,budget
+anthropic.claude-3-7-sonnet-20250219-v1:0,AWS Bedrock,Anthropic.Claude 3 7 Sonnet 20250219 V1:0,anthropic.claude-3-7-sonnet-20250219-v1:0,3,15,200000,premium
+anthropic.claude-instant-v1,AWS Bedrock,Anthropic.Claude Instant V1,anthropic.claude-instant-v1,0.8,2.4,100000,budget
+anthropic.claude-v1,AWS Bedrock,Anthropic.Claude V1,anthropic.claude-v1,8,24,100000,premium
+anthropic.claude-v2:1,AWS Bedrock,Anthropic.Claude V2:1,anthropic.claude-v2:1,8,24,100000,premium
+deepseek.v3.2,AWS Bedrock,Deepseek.V3.2,deepseek.v3.2,0.74,2.22,163840,budget
+minimax.minimax-m2.1,AWS Bedrock,Minimax.Minimax M2.1,minimax.minimax-m2.1,0.36,1.44,196000,budget
+minimax.minimax-m2.5,AWS Bedrock,Minimax.Minimax M2.5,minimax.minimax-m2.5,0.36,1.44,1000000,budget
+mistral.mixtral-8x7b-instruct-v0:1,AWS Bedrock,Mistral.Mixtral 8x7b Instruct V0:1,mistral.mixtral-8x7b-instruct-v0:1,0.59,0.91,32000,budget
+moonshotai.kimi-k2-thinking,AWS Bedrock,Moonshotai.Kimi K2 Thinking,moonshotai.kimi-k2-thinking,0.73,3.03,262144,budget
+moonshotai.kimi-k2.5,AWS Bedrock,Moonshotai.Kimi K2.5,moonshotai.kimi-k2.5,0.72,3.6,262144,budget
+luminous-base,Aleph Alpha,Luminous Base,luminous-base,30,33,2048,premium
+luminous-base-control,Aleph Alpha,Luminous Base Control,luminous-base-control,37.5,41.25,2048,premium
+luminous-extended,Aleph Alpha,Luminous Extended,luminous-extended,45,49.5,2048,premium
+luminous-extended-control,Aleph Alpha,Luminous Extended Control,luminous-extended-control,56.25,61.875,2048,premium
+luminous-supreme,Aleph Alpha,Luminous Supreme,luminous-supreme,175,192.5,2048,premium
+luminous-supreme-control,Aleph Alpha,Luminous Supreme Control,luminous-supreme-control,218.75,240.625,2048,premium
+qwen-coder,Alibaba Qwen,Qwen Coder,qwen-coder,0.3,1.5,1000000,budget
+qwen-max,Alibaba Qwen,Qwen Max,qwen-max,1.6,6.4,30720,standard
+qwen-plus,Alibaba Qwen,Qwen Plus,qwen-plus,0.4,1.2,129024,budget
+qwen-plus-2025-01-25,Alibaba Qwen,Qwen Plus 2025 01 25,qwen-plus-2025-01-25,0.4,1.2,129024,budget
+qwen-plus-2025-04-28,Alibaba Qwen,Qwen Plus 2025 04 28,qwen-plus-2025-04-28,0.4,1.2,129024,budget
+qwen-plus-2025-07-14,Alibaba Qwen,Qwen Plus 2025 07 14,qwen-plus-2025-07-14,0.4,1.2,129024,budget
+qwen-turbo,Alibaba Qwen,Qwen Turbo,qwen-turbo,0.05,0.2,129024,budget
+qwen-turbo-2024-11-01,Alibaba Qwen,Qwen Turbo 2024 11 01,qwen-turbo-2024-11-01,0.05,0.2,1000000,budget
+qwen-turbo-2025-04-28,Alibaba Qwen,Qwen Turbo 2025 04 28,qwen-turbo-2025-04-28,0.05,0.2,1000000,budget
+qwen-turbo-latest,Alibaba Qwen,Qwen Turbo Latest,qwen-turbo-latest,0.05,0.2,1000000,budget
+qwen.qwen3-235b-a22b-2507-v1:0,Alibaba Qwen,Qwen.Qwen3 235b A22b 2507 V1:0,qwen.qwen3-235b-a22b-2507-v1:0,0.22,0.88,262144,budget
+qwen.qwen3-32b-v1:0,Alibaba Qwen,Qwen.Qwen3 32b V1:0,qwen.qwen3-32b-v1:0,0.15,0.6,131072,budget
+qwen.qwen3-coder-30b-a3b-v1:0,Alibaba Qwen,Qwen.Qwen3 Coder 30b A3b V1:0,qwen.qwen3-coder-30b-a3b-v1:0,0.15,0.6,262144,budget
+qwen.qwen3-coder-480b-a35b-v1:0,Alibaba Qwen,Qwen.Qwen3 Coder 480b A35b V1:0,qwen.qwen3-coder-480b-a35b-v1:0,0.22,1.8,262000,budget
+qwen.qwen3-coder-next,Alibaba Qwen,Qwen.Qwen3 Coder Next,qwen.qwen3-coder-next,0.6,1.44,262144,budget
+qwen.qwen3-next-80b-a3b,Alibaba Qwen,Qwen.Qwen3 Next 80b A3b,qwen.qwen3-next-80b-a3b,0.15,1.2,128000,budget
+qwen.qwen3-vl-235b-a22b,Alibaba Qwen,Qwen.Qwen3 Vl 235b A22b,qwen.qwen3-vl-235b-a22b,0.53,2.66,128000,budget
+qwen3-vl-32b-thinking,Alibaba Qwen,Qwen3 Vl 32b Thinking,qwen3-vl-32b-thinking,0.16,2.87,131072,budget
+qwq-plus,Alibaba Qwen,Qwq Plus,qwq-plus,0.8,2.4,98304,budget
+amazon.nova-2-lite-v1:0,Amazon,Amazon.Nova 2 Lite V1:0,amazon.nova-2-lite-v1:0,0.3,2.5,1000000,budget
+amazon.nova-2-pro-preview-20251202-v1:0,Amazon,Amazon.Nova 2 Pro Preview 20251202 V1:0,amazon.nova-2-pro-preview-20251202-v1:0,2.188,17.5,1000000,standard
+amazon.nova-lite-v1:0,Amazon,Amazon.Nova Lite V1:0,amazon.nova-lite-v1:0,0.06,0.24,300000,budget
+amazon.nova-micro-v1:0,Amazon,Amazon.Nova Micro V1:0,amazon.nova-micro-v1:0,0.035,0.14,128000,budget
+apac.amazon.nova-2-lite-v1:0,Amazon,Apac.Amazon.Nova 2 Lite V1:0,apac.amazon.nova-2-lite-v1:0,0.33,2.75,1000000,budget
+apac.amazon.nova-2-pro-preview-20251202-v1:0,Amazon,Apac.Amazon.Nova 2 Pro Preview 20251202 V1:0,apac.amazon.nova-2-pro-preview-20251202-v1:0,2.188,17.5,1000000,standard
+apac.amazon.nova-lite-v1:0,Amazon,Apac.Amazon.Nova Lite V1:0,apac.amazon.nova-lite-v1:0,0.063,0.252,300000,budget
+apac.amazon.nova-micro-v1:0,Amazon,Apac.Amazon.Nova Micro V1:0,apac.amazon.nova-micro-v1:0,0.037,0.148,128000,budget
+apac.amazon.nova-pro-v1:0,Amazon,Apac.Amazon.Nova Pro V1:0,apac.amazon.nova-pro-v1:0,0.84,3.36,300000,standard
+eu.amazon.nova-2-lite-v1:0,Amazon,Eu.Amazon.Nova 2 Lite V1:0,eu.amazon.nova-2-lite-v1:0,0.33,2.75,1000000,budget
+eu.amazon.nova-2-pro-preview-20251202-v1:0,Amazon,Eu.Amazon.Nova 2 Pro Preview 20251202 V1:0,eu.amazon.nova-2-pro-preview-20251202-v1:0,2.188,17.5,1000000,standard
+eu.amazon.nova-lite-v1:0,Amazon,Eu.Amazon.Nova Lite V1:0,eu.amazon.nova-lite-v1:0,0.078,0.312,300000,budget
+eu.amazon.nova-micro-v1:0,Amazon,Eu.Amazon.Nova Micro V1:0,eu.amazon.nova-micro-v1:0,0.046,0.184,128000,budget
+eu.amazon.nova-pro-v1:0,Amazon,Eu.Amazon.Nova Pro V1:0,eu.amazon.nova-pro-v1:0,1.05,4.2,300000,standard
+nova-lite-v1,Amazon,Nova Lite V1,nova-lite-v1,0.06,0.24,300000,budget
+nova-micro-v1,Amazon,Nova Micro V1,nova-micro-v1,0.035,0.14,128000,budget
+nova-premier-v1,Amazon,Nova Premier V1,nova-premier-v1,2.5,12.5,1000000,standard
+nova-pro-v1,Amazon,Nova Pro V1,nova-pro-v1,0.8,3.2,300000,standard
+us.amazon.nova-2-lite-v1:0,Amazon,Us.Amazon.Nova 2 Lite V1:0,us.amazon.nova-2-lite-v1:0,0.33,2.75,1000000,budget
+us.amazon.nova-2-pro-preview-20251202-v1:0,Amazon,Us.Amazon.Nova 2 Pro Preview 20251202 V1:0,us.amazon.nova-2-pro-preview-20251202-v1:0,2.188,17.5,1000000,standard
+us.amazon.nova-lite-v1:0,Amazon,Us.Amazon.Nova Lite V1:0,us.amazon.nova-lite-v1:0,0.06,0.24,300000,budget
+us.amazon.nova-micro-v1:0,Amazon,Us.Amazon.Nova Micro V1:0,us.amazon.nova-micro-v1:0,0.035,0.14,128000,budget
+us.amazon.nova-premier-v1:0,Amazon,Us.Amazon.Nova Premier V1:0,us.amazon.nova-premier-v1:0,2.5,12.5,1000000,standard
+us.amazon.nova-pro-v1:0,Amazon,Us.Amazon.Nova Pro V1:0,us.amazon.nova-pro-v1:0,0.8,3.2,300000,standard
+anthropic.claude-3-7-sonnet-20240620-v1:0,Anthropic,Anthropic.Claude 3 7 Sonnet 20240620 V1:0,anthropic.claude-3-7-sonnet-20240620-v1:0,3.6,18,200000,premium
+claude-3-5-sonnet-20241022,Anthropic,Claude 3.5 Sonnet,claude-3-5-sonnet-20241022,3,15,200000,premium
+claude-3-7-sonnet-20250219,Anthropic,Claude 3 7 Sonnet 20250219,claude-3-7-sonnet-20250219,3,15,200000,standard
+claude-3-haiku-20240307,Anthropic,Claude 3 Haiku,claude-3-haiku-20240307,0.25,1.25,200000,budget
+claude-3-opus-20240229,Anthropic,Claude 3 Opus,claude-3-opus-20240229,15,75,200000,premium
+claude-3-sonnet-20240229,Anthropic,Claude 3 Sonnet,claude-3-sonnet-20240229,3,15,200000,standard
+claude-3.5-sonnet,Anthropic,Anthropic: Claude 3.5 Sonnet,claude-3.5-sonnet,3,15,200000,premium
+claude-3.7-sonnet,Anthropic,Anthropic: Claude 3.7 Sonnet,claude-3.7-sonnet,3,15,200000,standard
+claude-4-opus,Anthropic,Claude 4 Opus,claude-opus-4-20250514,16.5,82.5,200000,premium
+claude-4-sonnet,Anthropic,Claude 4 Sonnet,claude-sonnet-4-20250514,3.3,16.5,200000,premium
+claude-4.6-opus,Anthropic,Claude 4.6 Opus,claude-opus-4-6,15,75,200000,premium
+claude-haiku-4-5,Anthropic,Claude 4.5 Haiku,claude-haiku-4-5,1,5,200000,budget
+claude-opus-4,Anthropic,Anthropic: Claude Opus 4,claude-opus-4,15,75,200000,premium
+claude-opus-4-8,Anthropic,Claude Opus 4.8,claude-opus-4-8,5,25,1000000,premium
+claude-opus-4.1,Anthropic,Anthropic: Claude Opus 4.1,claude-opus-4.1,15,75,200000,premium
+claude-opus-4.5,Anthropic,Anthropic: Claude Opus 4.5,claude-opus-4.5,5,25,200000,premium
+claude-opus-4.6,Anthropic,Anthropic: Claude Opus 4.6,claude-opus-4.6,5,25,1000000,premium
+claude-sonnet-4,Anthropic,Anthropic: Claude Sonnet 4,claude-sonnet-4,3,15,1000000,standard
+claude-sonnet-4.5,Anthropic,Anthropic: Claude Sonnet 4.5,claude-sonnet-4.5,3,15,1000000,standard
+claude-sonnet-4.6,Anthropic,Anthropic: Claude Sonnet 4.6,claude-sonnet-4.6,3,15,1000000,standard
+claude-sonnet-5,Anthropic,Claude Sonnet 5,claude-sonnet-5,2,10,1000000,premium
+eu.anthropic.claude-3-7-sonnet-20250219-v1:0,Anthropic,Eu.Anthropic.Claude 3 7 Sonnet 20250219 V1:0,eu.anthropic.claude-3-7-sonnet-20250219-v1:0,3,15,200000,standard
+us.anthropic.claude-3-7-sonnet-20250219-v1:0,Anthropic,Us.Anthropic.Claude 3 7 Sonnet 20250219 V1:0,us.anthropic.claude-3-7-sonnet-20250219-v1:0,3,15,200000,standard
+CodeLlama-34b-Instruct-hf,Anyscale,CodeLlama 34b Instruct Hf,CodeLlama-34b-Instruct-hf,1,1,4096,budget
+CodeLlama-70b-Instruct-hf,Anyscale,CodeLlama 70b Instruct Hf,CodeLlama-70b-Instruct-hf,1,1,4096,budget
+Llama-2-13b-chat-hf,Anyscale,Llama 2 13b Chat Hf,Llama-2-13b-chat-hf,0.25,0.25,4096,budget
+Llama-2-70b-chat-hf,Anyscale,Llama 2 70b Chat Hf,Llama-2-70b-chat-hf,1,1,4096,budget
+Llama-2-7b-chat-hf,Anyscale,Llama 2 7b Chat Hf,Llama-2-7b-chat-hf,0.15,0.15,4096,budget
+Mistral-7B-Instruct-v0.1,Anyscale,Mistral 7B Instruct V0.1,Mistral-7B-Instruct-v0.1,0.15,0.15,16384,budget
+Mixtral-8x22B-Instruct-v0.1,Anyscale,Mixtral 8x22B Instruct V0.1,Mixtral-8x22B-Instruct-v0.1,0.9,0.9,65536,budget
+Llama-3.2-90B-Vision-Instruct,Azure,Llama 3.2 90B Vision Instruct,Llama-3.2-90B-Vision-Instruct,2.04,2.04,128000,standard
+MAI-DS-R1,Azure,MAI DS R1,MAI-DS-R1,1.35,5.4,128000,standard
+Phi-3-medium-128k-instruct,Azure,Phi 3 Medium 128k Instruct,Phi-3-medium-128k-instruct,0.17,0.68,128000,budget
+Phi-3-medium-4k-instruct,Azure,Phi 3 Medium 4k Instruct,Phi-3-medium-4k-instruct,0.17,0.68,4096,budget
+Phi-3-mini-128k-instruct,Azure,Phi 3 Mini 128k Instruct,Phi-3-mini-128k-instruct,0.13,0.52,128000,budget
+Phi-3-mini-4k-instruct,Azure,Phi 3 Mini 4k Instruct,Phi-3-mini-4k-instruct,0.13,0.52,4096,budget
+Phi-3-small-128k-instruct,Azure,Phi 3 Small 128k Instruct,Phi-3-small-128k-instruct,0.15,0.6,128000,budget
+Phi-3-small-8k-instruct,Azure,Phi 3 Small 8k Instruct,Phi-3-small-8k-instruct,0.15,0.6,8192,budget
+Phi-3.5-MoE-instruct,Azure,Phi 3.5 MoE Instruct,Phi-3.5-MoE-instruct,0.16,0.64,128000,budget
+Phi-3.5-mini-instruct,Azure,Phi 3.5 Mini Instruct,Phi-3.5-mini-instruct,0.13,0.52,128000,budget
+Phi-3.5-vision-instruct,Azure,Phi 3.5 Vision Instruct,Phi-3.5-vision-instruct,0.13,0.52,128000,budget
+Phi-4,Azure,Phi 4,Phi-4,0.125,0.5,16384,budget
+Phi-4-mini-reasoning,Azure,Phi 4 Mini Reasoning,Phi-4-mini-reasoning,0.08,0.32,131072,budget
+Phi-4-multimodal-instruct,Azure,Phi 4 Multimodal Instruct,Phi-4-multimodal-instruct,0.08,0.32,131072,budget
+Phi-4-reasoning,Azure,Phi 4 Reasoning,Phi-4-reasoning,0.125,0.5,32768,budget
+ada,Azure,Ada,ada,0.1,0,8191,budget
+codex-mini,Azure,Codex Mini,codex-mini,1.5,6,200000,standard
+computer-use-preview,Azure,Computer Use Preview,computer-use-preview,3,12,8192,standard
+gpt-35-turbo,Azure,GPT 35 Turbo,gpt-35-turbo,0.5,1.5,4097,budget
+gpt-35-turbo-0125,Azure,GPT 35 Turbo 0125,gpt-35-turbo-0125,0.5,1.5,16384,budget
+gpt-35-turbo-0301,Azure,GPT 35 Turbo 0301,gpt-35-turbo-0301,0.2,2,4097,budget
+gpt-35-turbo-0613,Azure,GPT 35 Turbo 0613,gpt-35-turbo-0613,1.5,2,4097,budget
+gpt-35-turbo-1106,Azure,GPT 35 Turbo 1106,gpt-35-turbo-1106,1,2,16384,budget
+gpt-35-turbo-16k,Azure,GPT 35 Turbo 16k,gpt-35-turbo-16k,3,4,16385,standard
+gpt-35-turbo-16k-0613,Azure,GPT 35 Turbo 16k 0613,gpt-35-turbo-16k-0613,3,4,16385,standard
+gpt-35-turbo-instruct,Azure,GPT 35 Turbo Instruct,gpt-35-turbo-instruct,1.5,2,4097,budget
+gpt-35-turbo-instruct-0914,Azure,GPT 35 Turbo Instruct 0914,gpt-35-turbo-instruct-0914,1.5,2,4097,budget
+gpt-5.1-chat-2025-11-13,Azure,GPT 5.1 Chat 2025 11 13,gpt-5.1-chat-2025-11-13,1.25,10,128000,standard
+gpt-5.1-codex-2025-11-13,Azure,GPT 5.1 Codex 2025 11 13,gpt-5.1-codex-2025-11-13,1.25,10,272000,standard
+gpt-5.1-codex-mini-2025-11-13,Azure,GPT 5.1 Codex Mini 2025 11 13,gpt-5.1-codex-mini-2025-11-13,0.25,2,272000,budget
+gpt-5.3-chat,Azure,GPT 5.3 Chat,gpt-5.3-chat,1.75,14,128000,standard
+jais-30b-chat,Azure,Jais 30b Chat,jais-30b-chat,3200,9710,8192,premium
+jamba-instruct,Azure,Jamba Instruct,jamba-instruct,0.5,0.7,70000,budget
+model_router,Azure,Model_router,model_router,0.14,0,128000,budget
+llama3.1-70b,Cerebras,Llama3.1 70b,llama3.1-70b,0.6,0.6,128000,budget
+llama3.1-8b,Cerebras,Llama3.1 8b,llama3.1-8b,0.1,0.1,128000,budget
+zai-glm-4.6,Cerebras,Zai Glm 4.6,zai-glm-4.6,2.25,2.75,128000,standard
+zai-glm-4.7,Cerebras,Zai Glm 4.7,zai-glm-4.7,2.25,2.75,128000,standard
+codellama-7b-instruct-awq,Cloudflare,Codellama 7b Instruct Awq,codellama-7b-instruct-awq,1.923,1.923,4096,budget
+llama-2-7b-chat-fp16,Cloudflare,Llama 2 7b Chat Fp16,llama-2-7b-chat-fp16,1.923,1.923,3072,budget
+llama-2-7b-chat-int8,Cloudflare,Llama 2 7b Chat Int8,llama-2-7b-chat-int8,1.923,1.923,2048,budget
+mistral-7b-instruct-v0.1,Cloudflare,Mistral 7b Instruct V0.1,mistral-7b-instruct-v0.1,1.923,1.923,8192,budget
+cohere.command-light-text-v14,Cohere,Cohere.Command Light Text V14,cohere.command-light-text-v14,0.3,0.6,4096,budget
+cohere.command-r-plus-v1:0,Cohere,Cohere.Command R Plus V1:0,cohere.command-r-plus-v1:0,3,15,128000,standard
+cohere.command-r-v1:0,Cohere,Cohere.Command R V1:0,cohere.command-r-v1:0,0.5,1.5,128000,budget
+cohere.command-text-v14,Cohere,Cohere.Command Text V14,cohere.command-text-v14,1.5,2,4096,budget
+command-a-03-2025,Cohere,Command A 03 2025,command-a-03-2025,2.5,10,256000,standard
+command-light,Cohere,Command Light,command-light,0.3,0.6,4096,budget
+command-nightly,Cohere,Command Nightly,command-nightly,1,2,4096,budget
+command-r-08-2024,Cohere,Command R 08 2024,command-r-08-2024,0.15,0.6,128000,budget
+command-r-plus-08-2024,Cohere,Command R Plus 08 2024,command-r-plus-08-2024,2.5,10,128000,standard
+command-r7b-12-2024,Cohere,Command R7b 12 2024,command-r7b-12-2024,0.15,0.038,128000,budget
+databricks-claude-3-7-sonnet,Databricks,Databricks Claude 3 7 Sonnet,databricks-claude-3-7-sonnet,3,15,200000,standard
+databricks-gemini-2-5-flash,Databricks,Databricks Gemini 2 5 Flash,databricks-gemini-2-5-flash,0.3,2.5,1048576,budget
+databricks-gemini-2-5-pro,Databricks,Databricks Gemini 2 5 Pro,databricks-gemini-2-5-pro,1.25,10,1048576,standard
+databricks-gemma-3-12b,Databricks,Databricks Gemma 3 12b,databricks-gemma-3-12b,0.15,0.5,128000,budget
+databricks-gpt-5,Databricks,Databricks GPT 5,databricks-gpt-5,1.25,10,272000,standard
+databricks-gpt-5-1,Databricks,Databricks GPT 5 1,databricks-gpt-5-1,1.25,10,272000,standard
+databricks-gpt-5-nano,Databricks,Databricks GPT 5 Nano,databricks-gpt-5-nano,0.05,0.4,272000,budget
+databricks-gpt-oss-120b,Databricks,Databricks GPT Oss 120b,databricks-gpt-oss-120b,0.15,0.6,131072,budget
+databricks-gpt-oss-20b,Databricks,Databricks GPT Oss 20b,databricks-gpt-oss-20b,0.07,0.3,131072,budget
+databricks-gte-large-en,Databricks,Databricks Gte Large En,databricks-gte-large-en,0.13,0,8192,budget
+databricks-llama-2-70b-chat,Databricks,Databricks Llama 2 70b Chat,databricks-llama-2-70b-chat,0.5,1.5,4096,budget
+databricks-llama-4-maverick,Databricks,Databricks Llama 4 Maverick,databricks-llama-4-maverick,0.5,1.5,128000,budget
+databricks-meta-llama-3-1-405b-instruct,Databricks,Databricks Meta Llama 3 1 405b Instruct,databricks-meta-llama-3-1-405b-instruct,5,15,128000,premium
+databricks-meta-llama-3-1-8b-instruct,Databricks,Databricks Meta Llama 3 1 8b Instruct,databricks-meta-llama-3-1-8b-instruct,0.15,0.45,200000,budget
+databricks-meta-llama-3-3-70b-instruct,Databricks,Databricks Meta Llama 3 3 70b Instruct,databricks-meta-llama-3-3-70b-instruct,0.5,1.5,128000,budget
+databricks-meta-llama-3-70b-instruct,Databricks,Databricks Meta Llama 3 70b Instruct,databricks-meta-llama-3-70b-instruct,1,3,128000,standard
+databricks-mixtral-8x7b-instruct,Databricks,Databricks Mixtral 8x7b Instruct,databricks-mixtral-8x7b-instruct,0.5,1,4096,budget
+databricks-mpt-30b-instruct,Databricks,Databricks Mpt 30b Instruct,databricks-mpt-30b-instruct,1,1,8192,budget
+databricks-mpt-7b-instruct,Databricks,Databricks Mpt 7b Instruct,databricks-mpt-7b-instruct,0.5,0,8192,budget
+DeepSeek-R1-0528-Turbo,DeepInfra,DeepSeek R1 0528 Turbo,DeepSeek-R1-0528-Turbo,1,3,32768,standard
+DeepSeek-R1-Turbo,DeepInfra,DeepSeek R1 Turbo,DeepSeek-R1-Turbo,1,3,40960,standard
+Hermes-3-Llama-3.1-405B,DeepInfra,Hermes 3 Llama 3.1 405B,Hermes-3-Llama-3.1-405B,1,1,131072,budget
+L3-8B-Lunaris-v1-Turbo,DeepInfra,L3 8B Lunaris V1 Turbo,L3-8B-Lunaris-v1-Turbo,0.04,0.05,8192,budget
+L3.1-70B-Euryale-v2.2,DeepInfra,L3.1 70B Euryale V2.2,L3.1-70B-Euryale-v2.2,0.65,0.75,131072,budget
+L3.3-70B-Euryale-v2.3,DeepInfra,L3.3 70B Euryale V2.3,L3.3-70B-Euryale-v2.3,0.65,0.75,131072,budget
+Llama-3.1-Nemotron-70B-Instruct,DeepInfra,Llama 3.1 Nemotron 70B Instruct,Llama-3.1-Nemotron-70B-Instruct,0.6,0.6,131072,budget
+Llama-3.2-11B-Vision-Instruct,DeepInfra,Llama 3.2 11B Vision Instruct,Llama-3.2-11B-Vision-Instruct,0.37,0.37,131072,budget
+Llama-3.3-Nemotron-Super-49B-v1.5,DeepInfra,Llama 3.3 Nemotron Super 49B V1.5,Llama-3.3-Nemotron-Super-49B-v1.5,0.1,0.4,131072,budget
+Meta-Llama-3-8B-Instruct,DeepInfra,Meta Llama 3 8B Instruct,Meta-Llama-3-8B-Instruct,0.15,0.15,8192,budget
+Mistral-Small-24B-Instruct-2501,DeepInfra,Mistral Small 24B Instruct 2501,Mistral-Small-24B-Instruct-2501,0.05,0.08,32768,budget
+MythoMax-L2-13b,DeepInfra,MythoMax L2 13b,MythoMax-L2-13b,0.08,0.09,4096,budget
+NVIDIA-Nemotron-Nano-9B-v2,DeepInfra,NVIDIA Nemotron Nano 9B V2,NVIDIA-Nemotron-Nano-9B-v2,0.04,0.16,131072,budget
+Qwen2.5-7B-Instruct,DeepInfra,Qwen2.5 7B Instruct,Qwen2.5-7B-Instruct,0.04,0.1,32768,budget
+Qwen2.5-VL-32B-Instruct,DeepInfra,Qwen2.5 VL 32B Instruct,Qwen2.5-VL-32B-Instruct,0.2,0.6,128000,budget
+Qwen3-14B,DeepInfra,Qwen3 14B,Qwen3-14B,0.06,0.24,40960,budget
+Qwen3-30B-A3B,DeepInfra,Qwen3 30B A3B,Qwen3-30B-A3B,0.08,0.29,40960,budget
+Qwen3-Coder-480B-A35B-Instruct-Turbo,DeepInfra,Qwen3 Coder 480B A35B Instruct Turbo,Qwen3-Coder-480B-A35B-Instruct-Turbo,0.29,1.2,262144,budget
+WizardLM-2-8x22B,DeepInfra,WizardLM 2 8x22B,WizardLM-2-8x22B,0.48,0.48,65536,budget
+claude-3-7-sonnet-latest,DeepInfra,Claude 3 7 Sonnet Latest,claude-3-7-sonnet-latest,3.3,16.5,200000,standard
+olmOCR-7B-0725-FP8,DeepInfra,OlmOCR 7B 0725 FP8,olmOCR-7B-0725-FP8,0.27,1.5,16384,budget
+phi-4,DeepInfra,Phi 4,phi-4,0.07,0.14,16384,budget
+deepseek-chat,DeepSeek,DeepSeek: DeepSeek V3,deepseek-chat,0.28,0.42,163840,budget
+deepseek-chat-v3-0324,DeepSeek,DeepSeek: DeepSeek V3 0324,deepseek-chat-v3-0324,0.14,0.28,163840,budget
+deepseek-chat-v3.1,DeepSeek,DeepSeek: DeepSeek V3.1,deepseek-chat-v3.1,0.2,0.8,32768,budget
+deepseek-coder,DeepSeek,Deepseek Coder,deepseek-coder,0.14,0.28,128000,budget
+deepseek-r1,DeepSeek,DeepSeek: R1,deepseek-r1,1.35,5.4,64000,budget
+deepseek-r1-0528,DeepSeek,DeepSeek: R1 0528,deepseek-r1-0528,3,8,163840,budget
+deepseek-r1-distill-llama-70b,DeepSeek,DeepSeek: R1 Distill Llama 70B,deepseek-r1-distill-llama-70b,0.99,0.99,131072,budget
+deepseek-r1-distill-qwen-32b,DeepSeek,DeepSeek: R1 Distill Qwen 32B,deepseek-r1-distill-qwen-32b,0.9,0.9,32768,budget
+deepseek-reasoner,DeepSeek,Deepseek Reasoner,deepseek-reasoner,0.28,0.42,131072,budget
+deepseek-v3.1-terminus,DeepSeek,DeepSeek: DeepSeek V3.1 Terminus,deepseek-v3.1-terminus,0.27,1,163840,budget
+deepseek-v3.2,DeepSeek,DeepSeek: DeepSeek V3.2,deepseek-v3.2,0.58,1.68,163840,budget
+deepseek-v3.2-exp,DeepSeek,DeepSeek: DeepSeek V3.2 Exp,deepseek-v3.2-exp,0.2,0.4,163840,budget
+deepseek-v3.2-speciale,DeepSeek,DeepSeek: DeepSeek V3.2 Speciale,deepseek-v3.2-speciale,0.58,1.68,163840,budget
+UAE-Large-V1,Fireworks AI,UAE Large V1,UAE-Large-V1,0.016,0,512,budget
+chronos-hermes-13b-v2,Fireworks AI,Chronos Hermes 13b V2,chronos-hermes-13b-v2,0.2,0.2,4096,budget
+code-llama-13b,Fireworks AI,Code Llama 13b,code-llama-13b,0.2,0.2,16384,budget
+code-llama-13b-instruct,Fireworks AI,Code Llama 13b Instruct,code-llama-13b-instruct,0.2,0.2,16384,budget
+code-llama-13b-python,Fireworks AI,Code Llama 13b Python,code-llama-13b-python,0.2,0.2,16384,budget
+code-llama-34b,Fireworks AI,Code Llama 34b,code-llama-34b,0.9,0.9,16384,budget
+code-llama-34b-instruct,Fireworks AI,Code Llama 34b Instruct,code-llama-34b-instruct,0.9,0.9,16384,budget
+code-llama-34b-python,Fireworks AI,Code Llama 34b Python,code-llama-34b-python,0.9,0.9,16384,budget
+code-llama-70b,Fireworks AI,Code Llama 70b,code-llama-70b,0.9,0.9,4096,budget
+code-llama-70b-instruct,Fireworks AI,Code Llama 70b Instruct,code-llama-70b-instruct,0.9,0.9,4096,budget
+code-llama-70b-python,Fireworks AI,Code Llama 70b Python,code-llama-70b-python,0.9,0.9,4096,budget
+code-llama-7b,Fireworks AI,Code Llama 7b,code-llama-7b,0.2,0.2,16384,budget
+code-llama-7b-instruct,Fireworks AI,Code Llama 7b Instruct,code-llama-7b-instruct,0.2,0.2,16384,budget
+code-llama-7b-python,Fireworks AI,Code Llama 7b Python,code-llama-7b-python,0.2,0.2,16384,budget
+code-qwen-1p5-7b,Fireworks AI,Code Qwen 1p5 7b,code-qwen-1p5-7b,0.2,0.2,65536,budget
+codegemma-2b,Fireworks AI,Codegemma 2b,codegemma-2b,0.1,0.1,8192,budget
+codegemma-7b,Fireworks AI,Codegemma 7b,codegemma-7b,0.2,0.2,8192,budget
+cogito-671b-v2-p1,Fireworks AI,Cogito 671b V2 P1,cogito-671b-v2-p1,1.2,1.2,163840,budget
+cogito-v1-preview-llama-3b,Fireworks AI,Cogito V1 Preview Llama 3b,cogito-v1-preview-llama-3b,0.1,0.1,131072,budget
+cogito-v1-preview-llama-70b,Fireworks AI,Cogito V1 Preview Llama 70b,cogito-v1-preview-llama-70b,0.9,0.9,131072,budget
+cogito-v1-preview-llama-8b,Fireworks AI,Cogito V1 Preview Llama 8b,cogito-v1-preview-llama-8b,0.2,0.2,131072,budget
+cogito-v1-preview-qwen-14b,Fireworks AI,Cogito V1 Preview Qwen 14b,cogito-v1-preview-qwen-14b,0.2,0.2,131072,budget
+cogito-v1-preview-qwen-32b,Fireworks AI,Cogito V1 Preview Qwen 32b,cogito-v1-preview-qwen-32b,0.9,0.9,131072,budget
+dbrx-instruct,Fireworks AI,Dbrx Instruct,dbrx-instruct,1.2,1.2,32768,budget
+deepseek-coder-1b-base,Fireworks AI,Deepseek Coder 1b Base,deepseek-coder-1b-base,0.1,0.1,16384,budget
+deepseek-coder-33b-instruct,Fireworks AI,Deepseek Coder 33b Instruct,deepseek-coder-33b-instruct,0.9,0.9,16384,budget
+deepseek-coder-7b-base,Fireworks AI,Deepseek Coder 7b Base,deepseek-coder-7b-base,0.2,0.2,4096,budget
+deepseek-coder-7b-base-v1p5,Fireworks AI,Deepseek Coder 7b Base V1p5,deepseek-coder-7b-base-v1p5,0.2,0.2,4096,budget
+deepseek-coder-7b-instruct-v1p5,Fireworks AI,Deepseek Coder 7b Instruct V1p5,deepseek-coder-7b-instruct-v1p5,0.2,0.2,4096,budget
+deepseek-coder-v2-instruct,Fireworks AI,Deepseek Coder V2 Instruct,deepseek-coder-v2-instruct,1.2,1.2,65536,budget
+deepseek-coder-v2-lite-base,Fireworks AI,Deepseek Coder V2 Lite Base,deepseek-coder-v2-lite-base,0.5,0.5,163840,budget
+deepseek-coder-v2-lite-instruct,Fireworks AI,Deepseek Coder V2 Lite Instruct,deepseek-coder-v2-lite-instruct,0.5,0.5,163840,budget
+deepseek-prover-v2,Fireworks AI,Deepseek Prover V2,deepseek-prover-v2,1.2,1.2,163840,budget
+deepseek-r1-0528-distill-qwen3-8b,Fireworks AI,Deepseek R1 0528 Distill Qwen3 8b,deepseek-r1-0528-distill-qwen3-8b,0.2,0.2,131072,budget
+deepseek-r1-basic,Fireworks AI,Deepseek R1 Basic,deepseek-r1-basic,0.55,2.19,128000,budget
+deepseek-r1-distill-llama-8b,Fireworks AI,Deepseek R1 Distill Llama 8b,deepseek-r1-distill-llama-8b,0.2,0.2,131072,budget
+deepseek-r1-distill-qwen-1p5b,Fireworks AI,Deepseek R1 Distill Qwen 1p5b,deepseek-r1-distill-qwen-1p5b,0.1,0.1,131072,budget
+deepseek-r1-distill-qwen-7b,Fireworks AI,Deepseek R1 Distill Qwen 7b,deepseek-r1-distill-qwen-7b,0.2,0.2,131072,budget
+deepseek-v2-lite-chat,Fireworks AI,Deepseek V2 Lite Chat,deepseek-v2-lite-chat,0.5,0.5,163840,budget
+deepseek-v2p5,Fireworks AI,Deepseek V2p5,deepseek-v2p5,1.2,1.2,32768,budget
+deepseek-v3p1,Fireworks AI,Deepseek V3p1,deepseek-v3p1,0.56,1.68,128000,budget
+deepseek-v3p1-terminus,Fireworks AI,Deepseek V3p1 Terminus,deepseek-v3p1-terminus,0.56,1.68,128000,budget
+deepseek-v3p2,Fireworks AI,Deepseek V3p2,deepseek-v3p2,0.56,1.68,163840,budget
+devstral-small-2505,Fireworks AI,Devstral Small 2505,devstral-small-2505,0.1,0.3,131072,budget
+dobby-mini-unhinged-plus-llama-3-1-8b,Fireworks AI,Dobby Mini Unhinged Plus Llama 3 1 8b,dobby-mini-unhinged-plus-llama-3-1-8b,0.2,0.2,131072,budget
+dobby-unhinged-llama-3-3-70b-new,Fireworks AI,Dobby Unhinged Llama 3 3 70b New,dobby-unhinged-llama-3-3-70b-new,0.9,0.9,131072,budget
+dolphin-2-9-2-qwen2-72b,Fireworks AI,Dolphin 2 9 2 Qwen2 72b,dolphin-2-9-2-qwen2-72b,0.9,0.9,131072,budget
+dolphin-2p6-mixtral-8x7b,Fireworks AI,Dolphin 2p6 Mixtral 8x7b,dolphin-2p6-mixtral-8x7b,0.5,0.5,32768,budget
+ernie-4p5-21b-a3b-pt,Fireworks AI,Ernie 4p5 21b A3b Pt,ernie-4p5-21b-a3b-pt,0.1,0.1,4096,budget
+ernie-4p5-300b-a47b-pt,Fireworks AI,Ernie 4p5 300b A47b Pt,ernie-4p5-300b-a47b-pt,0.1,0.1,4096,budget
+fare-20b,Fireworks AI,Fare 20b,fare-20b,0.9,0.9,131072,budget
+firefunction-v1,Fireworks AI,Firefunction V1,firefunction-v1,0.5,0.5,32768,budget
+firefunction-v2,Fireworks AI,Firefunction V2,firefunction-v2,0.9,0.9,8192,budget
+firellava-13b,Fireworks AI,Firellava 13b,firellava-13b,0.2,0.2,4096,budget
+firesearch-ocr-v6,Fireworks AI,Firesearch Ocr V6,firesearch-ocr-v6,0.2,0.2,8192,budget
+fireworks-ai-4.1b-to-16b,Fireworks AI,Fireworks Ai 4.1b To 16b,fireworks-ai-4.1b-to-16b,0.2,0.2,128000,budget
+fireworks-ai-56b-to-176b,Fireworks AI,Fireworks Ai 56b To 176b,fireworks-ai-56b-to-176b,1.2,1.2,128000,budget
+fireworks-ai-above-16b,Fireworks AI,Fireworks Ai Above 16b,fireworks-ai-above-16b,0.9,0.9,128000,budget
+fireworks-ai-moe-up-to-56b,Fireworks AI,Fireworks Ai Moe Up To 56b,fireworks-ai-moe-up-to-56b,0.5,0.5,128000,budget
+fireworks-ai-up-to-4b,Fireworks AI,Fireworks Ai Up To 4b,fireworks-ai-up-to-4b,0.2,0.2,128000,budget
+flux-1-dev,Fireworks AI,Flux 1 Dev,flux-1-dev,0.1,0.1,4096,budget
+flux-1-dev-controlnet-union,Fireworks AI,Flux 1 Dev Controlnet Union,flux-1-dev-controlnet-union,0.001,0.001,4096,budget
+flux-1-dev-fp8,Fireworks AI,Flux 1 Dev Fp8,flux-1-dev-fp8,0.001,0.001,4096,budget
+flux-1-schnell,Fireworks AI,Flux 1 Schnell,flux-1-schnell,0.1,0.1,4096,budget
+flux-kontext-max,Fireworks AI,Flux Kontext Max,flux-kontext-max,0.08,0.08,4096,budget
+flux-kontext-pro,Fireworks AI,Flux Kontext Pro,flux-kontext-pro,0.04,0.04,4096,budget
+gemma-2b-it,Fireworks AI,Gemma 2b It,gemma-2b-it,0.1,0.1,8192,budget
+gemma-7b,Fireworks AI,Gemma 7b,gemma-7b,0.2,0.2,8192,budget
+gemma-7b-it,Fireworks AI,Gemma 7b It,gemma-7b-it,0.15,0.15,8192,budget
+gemma2-9b-it,Fireworks AI,Gemma2 9b It,gemma2-9b-it,0.2,0.2,8192,budget
+glm-4p5,Fireworks AI,Glm 4p5,glm-4p5,0.55,2.19,128000,budget
+glm-4p5-air,Fireworks AI,Glm 4p5 Air,glm-4p5-air,0.22,0.88,128000,budget
+glm-4p5v,Fireworks AI,Glm 4p5v,glm-4p5v,1.2,1.2,131072,budget
+glm-4p6,Fireworks AI,Glm 4p6,glm-4p6,0.55,2.19,202800,budget
+glm-4p7,Fireworks AI,Glm 4p7,glm-4p7,0.6,2.2,202800,budget
+gpt-oss-safeguard-120b,Fireworks AI,GPT Oss Safeguard 120b,gpt-oss-safeguard-120b,1.2,1.2,131072,budget
+gte-base,Fireworks AI,Gte Base,gte-base,0.008,0,512,budget
+gte-large,Fireworks AI,Gte Large,gte-large,0.016,0,512,budget
+hermes-2-pro-mistral-7b,Fireworks AI,Hermes 2 Pro Mistral 7b,hermes-2-pro-mistral-7b,0.2,0.2,32768,budget
+internvl3-38b,Fireworks AI,Internvl3 38b,internvl3-38b,0.9,0.9,16384,budget
+internvl3-78b,Fireworks AI,Internvl3 78b,internvl3-78b,0.9,0.9,16384,budget
+internvl3-8b,Fireworks AI,Internvl3 8b,internvl3-8b,0.2,0.2,16384,budget
+kat-coder,Fireworks AI,Kat Coder,kat-coder,0.9,0.9,262144,budget
+kat-dev-32b,Fireworks AI,Kat Dev 32b,kat-dev-32b,0.9,0.9,131072,budget
+kat-dev-72b-exp,Fireworks AI,Kat Dev 72b Exp,kat-dev-72b-exp,0.9,0.9,131072,budget
+kimi-k2p5,Fireworks AI,Kimi K2p5,kimi-k2p5,0.6,3,262144,budget
+llama-guard-3-1b,Fireworks AI,Llama Guard 3 1b,llama-guard-3-1b,0.1,0.1,131072,budget
+llama-v2-13b,Fireworks AI,Llama V2 13b,llama-v2-13b,0.2,0.2,4096,budget
+llama-v2-13b-chat,Fireworks AI,Llama V2 13b Chat,llama-v2-13b-chat,0.2,0.2,4096,budget
+llama-v2-70b,Fireworks AI,Llama V2 70b,llama-v2-70b,0.1,0.1,4096,budget
+llama-v2-70b-chat,Fireworks AI,Llama V2 70b Chat,llama-v2-70b-chat,0.9,0.9,2048,budget
+llama-v2-7b,Fireworks AI,Llama V2 7b,llama-v2-7b,0.2,0.2,4096,budget
+llama-v2-7b-chat,Fireworks AI,Llama V2 7b Chat,llama-v2-7b-chat,0.2,0.2,4096,budget
+llama-v3-70b-instruct,Fireworks AI,Llama V3 70b Instruct,llama-v3-70b-instruct,0.9,0.9,8192,budget
+llama-v3-70b-instruct-hf,Fireworks AI,Llama V3 70b Instruct Hf,llama-v3-70b-instruct-hf,0.9,0.9,8192,budget
+llama-v3-8b,Fireworks AI,Llama V3 8b,llama-v3-8b,0.2,0.2,8192,budget
+llama-v3-8b-instruct-hf,Fireworks AI,Llama V3 8b Instruct Hf,llama-v3-8b-instruct-hf,0.2,0.2,8192,budget
+llama-v3p1-405b-instruct,Fireworks AI,Llama V3p1 405b Instruct,llama-v3p1-405b-instruct,3,3,128000,standard
+llama-v3p1-405b-instruct-long,Fireworks AI,Llama V3p1 405b Instruct Long,llama-v3p1-405b-instruct-long,0.1,0.1,4096,budget
+llama-v3p1-70b-instruct,Fireworks AI,Llama V3p1 70b Instruct,llama-v3p1-70b-instruct,0.9,0.9,131072,budget
+llama-v3p1-70b-instruct-1b,Fireworks AI,Llama V3p1 70b Instruct 1b,llama-v3p1-70b-instruct-1b,0.1,0.1,4096,budget
+llama-v3p1-8b-instruct,Fireworks AI,Llama V3p1 8b Instruct,llama-v3p1-8b-instruct,0.1,0.1,16384,budget
+llama-v3p1-nemotron-70b-instruct,Fireworks AI,Llama V3p1 Nemotron 70b Instruct,llama-v3p1-nemotron-70b-instruct,0.9,0.9,131072,budget
+llama-v3p2-11b-vision-instruct,Fireworks AI,Llama V3p2 11b Vision Instruct,llama-v3p2-11b-vision-instruct,0.2,0.2,16384,budget
+llama-v3p2-1b,Fireworks AI,Llama V3p2 1b,llama-v3p2-1b,0.1,0.1,131072,budget
+llama-v3p2-1b-instruct,Fireworks AI,Llama V3p2 1b Instruct,llama-v3p2-1b-instruct,0.1,0.1,16384,budget
+llama-v3p2-3b,Fireworks AI,Llama V3p2 3b,llama-v3p2-3b,0.1,0.1,131072,budget
+llama-v3p2-3b-instruct,Fireworks AI,Llama V3p2 3b Instruct,llama-v3p2-3b-instruct,0.1,0.1,16384,budget
+llama-v3p2-90b-vision-instruct,Fireworks AI,Llama V3p2 90b Vision Instruct,llama-v3p2-90b-vision-instruct,0.9,0.9,16384,budget
+llama-v3p3-70b-instruct,Fireworks AI,Llama V3p3 70b Instruct,llama-v3p3-70b-instruct,0.9,0.9,131072,budget
+llama4-maverick-instruct-basic,Fireworks AI,Llama4 Maverick Instruct Basic,llama4-maverick-instruct-basic,0.22,0.88,131072,budget
+llama4-scout-instruct-basic,Fireworks AI,Llama4 Scout Instruct Basic,llama4-scout-instruct-basic,0.15,0.6,131072,budget
+llamaguard-7b,Fireworks AI,Llamaguard 7b,llamaguard-7b,0.2,0.2,4096,budget
+llava-yi-34b,Fireworks AI,Llava Yi 34b,llava-yi-34b,0.9,0.9,4096,budget
+minimax-m2p1,Fireworks AI,Minimax M2p1,minimax-m2p1,0.3,1.2,204800,budget
+ministral-3-14b-instruct-2512,Fireworks AI,Ministral 3 14b Instruct 2512,ministral-3-14b-instruct-2512,0.2,0.2,256000,budget
+ministral-3-3b-instruct-2512,Fireworks AI,Ministral 3 3b Instruct 2512,ministral-3-3b-instruct-2512,0.1,0.1,256000,budget
+ministral-3-8b-instruct-2512,Fireworks AI,Ministral 3 8b Instruct 2512,ministral-3-8b-instruct-2512,0.2,0.2,256000,budget
+mistral-7b,Fireworks AI,Mistral 7b,mistral-7b,0.2,0.2,32768,budget
+mistral-7b-instruct-4k,Fireworks AI,Mistral 7b Instruct 4k,mistral-7b-instruct-4k,0.2,0.2,32768,budget
+mistral-7b-instruct-v0p2,Fireworks AI,Mistral 7b Instruct V0p2,mistral-7b-instruct-v0p2,0.2,0.2,32768,budget
+mistral-7b-instruct-v3,Fireworks AI,Mistral 7b Instruct V3,mistral-7b-instruct-v3,0.2,0.2,32768,budget
+mistral-7b-v0p2,Fireworks AI,Mistral 7b V0p2,mistral-7b-v0p2,0.2,0.2,32768,budget
+mistral-large-3-fp8,Fireworks AI,Mistral Large 3 Fp8,mistral-large-3-fp8,1.2,1.2,256000,budget
+mistral-nemo-base-2407,Fireworks AI,Mistral Nemo Base 2407,mistral-nemo-base-2407,0.2,0.2,128000,budget
+mistral-nemo-instruct-2407,Fireworks AI,Mistral Nemo Instruct 2407,mistral-nemo-instruct-2407,0.3,0.3,128000,budget
+mistral-small-24b-instruct-2501,Fireworks AI,Mistral Small 24b Instruct 2501,mistral-small-24b-instruct-2501,0.9,0.9,32768,budget
+mixtral-8x22b,Fireworks AI,Mixtral 8x22b,mixtral-8x22b,1.2,1.2,65536,budget
+mixtral-8x22b-instruct,Fireworks AI,Mixtral 8x22b Instruct,mixtral-8x22b-instruct,0.65,0.65,65536,budget
+mixtral-8x22b-instruct-hf,Fireworks AI,Mixtral 8x22b Instruct Hf,mixtral-8x22b-instruct-hf,1.2,1.2,65536,budget
+mixtral-8x7b,Fireworks AI,Mixtral 8x7b,mixtral-8x7b,0.5,0.5,32768,budget
+mixtral-8x7b-instruct,Fireworks AI,Mixtral 8x7b Instruct,mixtral-8x7b-instruct,0.07,0.28,32768,budget
+mixtral-8x7b-instruct-hf,Fireworks AI,Mixtral 8x7b Instruct Hf,mixtral-8x7b-instruct-hf,0.5,0.5,32768,budget
+nemotron-nano-v2-12b-vl,Fireworks AI,Nemotron Nano V2 12b Vl,nemotron-nano-v2-12b-vl,0.1,0.1,4096,budget
+nous-capybara-7b-v1p9,Fireworks AI,Nous Capybara 7b V1p9,nous-capybara-7b-v1p9,0.2,0.2,32768,budget
+nous-hermes-2-mixtral-8x7b-dpo,Fireworks AI,Nous Hermes 2 Mixtral 8x7b Dpo,nous-hermes-2-mixtral-8x7b-dpo,0.5,0.5,32768,budget
+nous-hermes-2-yi-34b,Fireworks AI,Nous Hermes 2 Yi 34b,nous-hermes-2-yi-34b,0.9,0.9,4096,budget
+nous-hermes-llama2-13b,Fireworks AI,Nous Hermes Llama2 13b,nous-hermes-llama2-13b,0.2,0.2,4096,budget
+nous-hermes-llama2-70b,Fireworks AI,Nous Hermes Llama2 70b,nous-hermes-llama2-70b,0.9,0.9,4096,budget
+nous-hermes-llama2-7b,Fireworks AI,Nous Hermes Llama2 7b,nous-hermes-llama2-7b,0.2,0.2,4096,budget
+nvidia-nemotron-nano-12b-v2,Fireworks AI,Nvidia Nemotron Nano 12b V2,nvidia-nemotron-nano-12b-v2,0.2,0.2,131072,budget
+nvidia-nemotron-nano-9b-v2,Fireworks AI,Nvidia Nemotron Nano 9b V2,nvidia-nemotron-nano-9b-v2,0.2,0.2,131072,budget
+openchat-3p5-0106-7b,Fireworks AI,Openchat 3p5 0106 7b,openchat-3p5-0106-7b,0.2,0.2,8192,budget
+openhermes-2-mistral-7b,Fireworks AI,Openhermes 2 Mistral 7b,openhermes-2-mistral-7b,0.2,0.2,32768,budget
+openhermes-2p5-mistral-7b,Fireworks AI,Openhermes 2p5 Mistral 7b,openhermes-2p5-mistral-7b,0.2,0.2,32768,budget
+openorca-7b,Fireworks AI,Openorca 7b,openorca-7b,0.2,0.2,32768,budget
+phi-2-3b,Fireworks AI,Phi 2 3b,phi-2-3b,0.1,0.1,2048,budget
+phi-3-mini-128k-instruct,Fireworks AI,Phi 3 Mini 128k Instruct,phi-3-mini-128k-instruct,0.1,0.1,131072,budget
+phi-3-vision-128k-instruct,Fireworks AI,Phi 3 Vision 128k Instruct,phi-3-vision-128k-instruct,0.2,0.2,32064,budget
+phind-code-llama-34b-python-v1,Fireworks AI,Phind Code Llama 34b Python V1,phind-code-llama-34b-python-v1,0.9,0.9,16384,budget
+phind-code-llama-34b-v1,Fireworks AI,Phind Code Llama 34b V1,phind-code-llama-34b-v1,0.9,0.9,16384,budget
+phind-code-llama-34b-v2,Fireworks AI,Phind Code Llama 34b V2,phind-code-llama-34b-v2,0.9,0.9,16384,budget
+pythia-12b,Fireworks AI,Pythia 12b,pythia-12b,0.2,0.2,2048,budget
+qwen-qwq-32b-preview,Fireworks AI,Qwen Qwq 32b Preview,qwen-qwq-32b-preview,0.9,0.9,32768,budget
+qwen-v2p5-14b-instruct,Fireworks AI,Qwen V2p5 14b Instruct,qwen-v2p5-14b-instruct,0.2,0.2,32768,budget
+qwen-v2p5-7b,Fireworks AI,Qwen V2p5 7b,qwen-v2p5-7b,0.2,0.2,131072,budget
+qwen1p5-72b-chat,Fireworks AI,Qwen1p5 72b Chat,qwen1p5-72b-chat,0.9,0.9,32768,budget
+qwen2-72b-instruct,Fireworks AI,Qwen2 72b Instruct,qwen2-72b-instruct,0.9,0.9,32768,budget
+qwen2-7b-instruct,Fireworks AI,Qwen2 7b Instruct,qwen2-7b-instruct,0.2,0.2,32768,budget
+qwen2-vl-2b-instruct,Fireworks AI,Qwen2 Vl 2b Instruct,qwen2-vl-2b-instruct,0.1,0.1,32768,budget
+qwen2-vl-72b-instruct,Fireworks AI,Qwen2 Vl 72b Instruct,qwen2-vl-72b-instruct,0.9,0.9,32768,budget
+qwen2-vl-7b-instruct,Fireworks AI,Qwen2 Vl 7b Instruct,qwen2-vl-7b-instruct,0.2,0.2,32768,budget
+qwen2p5-0p5b-instruct,Fireworks AI,Qwen2p5 0p5b Instruct,qwen2p5-0p5b-instruct,0.1,0.1,32768,budget
+qwen2p5-14b,Fireworks AI,Qwen2p5 14b,qwen2p5-14b,0.2,0.2,131072,budget
+qwen2p5-1p5b-instruct,Fireworks AI,Qwen2p5 1p5b Instruct,qwen2p5-1p5b-instruct,0.1,0.1,32768,budget
+qwen2p5-32b,Fireworks AI,Qwen2p5 32b,qwen2p5-32b,0.9,0.9,131072,budget
+qwen2p5-32b-instruct,Fireworks AI,Qwen2p5 32b Instruct,qwen2p5-32b-instruct,0.9,0.9,32768,budget
+qwen2p5-72b,Fireworks AI,Qwen2p5 72b,qwen2p5-72b,0.9,0.9,131072,budget
+qwen2p5-72b-instruct,Fireworks AI,Qwen2p5 72b Instruct,qwen2p5-72b-instruct,0.9,0.9,32768,budget
+qwen2p5-7b-instruct,Fireworks AI,Qwen2p5 7b Instruct,qwen2p5-7b-instruct,0.2,0.2,32768,budget
+qwen2p5-coder-0p5b,Fireworks AI,Qwen2p5 Coder 0p5b,qwen2p5-coder-0p5b,0.1,0.1,32768,budget
+qwen2p5-coder-0p5b-instruct,Fireworks AI,Qwen2p5 Coder 0p5b Instruct,qwen2p5-coder-0p5b-instruct,0.1,0.1,32768,budget
+qwen2p5-coder-14b,Fireworks AI,Qwen2p5 Coder 14b,qwen2p5-coder-14b,0.2,0.2,32768,budget
+qwen2p5-coder-14b-instruct,Fireworks AI,Qwen2p5 Coder 14b Instruct,qwen2p5-coder-14b-instruct,0.2,0.2,32768,budget
+qwen2p5-coder-1p5b,Fireworks AI,Qwen2p5 Coder 1p5b,qwen2p5-coder-1p5b,0.1,0.1,32768,budget
+qwen2p5-coder-1p5b-instruct,Fireworks AI,Qwen2p5 Coder 1p5b Instruct,qwen2p5-coder-1p5b-instruct,0.1,0.1,32768,budget
+qwen2p5-coder-32b,Fireworks AI,Qwen2p5 Coder 32b,qwen2p5-coder-32b,0.9,0.9,32768,budget
+qwen2p5-coder-32b-instruct,Fireworks AI,Qwen2p5 Coder 32b Instruct,qwen2p5-coder-32b-instruct,0.9,0.9,4096,budget
+qwen2p5-coder-32b-instruct-128k,Fireworks AI,Qwen2p5 Coder 32b Instruct 128k,qwen2p5-coder-32b-instruct-128k,0.9,0.9,131072,budget
+qwen2p5-coder-32b-instruct-32k-rope,Fireworks AI,Qwen2p5 Coder 32b Instruct 32k Rope,qwen2p5-coder-32b-instruct-32k-rope,0.9,0.9,32768,budget
+qwen2p5-coder-32b-instruct-64k,Fireworks AI,Qwen2p5 Coder 32b Instruct 64k,qwen2p5-coder-32b-instruct-64k,0.9,0.9,65536,budget
+qwen2p5-coder-3b,Fireworks AI,Qwen2p5 Coder 3b,qwen2p5-coder-3b,0.1,0.1,32768,budget
+qwen2p5-coder-3b-instruct,Fireworks AI,Qwen2p5 Coder 3b Instruct,qwen2p5-coder-3b-instruct,0.1,0.1,32768,budget
+qwen2p5-coder-7b,Fireworks AI,Qwen2p5 Coder 7b,qwen2p5-coder-7b,0.2,0.2,32768,budget
+qwen2p5-coder-7b-instruct,Fireworks AI,Qwen2p5 Coder 7b Instruct,qwen2p5-coder-7b-instruct,0.2,0.2,32768,budget
+qwen2p5-math-72b-instruct,Fireworks AI,Qwen2p5 Math 72b Instruct,qwen2p5-math-72b-instruct,0.9,0.9,4096,budget
+qwen2p5-vl-32b-instruct,Fireworks AI,Qwen2p5 Vl 32b Instruct,qwen2p5-vl-32b-instruct,0.9,0.9,128000,budget
+qwen2p5-vl-3b-instruct,Fireworks AI,Qwen2p5 Vl 3b Instruct,qwen2p5-vl-3b-instruct,0.2,0.2,128000,budget
+qwen2p5-vl-72b-instruct,Fireworks AI,Qwen2p5 Vl 72b Instruct,qwen2p5-vl-72b-instruct,0.9,0.9,128000,budget
+qwen2p5-vl-7b-instruct,Fireworks AI,Qwen2p5 Vl 7b Instruct,qwen2p5-vl-7b-instruct,0.2,0.2,128000,budget
+qwen3-0p6b,Fireworks AI,Qwen3 0p6b,qwen3-0p6b,0.1,0.1,40960,budget
+qwen3-14b,Fireworks AI,Qwen3 14b,qwen3-14b,0.2,0.2,40960,budget
+qwen3-1p7b,Fireworks AI,Qwen3 1p7b,qwen3-1p7b,0.1,0.1,131072,budget
+qwen3-1p7b-fp8-draft,Fireworks AI,Qwen3 1p7b Fp8 Draft,qwen3-1p7b-fp8-draft,0.1,0.1,262144,budget
+qwen3-1p7b-fp8-draft-131072,Fireworks AI,Qwen3 1p7b Fp8 Draft 131072,qwen3-1p7b-fp8-draft-131072,0.1,0.1,131072,budget
+qwen3-1p7b-fp8-draft-40960,Fireworks AI,Qwen3 1p7b Fp8 Draft 40960,qwen3-1p7b-fp8-draft-40960,0.1,0.1,40960,budget
+qwen3-235b-a22b,Fireworks AI,Qwen3 235b A22b,qwen3-235b-a22b,0.22,0.88,131072,budget
+qwen3-30b-a3b,Fireworks AI,Qwen3 30b A3b,qwen3-30b-a3b,0.15,0.6,131072,budget
+qwen3-30b-a3b-instruct-2507,Fireworks AI,Qwen3 30b A3b Instruct 2507,qwen3-30b-a3b-instruct-2507,0.5,0.5,262144,budget
+qwen3-30b-a3b-thinking-2507,Fireworks AI,Qwen3 30b A3b Thinking 2507,qwen3-30b-a3b-thinking-2507,0.9,0.9,262144,budget
+qwen3-32b,Fireworks AI,Qwen3 32b,qwen3-32b,0.29,0.59,131072,budget
+qwen3-4b,Fireworks AI,Qwen3 4b,qwen3-4b,0.2,0.2,40960,budget
+qwen3-4b-instruct-2507,Fireworks AI,Qwen3 4b Instruct 2507,qwen3-4b-instruct-2507,0.2,0.2,262144,budget
+qwen3-coder-480b-instruct-bf16,Fireworks AI,Qwen3 Coder 480b Instruct Bf16,qwen3-coder-480b-instruct-bf16,0.9,0.9,4096,budget
+qwen3-vl-32b-instruct,Fireworks AI,Qwen3 Vl 32b Instruct,qwen3-vl-32b-instruct,0.16,0.64,4096,budget
+qwq-32b,Fireworks AI,Qwq 32b,qwq-32b,0.9,0.9,131072,budget
+rolm-ocr,Fireworks AI,Rolm Ocr,rolm-ocr,0.2,0.2,128000,budget
+snorkel-mistral-7b-pairrm-dpo,Fireworks AI,Snorkel Mistral 7b Pairrm Dpo,snorkel-mistral-7b-pairrm-dpo,0.2,0.2,32768,budget
+stablecode-3b,Fireworks AI,Stablecode 3b,stablecode-3b,0.1,0.1,4096,budget
+starcoder-16b,Fireworks AI,Starcoder 16b,starcoder-16b,0.2,0.2,8192,budget
+starcoder-7b,Fireworks AI,Starcoder 7b,starcoder-7b,0.2,0.2,8192,budget
+starcoder2-15b,Fireworks AI,Starcoder2 15b,starcoder2-15b,0.2,0.2,16384,budget
+starcoder2-3b,Fireworks AI,Starcoder2 3b,starcoder2-3b,0.1,0.1,16384,budget
+starcoder2-7b,Fireworks AI,Starcoder2 7b,starcoder2-7b,0.2,0.2,16384,budget
+toppy-m-7b,Fireworks AI,Toppy M 7b,toppy-m-7b,0.2,0.2,32768,budget
+yi-34b,Fireworks AI,Yi 34b,yi-34b,0.9,0.9,4096,budget
+yi-34b-200k-capybara,Fireworks AI,Yi 34b 200k Capybara,yi-34b-200k-capybara,0.9,0.9,200000,budget
+yi-34b-chat,Fireworks AI,Yi 34b Chat,yi-34b-chat,0.9,0.9,4096,budget
+yi-6b,Fireworks AI,Yi 6b,yi-6b,0.2,0.2,4096,budget
+yi-large,Fireworks AI,Yi Large,yi-large,3,3,32768,standard
+zephyr-7b-beta,Fireworks AI,Zephyr 7b Beta,zephyr-7b-beta,0.15,0.15,32768,budget
+meta-llama-3.1-70b-instruct,FriendliAI,Meta Llama 3.1 70b Instruct,meta-llama-3.1-70b-instruct,0.6,0.6,8192,budget
+meta-llama-3.1-8b-instruct,FriendliAI,Meta Llama 3.1 8b Instruct,meta-llama-3.1-8b-instruct,0.1,0.1,8192,budget
+GLM-4.7-FP8,GMI Cloud,GLM 4.7 FP8,GLM-4.7-FP8,0.4,2,202752,budget
+Kimi-K2-Thinking,GMI Cloud,Kimi K2 Thinking,Kimi-K2-Thinking,0.8,1.2,262144,budget
+Qwen3-VL-235B-A22B-Instruct-FP8,GMI Cloud,Qwen3 VL 235B A22B Instruct FP8,Qwen3-VL-235B-A22B-Instruct-FP8,0.3,1.4,262144,budget
+chat-bison,Google,Chat Bison,chat-bison,0.125,0.125,8192,budget
+chat-bison-001,Google,Chat Bison 001,chat-bison-001,0.125,0.125,8192,budget
+chat-bison-32k,Google,Chat Bison 32k,chat-bison-32k,0.125,0.125,32000,budget
+chat-bison-32k@002,Google,Chat Bison 32k@002,chat-bison-32k@002,0.125,0.125,32000,budget
+chat-bison@001,Google,Chat Bison@001,chat-bison@001,0.125,0.125,8192,budget
+chat-bison@002,Google,Chat Bison@002,chat-bison@002,0.125,0.125,8192,budget
+code-bison,Google,Code Bison,code-bison,0.125,0.125,6144,budget
+code-bison-32k@002,Google,Code Bison 32k@002,code-bison-32k@002,0.125,0.125,6144,budget
+code-bison32k,Google,Code Bison32k,code-bison32k,0.125,0.125,6144,budget
+code-bison@001,Google,Code Bison@001,code-bison@001,0.125,0.125,6144,budget
+code-bison@002,Google,Code Bison@002,code-bison@002,0.125,0.125,6144,budget
+codechat-bison,Google,Codechat Bison,codechat-bison,0.125,0.125,6144,budget
+codechat-bison-32k,Google,Codechat Bison 32k,codechat-bison-32k,0.125,0.125,32000,budget
+codechat-bison-32k@002,Google,Codechat Bison 32k@002,codechat-bison-32k@002,0.125,0.125,32000,budget
+codechat-bison@001,Google,Codechat Bison@001,codechat-bison@001,0.125,0.125,6144,budget
+codechat-bison@002,Google,Codechat Bison@002,codechat-bison@002,0.125,0.125,6144,budget
+codechat-bison@latest,Google,Codechat Bison@Latest,codechat-bison@latest,0.125,0.125,6144,budget
+gemini-1.0-pro,Google,Gemini 1.0 Pro,gemini-1.0-pro,0.5,1.5,32760,budget
+gemini-1.0-pro-001,Google,Gemini 1.0 Pro 001,gemini-1.0-pro-001,0.5,1.5,32760,budget
+gemini-1.0-pro-002,Google,Gemini 1.0 Pro 002,gemini-1.0-pro-002,0.5,1.5,32760,budget
+gemini-1.0-pro-vision,Google,Gemini 1.0 Pro Vision,gemini-1.0-pro-vision,0.5,1.5,16384,budget
+gemini-1.0-pro-vision-001,Google,Gemini 1.0 Pro Vision 001,gemini-1.0-pro-vision-001,0.5,1.5,16384,budget
+gemini-1.0-ultra,Google,Gemini 1.0 Ultra,gemini-1.0-ultra,0.5,1.5,8192,budget
+gemini-1.0-ultra-001,Google,Gemini 1.0 Ultra 001,gemini-1.0-ultra-001,0.5,1.5,8192,budget
+gemini-1.5-flash,Google,Gemini 1.5 Flash,gemini-1.5-flash,0.075,0,1048576,budget
+gemini-1.5-flash-001,Google,Gemini 1.5 Flash 001,gemini-1.5-flash-001,0.075,0.3,1048576,budget
+gemini-1.5-flash-002,Google,Gemini 1.5 Flash 002,gemini-1.5-flash-002,0.075,0.3,1048576,budget
+gemini-1.5-flash-exp-0827,Google,Gemini 1.5 Flash Exp 0827,gemini-1.5-flash-exp-0827,0.005,0.005,1000000,budget
+gemini-1.5-flash-latest,Google,Gemini 1.5 Flash Latest,gemini-1.5-flash-latest,0.075,0.3,1048576,budget
+gemini-1.5-flash-preview-0514,Google,Gemini 1.5 Flash Preview 0514,gemini-1.5-flash-preview-0514,0.075,0.005,1000000,budget
+gemini-1.5-pro,Google,Gemini 1.5 Pro,gemini-1.5-pro,1.25,5,2097152,standard
+gemini-1.5-pro-001,Google,Gemini 1.5 Pro 001,gemini-1.5-pro-001,1.25,5,2097152,standard
+gemini-1.5-pro-002,Google,Gemini 1.5 Pro 002,gemini-1.5-pro-002,1.25,5,2097152,standard
+gemini-1.5-pro-exp-0801,Google,Gemini 1.5 Pro Exp 0801,gemini-1.5-pro-exp-0801,3.5,10.5,2097152,standard
+gemini-1.5-pro-latest,Google,Gemini 1.5 Pro Latest,gemini-1.5-pro-latest,3.5,1.05,1048576,standard
+gemini-1.5-pro-preview-0215,Google,Gemini 1.5 Pro Preview 0215,gemini-1.5-pro-preview-0215,0.078,0.313,1000000,budget
+gemini-1.5-pro-preview-0409,Google,Gemini 1.5 Pro Preview 0409,gemini-1.5-pro-preview-0409,0.078,0.313,1000000,budget
+gemini-1.5-pro-preview-0514,Google,Gemini 1.5 Pro Preview 0514,gemini-1.5-pro-preview-0514,0.078,0.313,1000000,budget
+gemini-2.0-flash,Google,Gemini 2.0 Flash,gemini-2.0-flash,0.1,0.4,1048576,budget
+gemini-2.0-flash-001,Google,Google: Gemini 2.0 Flash,gemini-2.0-flash-001,0.1,0.4,1048576,budget
+gemini-2.0-flash-exp,Google,Gemini 2.0 Flash Exp,gemini-2.0-flash-exp,0.15,0.6,1048576,budget
+gemini-2.0-flash-lite-001,Google,Google: Gemini 2.0 Flash Lite,gemini-2.0-flash-lite-001,0.075,0.3,1048576,budget
+gemini-2.0-flash-lite-preview-02-05,Google,Gemini 2.0 Flash Lite Preview 02 05,gemini-2.0-flash-lite-preview-02-05,0.075,0.3,1048576,budget
+gemini-2.0-flash-live-001,Google,Gemini 2.0 Flash Live 001,gemini-2.0-flash-live-001,0.35,1.5,1048576,budget
+gemini-2.0-flash-live-preview-04-09,Google,Gemini 2.0 Flash Live Preview 04 09,gemini-2.0-flash-live-preview-04-09,0.5,2,1048576,budget
+gemini-2.0-pro-exp-02-05,Google,Gemini 2.0 Pro Exp 02 05,gemini-2.0-pro-exp-02-05,1.25,10,2097152,standard
+gemini-2.5-computer-use-preview-10-2025,Google,Gemini 2.5 Computer Use Preview 10 2025,gemini-2.5-computer-use-preview-10-2025,1.25,10,128000,standard
+gemini-2.5-flash,Google,Google: Gemini 2.5 Flash,gemini-2.5-flash,0.3,2.5,1048576,budget
+gemini-2.5-flash-image,Google,Google: Gemini 2.5 Flash Image (Nano Banana),gemini-2.5-flash-image,0.3,2.5,32768,budget
+gemini-2.5-flash-lite,Google,Google: Gemini 2.5 Flash Lite,gemini-2.5-flash-lite,0.1,0.4,1048576,budget
+gemini-2.5-flash-lite-preview-06-17,Google,Gemini 2.5 Flash Lite Preview 06 17,gemini-2.5-flash-lite-preview-06-17,0.1,0.4,1048576,budget
+gemini-2.5-flash-lite-preview-09-2025,Google,Google: Gemini 2.5 Flash Lite Preview 09-2025,gemini-2.5-flash-lite-preview-09-2025,0.1,0.4,1048576,budget
+gemini-2.5-flash-preview-04-17,Google,Gemini 2.5 Flash Preview 04 17,gemini-2.5-flash-preview-04-17,0.15,0.6,1048576,budget
+gemini-2.5-flash-preview-05-20,Google,Gemini 2.5 Flash Preview 05 20,gemini-2.5-flash-preview-05-20,0.3,2.5,1048576,budget
+gemini-2.5-flash-preview-09-2025,Google,Gemini 2.5 Flash Preview 09 2025,gemini-2.5-flash-preview-09-2025,0.3,2.5,1048576,budget
+gemini-2.5-pro,Google,Google: Gemini 2.5 Pro,gemini-2.5-pro,1.25,10,1048576,standard
+gemini-2.5-pro-exp-03-25,Google,Gemini 2.5 Pro Exp 03 25,gemini-2.5-pro-exp-03-25,1.25,10,1048576,standard
+gemini-2.5-pro-preview,Google,Google: Gemini 2.5 Pro Preview 06-05,gemini-2.5-pro-preview,1.25,10,1048576,standard
+gemini-2.5-pro-preview-03-25,Google,Gemini 2.5 Pro Preview 03 25,gemini-2.5-pro-preview-03-25,1.25,10,1048576,standard
+gemini-2.5-pro-preview-05-06,Google,Google: Gemini 2.5 Pro Preview 05-06,gemini-2.5-pro-preview-05-06,1.25,10,1048576,standard
+gemini-2.5-pro-preview-06-05,Google,Gemini 2.5 Pro Preview 06 05,gemini-2.5-pro-preview-06-05,1.25,10,1048576,standard
+gemini-3-flash-preview,Google,Google: Gemini 3 Flash Preview,gemini-3-flash-preview,0.5,3,1048576,budget
+gemini-3-pro-image-preview,Google,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),gemini-3-pro-image-preview,2,12,65536,standard
+gemini-3-pro-preview,Google,Google: Gemini 3 Pro Preview,gemini-3-pro-preview,2,12,1048576,standard
+gemini-3.1-flash-live-preview,Google,Gemini 3.1 Flash Live Preview,gemini-3.1-flash-live-preview,0.75,4.5,131072,standard
+gemini-3.1-pro-preview,Google,Google: Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,2,12,1048576,standard
+gemini-3.1-pro-preview-customtools,Google,Gemini 3.1 Pro Preview Customtools,gemini-3.1-pro-preview-customtools,2,12,1048576,standard
+gemini-3.6-flash,Google,Google: Gemini 3.6 Flash,gemini-3.6-flash,1.5,7.5,1048576,standard
+gemini-exp-1206,Google,Gemini Exp 1206,gemini-exp-1206,0.3,2.5,1048576,budget
+gemini-flash-latest,Google,Gemini Flash Latest,gemini-flash-latest,0.3,2.5,1048576,budget
+gemini-flash-lite-latest,Google,Gemini Flash Lite Latest,gemini-flash-lite-latest,0.1,0.4,1048576,budget
+gemini-gemma-2-27b-it,Google,Gemini Gemma 2 27b It,gemini-gemma-2-27b-it,0.35,1.05,8192,budget
+gemini-gemma-2-9b-it,Google,Gemini Gemma 2 9b It,gemini-gemma-2-9b-it,0.35,1.05,8192,budget
+gemini-pro,Google,Gemini Pro,gemini-pro,0.5,1.5,32760,budget
+gemini-pro-latest,Google,Gemini Pro Latest,gemini-pro-latest,1.25,10,1048576,standard
+gemini-pro-vision,Google,Gemini Pro Vision,gemini-pro-vision,0.5,1.5,30720,budget
+gemini-robotics-er-1.5-preview,Google,Gemini Robotics Er 1.5 Preview,gemini-robotics-er-1.5-preview,0.3,2.5,1048576,budget
+gemma-2-27b-it,Google,Google: Gemma 2 27B,gemma-2-27b-it,0.65,0.65,8192,budget
+gemma-2-9b-it,Google,Google: Gemma 2 9B,gemma-2-9b-it,0.03,0.09,8192,budget
+gemma-3-12b-it,Google,Google: Gemma 3 12B,gemma-3-12b-it,0.05,0.1,131072,budget
+gemma-3-27b-it,Google,Google: Gemma 3 27B,gemma-3-27b-it,0.09,0.16,128000,budget
+gemma-3-4b-it,Google,Google: Gemma 3 4B,gemma-3-4b-it,0.04,0.08,131072,budget
+gemma-3n-e4b-it,Google,Google: Gemma 3n 4B,gemma-3n-e4b-it,0.02,0.04,32768,budget
+google.gemma-3-12b-it,Google,Google.Gemma 3 12b It,google.gemma-3-12b-it,0.09,0.29,128000,budget
+google.gemma-3-27b-it,Google,Google.Gemma 3 27b It,google.gemma-3-27b-it,0.23,0.38,128000,budget
+google.gemma-3-4b-it,Google,Google.Gemma 3 4b It,google.gemma-3-4b-it,0.04,0.08,128000,budget
+text-bison,Google,Text Bison,text-bison,0.125,0.125,8192,budget
+text-bison-001,Google,Text Bison 001,text-bison-001,0.125,0.125,8192,budget
+text-bison-safety-off,Google,Text Bison Safety Off,text-bison-safety-off,0.125,0.125,8192,budget
+text-bison-safety-recitation-off,Google,Text Bison Safety Recitation Off,text-bison-safety-recitation-off,0.125,0.125,8192,budget
+text-bison32k,Google,Text Bison32k,text-bison32k,0.125,0.125,8192,budget
+text-bison32k@002,Google,Text Bison32k@002,text-bison32k@002,0.125,0.125,8192,budget
+text-unicorn,Google,Text Unicorn,text-unicorn,10,28,8192,premium
+text-unicorn@001,Google,Text Unicorn@001,text-unicorn@001,10,28,8192,premium
+claude-3-7-sonnet@20250219,Google Vertex AI,Claude 3 7 Sonnet@20250219,claude-3-7-sonnet@20250219,3,15,200000,standard
+codestral-2,Google Vertex AI,Codestral 2,codestral-2,0.3,0.9,128000,budget
+codestral-2501,Google Vertex AI,Codestral 2501,codestral-2501,0.2,0.6,128000,budget
+codestral-2@001,Google Vertex AI,Codestral 2@001,codestral-2@001,0.3,0.9,128000,budget
+codestral@2405,Google Vertex AI,Codestral@2405,codestral@2405,0.2,0.6,128000,budget
+codestral@latest,Google Vertex AI,Codestral@Latest,codestral@latest,0.2,0.6,128000,budget
+deep-research-pro-preview-12-2025,Google Vertex AI,Deep Research Pro Preview 12 2025,deep-research-pro-preview-12-2025,2,12,65536,standard
+deepseek-ocr-maas,Google Vertex AI,Deepseek Ocr Maas,deepseek-ocr-maas,0.3,1.2,128000,budget
+deepseek-r1-0528-maas,Google Vertex AI,Deepseek R1 0528 Maas,deepseek-r1-0528-maas,1.35,5.4,65336,standard
+deepseek-v3.1-maas,Google Vertex AI,Deepseek V3.1 Maas,deepseek-v3.1-maas,1.35,5.4,163840,standard
+deepseek-v3.2-maas,Google Vertex AI,Deepseek V3.2 Maas,deepseek-v3.2-maas,0.56,1.68,163840,budget
+gemini-3.1-flash-lite-preview,Google Vertex AI,Gemini 3.1 Flash Lite Preview,gemini-3.1-flash-lite-preview,0.25,1.5,1048576,budget
+glm-4.7-maas,Google Vertex AI,Glm 4.7 Maas,glm-4.7-maas,0.6,2.2,200000,budget
+glm-5-maas,Google Vertex AI,Glm 5 Maas,glm-5-maas,1,3.2,200000,standard
+gpt-oss-120b-maas,Google Vertex AI,GPT Oss 120b Maas,gpt-oss-120b-maas,0.15,0.6,131072,budget
+gpt-oss-20b-maas,Google Vertex AI,GPT Oss 20b Maas,gpt-oss-20b-maas,0.075,0.3,131072,budget
+jamba-1.5,Google Vertex AI,Jamba 1.5,jamba-1.5,0.2,0.4,256000,budget
+jamba-1.5-large,Google Vertex AI,Jamba 1.5 Large,jamba-1.5-large,2,8,256000,standard
+jamba-1.5-large@001,Google Vertex AI,Jamba 1.5 Large@001,jamba-1.5-large@001,2,8,256000,standard
+jamba-1.5-mini,Google Vertex AI,Jamba 1.5 Mini,jamba-1.5-mini,0.2,0.4,256000,budget
+jamba-1.5-mini@001,Google Vertex AI,Jamba 1.5 Mini@001,jamba-1.5-mini@001,0.2,0.4,256000,budget
+kimi-k2-thinking-maas,Google Vertex AI,Kimi K2 Thinking Maas,kimi-k2-thinking-maas,0.6,2.5,256000,budget
+llama-3.1-405b-instruct-maas,Google Vertex AI,Llama 3.1 405b Instruct Maas,llama-3.1-405b-instruct-maas,5,16,128000,premium
+llama-4-maverick-17b-128e-instruct-maas,Google Vertex AI,Llama 4 Maverick 17b 128e Instruct Maas,llama-4-maverick-17b-128e-instruct-maas,0.35,1.15,1000000,budget
+llama-4-maverick-17b-16e-instruct-maas,Google Vertex AI,Llama 4 Maverick 17b 16e Instruct Maas,llama-4-maverick-17b-16e-instruct-maas,0.35,1.15,1000000,budget
+llama-4-scout-17b-128e-instruct-maas,Google Vertex AI,Llama 4 Scout 17b 128e Instruct Maas,llama-4-scout-17b-128e-instruct-maas,0.25,0.7,10000000,budget
+llama-4-scout-17b-16e-instruct-maas,Google Vertex AI,Llama 4 Scout 17b 16e Instruct Maas,llama-4-scout-17b-16e-instruct-maas,0.25,0.7,10000000,budget
+minimax-m2-maas,Google Vertex AI,Minimax M2 Maas,minimax-m2-maas,0.3,1.2,196608,budget
+mistral-large@2407,Google Vertex AI,Mistral Large@2407,mistral-large@2407,2,6,128000,standard
+mistral-large@2411-001,Google Vertex AI,Mistral Large@2411 001,mistral-large@2411-001,2,6,128000,standard
+mistral-large@latest,Google Vertex AI,Mistral Large@Latest,mistral-large@latest,2,6,128000,standard
+mistral-medium-3@001,Google Vertex AI,Mistral Medium 3@001,mistral-medium-3@001,0.4,2,128000,budget
+mistral-nemo@2407,Google Vertex AI,Mistral Nemo@2407,mistral-nemo@2407,3,3,128000,standard
+mistral-nemo@latest,Google Vertex AI,Mistral Nemo@Latest,mistral-nemo@latest,0.15,0.15,128000,budget
+mistral-small-2503@001,Google Vertex AI,Mistral Small 2503@001,mistral-small-2503@001,1,3,32000,standard
+qwen3-235b-a22b-instruct-2507-maas,Google Vertex AI,Qwen3 235b A22b Instruct 2507 Maas,qwen3-235b-a22b-instruct-2507-maas,0.25,1,262144,budget
+qwen3-coder-480b-a35b-instruct-maas,Google Vertex AI,Qwen3 Coder 480b A35b Instruct Maas,qwen3-coder-480b-a35b-instruct-maas,1,4,262144,standard
+qwen3-next-80b-a3b-instruct-maas,Google Vertex AI,Qwen3 Next 80b A3b Instruct Maas,qwen3-next-80b-a3b-instruct-maas,0.15,1.2,262144,budget
+qwen3-next-80b-a3b-thinking-maas,Google Vertex AI,Qwen3 Next 80b A3b Thinking Maas,qwen3-next-80b-a3b-thinking-maas,0.15,1.2,262144,budget
+anthropic-claude-3.5-haiku,Gradient AI,Anthropic Claude 3.5 Haiku,anthropic-claude-3.5-haiku,0.8,4,1024,standard
+anthropic-claude-3.5-sonnet,Gradient AI,Anthropic Claude 3.5 Sonnet,anthropic-claude-3.5-sonnet,3,15,1024,standard
+anthropic-claude-3.7-sonnet,Gradient AI,Anthropic Claude 3.7 Sonnet,anthropic-claude-3.7-sonnet,3,15,1024,standard
+llama3-8b-instruct,Gradient AI,Llama3 8b Instruct,llama3-8b-instruct,0.2,0.2,512,budget
+llama3.3-70b-instruct,Gradient AI,Llama3.3 70b Instruct,llama3.3-70b-instruct,0.65,0.65,2048,budget
+openai-o3,Gradient AI,Openai o3,openai-o3,2,8,100000,standard
+openai-o3-mini,Gradient AI,Openai o3 Mini,openai-o3-mini,1.1,4.4,100000,standard
+kimi-k2-instruct-0905,Groq,Kimi K2 Instruct 0905,kimi-k2-instruct-0905,0.6,2.5,262144,standard
+llama-3.1-8b-instant,Groq,Llama 3.1 8b Instant,llama-3.1-8b-instant,0.05,0.08,128000,budget
+llama-3.3-70b-versatile,Groq,Llama 3.3 70b Versatile,llama-3.3-70b-versatile,0.59,0.79,128000,budget
+llama-4-maverick-17b-128e-instruct,Groq,Llama 4 Maverick 17b 128e Instruct,llama-4-maverick-17b-128e-instruct,0.2,0.6,131072,budget
+Hermes-3-Llama-3.1-70B,Hyperbolic,Hermes 3 Llama 3.1 70B,Hermes-3-Llama-3.1-70B,0.3,0.3,32768,budget
+Llama-3.2-3B-Instruct,Hyperbolic,Llama 3.2 3B Instruct,Llama-3.2-3B-Instruct,0.02,0.02,32768,budget
+Meta-Llama-3-70B-Instruct,Hyperbolic,Meta Llama 3 70B Instruct,Meta-Llama-3-70B-Instruct,1,1,131072,budget
+Meta-Llama-3.1-70B-Instruct,Hyperbolic,Meta Llama 3.1 70B Instruct,Meta-Llama-3.1-70B-Instruct,2.68,3.54,32768,budget
+Qwen2.5-72B-Instruct,Hyperbolic,Qwen2.5 72B Instruct,Qwen2.5-72B-Instruct,0.12,0.39,131072,budget
+Qwen3-235B-A22B,Hyperbolic,Qwen3 235B A22B,Qwen3-235B-A22B,0.18,0.54,131072,standard
+allam-1-13b-instruct,IBM watsonx,Allam 1 13b Instruct,allam-1-13b-instruct,1.8,1.8,8192,budget
+flan-t5-xl-3b,IBM watsonx,Flan T5 Xl 3b,flan-t5-xl-3b,0.6,0.6,8192,budget
+granite-13b-chat-v2,IBM watsonx,Granite 13b Chat V2,granite-13b-chat-v2,0.6,0.6,8192,budget
+granite-13b-instruct-v2,IBM watsonx,Granite 13b Instruct V2,granite-13b-instruct-v2,0.6,0.6,8192,budget
+granite-3-3-8b-instruct,IBM watsonx,Granite 3 3 8b Instruct,granite-3-3-8b-instruct,0.2,0.2,8192,budget
+granite-3-8b-instruct,IBM watsonx,Granite 3 8b Instruct,granite-3-8b-instruct,0.2,0.2,8192,budget
+granite-4-h-small,IBM watsonx,Granite 4 H Small,granite-4-h-small,0.06,0.25,20480,budget
+granite-guardian-3-2-2b,IBM watsonx,Granite Guardian 3 2 2b,granite-guardian-3-2-2b,0.1,0.1,8192,budget
+granite-guardian-3-3-8b,IBM watsonx,Granite Guardian 3 3 8b,granite-guardian-3-3-8b,0.2,0.2,8192,budget
+granite-ttm-1024-96-r2,IBM watsonx,Granite Ttm 1024 96 R2,granite-ttm-1024-96-r2,0.38,0.38,512,budget
+granite-ttm-1536-96-r2,IBM watsonx,Granite Ttm 1536 96 R2,granite-ttm-1536-96-r2,0.38,0.38,512,budget
+granite-ttm-512-96-r2,IBM watsonx,Granite Ttm 512 96 R2,granite-ttm-512-96-r2,0.38,0.38,512,budget
+granite-vision-3-2-2b,IBM watsonx,Granite Vision 3 2 2b,granite-vision-3-2-2b,0.1,0.1,8192,budget
+jais-13b-chat,IBM watsonx,Jais 13b Chat,jais-13b-chat,500,2000,8192,premium
+llama-3-2-11b-vision-instruct,IBM watsonx,Llama 3 2 11b Vision Instruct,llama-3-2-11b-vision-instruct,0.35,0.35,128000,budget
+llama-3-2-1b-instruct,IBM watsonx,Llama 3 2 1b Instruct,llama-3-2-1b-instruct,0.1,0.1,128000,budget
+llama-3-2-3b-instruct,IBM watsonx,Llama 3 2 3b Instruct,llama-3-2-3b-instruct,0.15,0.15,128000,budget
+llama-3-2-90b-vision-instruct,IBM watsonx,Llama 3 2 90b Vision Instruct,llama-3-2-90b-vision-instruct,2,2,128000,standard
+llama-3-3-70b-instruct,IBM watsonx,Llama 3 3 70b Instruct,llama-3-3-70b-instruct,0.71,0.71,128000,budget
+llama-4-maverick-17b,IBM watsonx,Llama 4 Maverick 17b,llama-4-maverick-17b,0.35,1.4,128000,budget
+llama-guard-3-11b-vision,IBM watsonx,Llama Guard 3 11b Vision,llama-guard-3-11b-vision,0.35,0.35,128000,budget
+mistral-medium-2505,IBM watsonx,Mistral Medium 2505,mistral-medium-2505,0.4,2,128000,standard
+mistral-small-2503,IBM watsonx,Mistral Small 2503,mistral-small-2503,0.1,0.3,32000,budget
+mistral-small-3-1-24b-instruct-2503,IBM watsonx,Mistral Small 3 1 24b Instruct 2503,mistral-small-3-1-24b-instruct-2503,0.1,0.3,32000,budget
+mt0-xxl-13b,IBM watsonx,Mt0 Xxl 13b,mt0-xxl-13b,500,2000,8192,premium
+pixtral-12b-2409,IBM watsonx,Pixtral 12b 2409,pixtral-12b-2409,0.15,0.15,128000,budget
+deepseek-llama3.3-70b,Lambda,Deepseek Llama3.3 70b,deepseek-llama3.3-70b,0.2,0.6,131072,budget
+deepseek-r1-671b,Lambda,Deepseek R1 671b,deepseek-r1-671b,0.8,0.8,131072,budget
+hermes3-405b,Lambda,Hermes3 405b,hermes3-405b,0.8,0.8,131072,budget
+hermes3-70b,Lambda,Hermes3 70b,hermes3-70b,0.12,0.3,131072,budget
+hermes3-8b,Lambda,Hermes3 8b,hermes3-8b,0.025,0.04,131072,budget
+lfm-40b,Lambda,Lfm 40b,lfm-40b,0.1,0.2,131072,budget
+lfm-7b,Lambda,Lfm 7b,lfm-7b,0.025,0.04,131072,budget
+llama3.1-405b-instruct-fp8,Lambda,Llama3.1 405b Instruct Fp8,llama3.1-405b-instruct-fp8,0.8,0.8,131072,budget
+llama3.1-70b-instruct-fp8,Lambda,Llama3.1 70b Instruct Fp8,llama3.1-70b-instruct-fp8,0.12,0.3,131072,budget
+llama3.1-8b-instruct,Lambda,Llama3.1 8b Instruct,llama3.1-8b-instruct,0.025,0.04,131072,budget
+llama3.1-nemotron-70b-instruct-fp8,Lambda,Llama3.1 Nemotron 70b Instruct Fp8,llama3.1-nemotron-70b-instruct-fp8,0.12,0.3,131072,budget
+llama3.2-11b-vision-instruct,Lambda,Llama3.2 11b Vision Instruct,llama3.2-11b-vision-instruct,0.015,0.025,131072,budget
+llama3.2-3b-instruct,Lambda,Llama3.2 3b Instruct,llama3.2-3b-instruct,0.015,0.025,131072,budget
+llama3.3-70b-instruct-fp8,Lambda,Llama3.3 70b Instruct Fp8,llama3.3-70b-instruct-fp8,0.12,0.3,131072,budget
+qwen25-coder-32b-instruct,Lambda,Qwen25 Coder 32b Instruct,qwen25-coder-32b-instruct,0.05,0.1,131072,budget
+codellama-7b,LlamaGate,Codellama 7b,codellama-7b,0.06,0.12,16384,budget
+deepseek-coder-6.7b,LlamaGate,Deepseek Coder 6.7b,deepseek-coder-6.7b,0.06,0.12,16384,budget
+deepseek-r1-7b-qwen,LlamaGate,Deepseek R1 7b Qwen,deepseek-r1-7b-qwen,0.08,0.15,131072,budget
+deepseek-r1-8b,LlamaGate,Deepseek R1 8b,deepseek-r1-8b,0.1,0.2,65536,budget
+dolphin3-8b,LlamaGate,Dolphin3 8b,dolphin3-8b,0.08,0.15,128000,budget
+gemma3-4b,LlamaGate,Gemma3 4b,gemma3-4b,0.03,0.08,128000,budget
+llama-3.1-8b,LlamaGate,Llama 3.1 8b,llama-3.1-8b,0.05,0.08,131072,budget
+llama-3.2-3b,LlamaGate,Llama 3.2 3b,llama-3.2-3b,0.15,0.15,131072,budget
+llava-7b,LlamaGate,Llava 7b,llava-7b,0.1,0.2,4096,budget
+mistral-7b-v0.3,LlamaGate,Mistral 7b V0.3,mistral-7b-v0.3,0.1,0.15,32768,budget
+openthinker-7b,LlamaGate,Openthinker 7b,openthinker-7b,0.08,0.15,32768,budget
+qwen2.5-coder-7b,LlamaGate,Qwen2.5 Coder 7b,qwen2.5-coder-7b,0.06,0.12,32768,budget
+qwen3-8b,LlamaGate,Qwen3 8b,qwen3-8b,0.2,0.2,32768,budget
+qwen3-vl-8b,LlamaGate,Qwen3 Vl 8b,qwen3-vl-8b,0.15,0.55,32768,budget
+llama-3.1-405b,Meta,Meta: Llama 3.1 405B (base),llama-3.1-405b,4,4,32768,standard
+llama-4-maverick,Meta,Meta: Llama 4 Maverick,llama-4-maverick,0.2,0.6,1048576,budget
+llama-4-scout,Meta,Meta: Llama 4 Scout,llama-4-scout,0.1,0.3,327680,budget
+llama-guard-2-8b,Meta,Meta: LlamaGuard 2 8B,llama-guard-2-8b,0.2,0.2,8192,budget
+llama-guard-3-8b,Meta,Llama Guard 3 8B,llama-guard-3-8b,0.2,0.2,131072,budget
+llama-guard-4-12b,Meta,Meta: Llama Guard 4 12B,llama-guard-4-12b,0.2,0.2,163840,budget
+meta.llama2-13b-chat-v1,Meta,Meta.Llama2 13b Chat V1,meta.llama2-13b-chat-v1,0.75,1,4096,budget
+meta.llama2-70b-chat-v1,Meta,Meta.Llama2 70b Chat V1,meta.llama2-70b-chat-v1,1.95,2.56,4096,standard
+meta.llama3-1-405b-instruct-v1:0,Meta,Meta.Llama3 1 405b Instruct V1:0,meta.llama3-1-405b-instruct-v1:0,5.32,16,128000,premium
+meta.llama3-1-70b-instruct-v1:0,Meta,Meta.Llama3 1 70b Instruct V1:0,meta.llama3-1-70b-instruct-v1:0,0.99,0.99,128000,budget
+meta.llama3-1-8b-instruct-v1:0,Meta,Meta.Llama3 1 8b Instruct V1:0,meta.llama3-1-8b-instruct-v1:0,0.22,0.22,128000,budget
+meta.llama3-2-11b-instruct-v1:0,Meta,Meta.Llama3 2 11b Instruct V1:0,meta.llama3-2-11b-instruct-v1:0,0.35,0.35,128000,budget
+meta.llama3-2-1b-instruct-v1:0,Meta,Meta.Llama3 2 1b Instruct V1:0,meta.llama3-2-1b-instruct-v1:0,0.1,0.1,128000,budget
+meta.llama3-2-3b-instruct-v1:0,Meta,Meta.Llama3 2 3b Instruct V1:0,meta.llama3-2-3b-instruct-v1:0,0.15,0.15,128000,budget
+meta.llama3-2-90b-instruct-v1:0,Meta,Meta.Llama3 2 90b Instruct V1:0,meta.llama3-2-90b-instruct-v1:0,2,2,128000,standard
+meta.llama3-3-70b-instruct-v1:0,Meta,Meta.Llama3 3 70b Instruct V1:0,meta.llama3-3-70b-instruct-v1:0,0.72,0.72,128000,budget
+meta.llama3-70b-instruct-v1:0,Meta,Meta.Llama3 70b Instruct V1:0,meta.llama3-70b-instruct-v1:0,3.18,4.2,8192,standard
+meta.llama3-8b-instruct-v1:0,Meta,Meta.Llama3 8b Instruct V1:0,meta.llama3-8b-instruct-v1:0,0.36,0.72,8192,budget
+meta.llama4-maverick-17b-instruct-v1:0,Meta,Meta.Llama4 Maverick 17b Instruct V1:0,meta.llama4-maverick-17b-instruct-v1:0,0.24,0.97,128000,budget
+meta.llama4-scout-17b-instruct-v1:0,Meta,Meta.Llama4 Scout 17b Instruct V1:0,meta.llama4-scout-17b-instruct-v1:0,0.17,0.66,128000,budget
+us.meta.llama3-1-405b-instruct-v1:0,Meta,Us.Meta.Llama3 1 405b Instruct V1:0,us.meta.llama3-1-405b-instruct-v1:0,5.32,16,128000,premium
+us.meta.llama3-1-70b-instruct-v1:0,Meta,Us.Meta.Llama3 1 70b Instruct V1:0,us.meta.llama3-1-70b-instruct-v1:0,0.99,0.99,128000,budget
+us.meta.llama3-1-8b-instruct-v1:0,Meta,Us.Meta.Llama3 1 8b Instruct V1:0,us.meta.llama3-1-8b-instruct-v1:0,0.22,0.22,128000,budget
+us.meta.llama3-2-11b-instruct-v1:0,Meta,Us.Meta.Llama3 2 11b Instruct V1:0,us.meta.llama3-2-11b-instruct-v1:0,0.35,0.35,128000,budget
+us.meta.llama3-2-1b-instruct-v1:0,Meta,Us.Meta.Llama3 2 1b Instruct V1:0,us.meta.llama3-2-1b-instruct-v1:0,0.1,0.1,128000,budget
+us.meta.llama3-2-3b-instruct-v1:0,Meta,Us.Meta.Llama3 2 3b Instruct V1:0,us.meta.llama3-2-3b-instruct-v1:0,0.15,0.15,128000,budget
+us.meta.llama3-2-90b-instruct-v1:0,Meta,Us.Meta.Llama3 2 90b Instruct V1:0,us.meta.llama3-2-90b-instruct-v1:0,2,2,128000,standard
+us.meta.llama3-3-70b-instruct-v1:0,Meta,Us.Meta.Llama3 3 70b Instruct V1:0,us.meta.llama3-3-70b-instruct-v1:0,0.72,0.72,128000,budget
+us.meta.llama4-maverick-17b-instruct-v1:0,Meta,Us.Meta.Llama4 Maverick 17b Instruct V1:0,us.meta.llama4-maverick-17b-instruct-v1:0,0.24,0.97,128000,budget
+us.meta.llama4-scout-17b-instruct-v1:0,Meta,Us.Meta.Llama4 Scout 17b Instruct V1:0,us.meta.llama4-scout-17b-instruct-v1:0,0.17,0.66,128000,budget
+MiniMax-M2,MiniMax,MiniMax M2,MiniMax-M2,0.3,1.2,200000,budget
+MiniMax-M2.1,MiniMax,MiniMax M2.1,MiniMax-M2.1,0.3,1.2,1000000,budget
+MiniMax-M2.1-lightning,MiniMax,MiniMax M2.1 Lightning,MiniMax-M2.1-lightning,0.3,2.4,1000000,budget
+MiniMax-M2.5,MiniMax,MiniMax M2.5,MiniMax-M2.5,0.3,1.2,1000000,budget
+MiniMax-M2.5-lightning,MiniMax,MiniMax M2.5 Lightning,MiniMax-M2.5-lightning,0.3,2.4,1000000,budget
+codestral-2405,Mistral,Codestral 2405,codestral-2405,1,3,32000,standard
+codestral-2508,Mistral,Mistral: Codestral 2508,codestral-2508,0.3,0.9,256000,budget
+codestral-latest,Mistral,Codestral Latest,codestral-latest,1,3,32000,standard
+codestral-mamba-latest,Mistral,Codestral Mamba Latest,codestral-mamba-latest,0.25,0.25,256000,budget
+devstral-2512,Mistral,Mistral: Devstral 2 2512,devstral-small-latest,0.4,2,262144,budget
+devstral-latest,Mistral,Devstral Latest,devstral-latest,0.4,2,256000,budget
+devstral-medium,Mistral,Mistral: Devstral Medium,devstral-medium,0.4,2,131072,budget
+devstral-medium-2507,Mistral,Devstral Medium 2507,devstral-medium-2507,0.4,2,128000,budget
+devstral-medium-latest,Mistral,Devstral Medium Latest,devstral-medium-latest,0.4,2,256000,budget
+devstral-small,Mistral,Mistral: Devstral Small 1.1,devstral-small,0.07,0.28,131072,budget
+devstral-small-2507,Mistral,Devstral Small 2507,devstral-small-2507,0.1,0.3,128000,budget
+devstral-small-latest,Mistral,Devstral Small Latest,devstral-small-latest,0.1,0.3,256000,budget
+labs-devstral-small-2512,Mistral,Labs Devstral Small 2512,labs-devstral-small-2512,0.1,0.3,256000,budget
+magistral-medium-1-2-2509,Mistral,Magistral Medium 1 2 2509,magistral-medium-1-2-2509,2,5,40000,standard
+magistral-medium-2506,Mistral,Magistral Medium 2506,magistral-medium-2506,2,5,40000,standard
+magistral-medium-2509,Mistral,Magistral Medium 2509,magistral-medium-2509,2,5,40000,standard
+magistral-medium-latest,Mistral,Magistral Medium Latest,magistral-medium-latest,2,5,40000,standard
+magistral-small-1-2-2509,Mistral,Magistral Small 1 2 2509,magistral-small-1-2-2509,0.5,1.5,40000,budget
+magistral-small-2506,Mistral,Magistral Small 2506,magistral-small-2506,0.5,1.5,40000,budget
+magistral-small-latest,Mistral,Magistral Small Latest,magistral-small-latest,0.5,1.5,40000,budget
+ministral-14b-2512,Mistral,Mistral: Ministral 3 14B 2512,ministral-14b-2512,0.2,0.2,262144,budget
+ministral-3-14b-2512,Mistral,Ministral 3 14b 2512,ministral-3-14b-2512,0.2,0.2,262144,budget
+ministral-3-3b-2512,Mistral,Ministral 3 3b 2512,ministral-3-3b-2512,0.1,0.1,131072,budget
+ministral-3-8b-2512,Mistral,Ministral 3 8b 2512,ministral-3-8b-2512,0.15,0.15,262144,budget
+ministral-3b-2512,Mistral,Mistral: Ministral 3 3B 2512,ministral-3b-2512,0.1,0.1,131072,budget
+ministral-8b-2512,Mistral,Mistral: Ministral 3 8B 2512,ministral-8b-2512,0.15,0.15,262144,budget
+mistral-large,Mistral,Mistral Large,mistral-large,4,12,128000,standard
+mistral-large-2402,Mistral,Mistral Large 2402,mistral-large-2402,8,24,32000,standard
+mistral-large-2407,Mistral,Mistral Large 2407,mistral-large-2407,2,6,131072,standard
+mistral-large-2411,Mistral,Mistral Large 2411,mistral-large-2411,2,6,131072,standard
+mistral-large-2512,Mistral,Mistral: Mistral Large 3 2512,mistral-large-2512,0.5,1.5,262144,budget
+mistral-large-3,Mistral,Mistral Large 3,mistral-large-3,0.5,1.5,256000,budget
+mistral-large-latest,Mistral,Mistral Large Latest,mistral-large-latest,8,24,128000,standard
+mistral-medium,Mistral,Mistral Medium,mistral-medium,2.7,8.1,32000,standard
+mistral-medium-2312,Mistral,Mistral Medium 2312,mistral-medium-2312,2.7,8.1,32000,standard
+mistral-medium-3,Mistral,Mistral: Mistral Medium 3,mistral-medium-3,0.4,2,131072,budget
+mistral-medium-3-1-2508,Mistral,Mistral Medium 3 1 2508,mistral-medium-3-1-2508,0.4,2,131072,budget
+mistral-medium-3.1,Mistral,Mistral: Mistral Medium 3.1,mistral-medium-3.1,0.4,2,131072,budget
+mistral-medium-latest,Mistral,Mistral Medium Latest,mistral-medium-latest,0.4,2,131072,budget
+mistral-nemo,Mistral,Mistral: Mistral Nemo,mistral-nemo,0.15,0.15,131072,budget
+mistral-saba,Mistral,Mistral: Saba,mistral-saba,0.2,0.6,32768,budget
+mistral-small-3-2-2506,Mistral,Mistral Small 3 2 2506,mistral-small-3-2-2506,0.06,0.18,131072,budget
+mistral-small-creative,Mistral,Mistral: Mistral Small Creative,mistral-small-creative,0.1,0.3,32768,budget
+mistral-small-latest,Mistral,Mistral Small Latest,mistral-small-latest,0.06,0.18,32000,budget
+mistral-tiny,Mistral,Mistral Tiny,mistral-tiny,0.25,0.25,32000,budget
+mistral.ministral-3-14b-instruct,Mistral,Mistral.Ministral 3 14b Instruct,mistral.ministral-3-14b-instruct,0.2,0.2,128000,budget
+mistral.ministral-3-3b-instruct,Mistral,Mistral.Ministral 3 3b Instruct,mistral.ministral-3-3b-instruct,0.1,0.1,128000,budget
+mistral.ministral-3-8b-instruct,Mistral,Mistral.Ministral 3 8b Instruct,mistral.ministral-3-8b-instruct,0.15,0.15,128000,budget
+mistral.mistral-7b-instruct-v0:2,Mistral,Mistral.Mistral 7b Instruct V0:2,mistral.mistral-7b-instruct-v0:2,0.2,0.26,32000,budget
+mistral.mistral-large-2402-v1:0,Mistral,Mistral.Mistral Large 2402 V1:0,mistral.mistral-large-2402-v1:0,10.4,31.2,32000,premium
+mistral.mistral-large-2407-v1:0,Mistral,Mistral.Mistral Large 2407 V1:0,mistral.mistral-large-2407-v1:0,3,9,128000,standard
+mistral.mistral-large-3-675b-instruct,Mistral,Mistral.Mistral Large 3 675b Instruct,mistral.mistral-large-3-675b-instruct,0.5,1.5,128000,budget
+mistral.mistral-small-2402-v1:0,Mistral,Mistral.Mistral Small 2402 V1:0,mistral.mistral-small-2402-v1:0,1,3,32000,standard
+open-codestral-mamba,Mistral,Open Codestral Mamba,open-codestral-mamba,0.25,0.25,256000,budget
+open-mistral-7b,Mistral,Open Mistral 7b,open-mistral-7b,0.25,0.25,32000,budget
+open-mistral-nemo,Mistral,Open Mistral Nemo,open-mistral-nemo,0.3,0.3,128000,budget
+open-mistral-nemo-2407,Mistral,Open Mistral Nemo 2407,open-mistral-nemo-2407,0.3,0.3,128000,budget
+open-mixtral-8x22b,Mistral,Open Mixtral 8x22b,open-mixtral-8x22b,2,6,65336,standard
+open-mixtral-8x7b,Mistral,Open Mixtral 8x7b,open-mixtral-8x7b,0.7,0.7,32000,budget
+pixtral-large-2411,Mistral,Mistral: Pixtral Large 2411,pixtral-large-2411,2,6,131072,standard
+pixtral-large-latest,Mistral,Pixtral Large Latest,pixtral-large-latest,2,6,128000,standard
+voxtral-small-24b-2507,Mistral,Mistral: Voxtral Small 24B 2507,voxtral-small-24b-2507,0.1,0.3,32000,budget
+kimi-k2-0711-preview,Moonshot,Kimi K2 0711 Preview,kimi-k2-0711-preview,0.6,2.5,131072,budget
+kimi-k2-0905-preview,Moonshot,Kimi K2 0905 Preview,kimi-k2-0905-preview,0.6,2.5,262144,budget
+kimi-k2-thinking-turbo,Moonshot,Kimi K2 Thinking Turbo,kimi-k2-thinking-turbo,1.15,8,262144,standard
+kimi-k2-turbo-preview,Moonshot,Kimi K2 Turbo Preview,kimi-k2-turbo-preview,1.15,8,262144,standard
+kimi-latest,Moonshot,Kimi Latest,kimi-latest,2,5,131072,standard
+kimi-latest-128k,Moonshot,Kimi Latest 128k,kimi-latest-128k,2,5,131072,standard
+kimi-latest-32k,Moonshot,Kimi Latest 32k,kimi-latest-32k,1,3,32768,standard
+kimi-latest-8k,Moonshot,Kimi Latest 8k,kimi-latest-8k,0.2,2,8192,budget
+kimi-thinking-preview,Moonshot,Kimi Thinking Preview,kimi-thinking-preview,0.6,2.5,131072,budget
+moonshot-v1-128k,Moonshot,Moonshot V1 128k,moonshot-v1-128k,2,5,131072,standard
+moonshot-v1-128k-0430,Moonshot,Moonshot V1 128k 0430,moonshot-v1-128k-0430,2,5,131072,standard
+moonshot-v1-128k-vision-preview,Moonshot,Moonshot V1 128k Vision Preview,moonshot-v1-128k-vision-preview,2,5,131072,standard
+moonshot-v1-32k,Moonshot,Moonshot V1 32k,moonshot-v1-32k,1,3,32768,standard
+moonshot-v1-32k-0430,Moonshot,Moonshot V1 32k 0430,moonshot-v1-32k-0430,1,3,32768,standard
+moonshot-v1-32k-vision-preview,Moonshot,Moonshot V1 32k Vision Preview,moonshot-v1-32k-vision-preview,1,3,32768,standard
+moonshot-v1-8k,Moonshot,Moonshot V1 8k,moonshot-v1-8k,0.2,2,8192,budget
+moonshot-v1-8k-0430,Moonshot,Moonshot V1 8k 0430,moonshot-v1-8k-0430,0.2,2,8192,budget
+moonshot-v1-8k-vision-preview,Moonshot,Moonshot V1 8k Vision Preview,moonshot-v1-8k-vision-preview,0.2,2,8192,budget
+moonshot-v1-auto,Moonshot,Moonshot V1 Auto,moonshot-v1-auto,2,5,131072,standard
+L3-8B-Stheno-v3.2,Novita AI,L3 8B Stheno V3.2,L3-8B-Stheno-v3.2,0.05,0.05,8192,budget
+autoglm-phone-9b-multilingual,Novita AI,Autoglm Phone 9b Multilingual,autoglm-phone-9b-multilingual,0.035,0.138,65536,budget
+baichuan-m2-32b,Novita AI,Baichuan M2 32b,baichuan-m2-32b,0.07,0.07,131072,budget
+deepseek-ocr,Novita AI,Deepseek Ocr,deepseek-ocr,0.03,0.03,8192,budget
+deepseek-prover-v2-671b,Novita AI,Deepseek Prover V2 671b,deepseek-prover-v2-671b,0.7,2.5,160000,budget
+deepseek-r1-0528-qwen3-8b,Novita AI,Deepseek R1 0528 Qwen3 8b,deepseek-r1-0528-qwen3-8b,0.06,0.09,128000,budget
+deepseek-r1-distill-qwen-14b,Novita AI,Deepseek R1 Distill Qwen 14b,deepseek-r1-distill-qwen-14b,0.2,0.2,32768,budget
+deepseek-r1-turbo,Novita AI,Deepseek R1 Turbo,deepseek-r1-turbo,0.7,2.5,64000,budget
+deepseek-v3-0324,Novita AI,Deepseek V3 0324,deepseek-v3-0324,1.14,4.56,163840,budget
+deepseek-v3-turbo,Novita AI,Deepseek V3 Turbo,deepseek-v3-turbo,0.4,1.3,64000,budget
+deepseek-v3.1,Novita AI,Deepseek V3.1,deepseek-v3.1,0.672,2.016,131072,budget
+ernie-4.5-21B-a3b,Novita AI,Ernie 4.5 21B A3b,ernie-4.5-21B-a3b,0.07,0.28,120000,budget
+ernie-4.5-21B-a3b-thinking,Novita AI,Ernie 4.5 21B A3b Thinking,ernie-4.5-21B-a3b-thinking,0.07,0.28,131072,budget
+ernie-4.5-300b-a47b-paddle,Novita AI,Ernie 4.5 300b A47b Paddle,ernie-4.5-300b-a47b-paddle,0.28,1.1,123000,budget
+ernie-4.5-vl-28b-a3b,Novita AI,Ernie 4.5 Vl 28b A3b,ernie-4.5-vl-28b-a3b,0.14,0.56,30000,budget
+ernie-4.5-vl-28b-a3b-thinking,Novita AI,Ernie 4.5 Vl 28b A3b Thinking,ernie-4.5-vl-28b-a3b-thinking,0.39,0.39,131072,budget
+ernie-4.5-vl-424b-a47b,Novita AI,Ernie 4.5 Vl 424b A47b,ernie-4.5-vl-424b-a47b,0.42,1.25,123000,budget
+glm-4.5,Novita AI,Glm 4.5,glm-4.5,0.6,2.2,131072,budget
+glm-4.5-air,Novita AI,Glm 4.5 Air,glm-4.5-air,0.2,1.1,131072,budget
+glm-4.5v,Novita AI,Glm 4.5v,glm-4.5v,0.6,1.8,65536,budget
+glm-4.6,Novita AI,Glm 4.6,glm-4.6,0.4,1.75,204800,budget
+glm-4.6v,Novita AI,Glm 4.6v,glm-4.6v,0.3,0.9,131072,budget
+glm-4.7,Novita AI,Glm 4.7,glm-4.7,0.4,1.5,204800,budget
+hermes-2-pro-llama-3-8b,Novita AI,Hermes 2 Pro Llama 3 8b,hermes-2-pro-llama-3-8b,0.14,0.14,8192,budget
+kat-coder-pro,Novita AI,Kat Coder Pro,kat-coder-pro,0.3,1.2,256000,budget
+kimi-k2-0905,Novita AI,Kimi K2 0905,kimi-k2-0905,0.6,2.5,262144,budget
+kimi-k2-instruct,Novita AI,Kimi K2 Instruct,kimi-k2-instruct,0.6,2.5,131072,budget
+kimi-k2-thinking,Novita AI,Kimi K2 Thinking,kimi-k2-thinking,0.6,2.5,262144,budget
+l3-70b-euryale-v2.1,Novita AI,L3 70b Euryale V2.1,l3-70b-euryale-v2.1,1.48,1.48,8192,budget
+l3-8b-lunaris,Novita AI,L3 8b Lunaris,l3-8b-lunaris,0.05,0.05,8192,budget
+l31-70b-euryale-v2.2,Novita AI,L31 70b Euryale V2.2,l31-70b-euryale-v2.2,1.48,1.48,8192,budget
+llama-3-70b-instruct,Novita AI,Llama 3 70b Instruct,llama-3-70b-instruct,0.59,0.79,8192,budget
+llama-3-8b-instruct,Novita AI,Llama 3 8b Instruct,llama-3-8b-instruct,0.05,0.25,8192,budget
+llama-3.2-3b-instruct,Novita AI,Llama 3.2 3b Instruct,llama-3.2-3b-instruct,0.03,0.05,32768,budget
+llama-4-maverick-17b-128e-instruct-fp8,Novita AI,Llama 4 Maverick 17b 128e Instruct Fp8,llama-4-maverick-17b-128e-instruct-fp8,0.05,0.1,1048576,budget
+llama-4-scout-17b-16e-instruct,Novita AI,Llama 4 Scout 17b 16e Instruct,llama-4-scout-17b-16e-instruct,0.11,0.34,131072,budget
+mimo-v2-flash,Novita AI,Mimo V2 Flash,mimo-v2-flash,0.09,0.29,262144,budget
+minimax-m1-80k,Novita AI,Minimax M1 80k,minimax-m1-80k,0.1,0.1,1000000,budget
+minimax-m2,Novita AI,Minimax M2,minimax-m2,0.255,1.02,204800,budget
+minimax-m2.1,Novita AI,Minimax M2.1,minimax-m2.1,0.27,1.2,204800,budget
+mythomax-l2-13b,Novita AI,Mythomax L2 13b,mythomax-l2-13b,1.875,1.875,4096,budget
+paddleocr-vl,Novita AI,Paddleocr Vl,paddleocr-vl,0.02,0.02,16384,budget
+qwen-2.5-72b-instruct,Novita AI,Qwen 2.5 72b Instruct,qwen-2.5-72b-instruct,0.38,0.4,32000,budget
+qwen-mt-plus,Novita AI,Qwen Mt Plus,qwen-mt-plus,0.25,0.75,16384,budget
+qwen2.5-7b-instruct,Novita AI,Qwen2.5 7b Instruct,qwen2.5-7b-instruct,0.07,0.07,32000,budget
+qwen2.5-vl-72b-instruct,Novita AI,Qwen2.5 Vl 72b Instruct,qwen2.5-vl-72b-instruct,0.8,0.8,32768,budget
+qwen3-235b-a22b-fp8,Novita AI,Qwen3 235b A22b Fp8,qwen3-235b-a22b-fp8,0.2,0.8,40960,budget
+qwen3-235b-a22b-instruct-2507,Novita AI,Qwen3 235b A22b Instruct 2507,qwen3-235b-a22b-instruct-2507,0.264,1.06,131072,budget
+qwen3-235b-a22b-thinking-2507,Novita AI,Qwen3 235b A22b Thinking 2507,qwen3-235b-a22b-thinking-2507,0.11,0.6,131072,budget
+qwen3-30b-a3b-fp8,Novita AI,Qwen3 30b A3b Fp8,qwen3-30b-a3b-fp8,0.09,0.45,40960,budget
+qwen3-32b-fp8,Novita AI,Qwen3 32b Fp8,qwen3-32b-fp8,0.05,0.1,40960,budget
+qwen3-4b-fp8,Novita AI,Qwen3 4b Fp8,qwen3-4b-fp8,0.03,0.03,128000,budget
+qwen3-8b-fp8,Novita AI,Qwen3 8b Fp8,qwen3-8b-fp8,0.035,0.138,128000,budget
+qwen3-coder-30b-a3b-instruct,Novita AI,Qwen3 Coder 30b A3b Instruct,qwen3-coder-30b-a3b-instruct,0.15,0.6,160000,budget
+qwen3-coder-480b-a35b-instruct,Novita AI,Qwen3 Coder 480b A35b Instruct,qwen3-coder-480b-a35b-instruct,0.45,1.8,262144,budget
+qwen3-max,Novita AI,Qwen3 Max,qwen3-max,2.11,8.45,262144,standard
+qwen3-next-80b-a3b-instruct,Novita AI,Qwen3 Next 80b A3b Instruct,qwen3-next-80b-a3b-instruct,0.15,1.2,131072,budget
+qwen3-next-80b-a3b-thinking,Novita AI,Qwen3 Next 80b A3b Thinking,qwen3-next-80b-a3b-thinking,0.15,1.2,131072,budget
+qwen3-omni-30b-a3b-instruct,Novita AI,Qwen3 Omni 30b A3b Instruct,qwen3-omni-30b-a3b-instruct,0.25,0.97,65536,budget
+qwen3-omni-30b-a3b-thinking,Novita AI,Qwen3 Omni 30b A3b Thinking,qwen3-omni-30b-a3b-thinking,0.25,0.97,65536,budget
+qwen3-vl-235b-a22b-instruct,Novita AI,Qwen3 Vl 235b A22b Instruct,qwen3-vl-235b-a22b-instruct,0.4,1.6,131072,budget
+qwen3-vl-235b-a22b-thinking,Novita AI,Qwen3 Vl 235b A22b Thinking,qwen3-vl-235b-a22b-thinking,0.4,4,131072,standard
+qwen3-vl-30b-a3b-instruct,Novita AI,Qwen3 Vl 30b A3b Instruct,qwen3-vl-30b-a3b-instruct,0.15,0.6,131072,budget
+qwen3-vl-30b-a3b-thinking,Novita AI,Qwen3 Vl 30b A3b Thinking,qwen3-vl-30b-a3b-thinking,0.15,0.6,131072,budget
+qwen3-vl-8b-instruct,Novita AI,Qwen3 Vl 8b Instruct,qwen3-vl-8b-instruct,0.2,0.2,131072,budget
+r1v4-lite,Novita AI,R1v4 Lite,r1v4-lite,0.2,0.6,262144,budget
+wizardlm-2-8x22b,Novita AI,Wizardlm 2 8x22b,wizardlm-2-8x22b,0.62,0.62,65535,budget
+Meta-Llama-3_1-70B-Instruct,OVHcloud,Meta Llama 3_1 70B Instruct,Meta-Llama-3_1-70B-Instruct,0.67,0.67,131000,budget
+Meta-Llama-3_3-70B-Instruct,OVHcloud,Meta Llama 3_3 70B Instruct,Meta-Llama-3_3-70B-Instruct,0.67,0.67,131000,budget
+Mistral-7B-Instruct-v0.3,OVHcloud,Mistral 7B Instruct V0.3,Mistral-7B-Instruct-v0.3,0.1,0.1,127000,budget
+Mistral-Nemo-Instruct-2407,OVHcloud,Mistral Nemo Instruct 2407,Mistral-Nemo-Instruct-2407,0.02,0.04,118000,budget
+Mistral-Small-3.2-24B-Instruct-2506,OVHcloud,Mistral Small 3.2 24B Instruct 2506,Mistral-Small-3.2-24B-Instruct-2506,0.075,0.2,128000,budget
+Qwen2.5-Coder-32B-Instruct,OVHcloud,Qwen2.5 Coder 32B Instruct,Qwen2.5-Coder-32B-Instruct,0.12,0.3,32000,budget
+Qwen2.5-VL-72B-Instruct,OVHcloud,Qwen2.5 VL 72B Instruct,Qwen2.5-VL-72B-Instruct,0.91,0.91,32000,budget
+llava-v1.6-mistral-7b-hf,OVHcloud,Llava V1.6 Mistral 7b Hf,llava-v1.6-mistral-7b-hf,0.29,0.29,32000,budget
+mamba-codestral-7B-v0.1,OVHcloud,Mamba Codestral 7B V0.1,mamba-codestral-7B-v0.1,0.19,0.19,256000,budget
+gpt-3.5-turbo,OpenAI,GPT-3.5 Turbo,gpt-3.5-turbo,0.5,1.5,16385,budget
+gpt-3.5-turbo-0613,OpenAI,OpenAI: GPT-3.5 Turbo (older v0613),gpt-3.5-turbo-0613,1.5,2,4095,budget
+gpt-3.5-turbo-16k,OpenAI,GPT-3.5 Turbo 16K,gpt-3.5-turbo-16k,3,4,16384,standard
+gpt-3.5-turbo-instruct,OpenAI,OpenAI: GPT-3.5 Turbo Instruct,gpt-3.5-turbo-instruct,1.5,2,4095,budget
+gpt-4,OpenAI,GPT-4,gpt-4,30,60,8192,premium
+gpt-4-0314,OpenAI,OpenAI: GPT-4 (older v0314),gpt-4-0314,30,60,8191,premium
+gpt-4-1106-preview,OpenAI,OpenAI: GPT-4 Turbo (older v1106),gpt-4-1106-preview,10,30,128000,premium
+gpt-4-32k,OpenAI,GPT-4 32K,gpt-4-32k,60,120,32768,premium
+gpt-4-turbo,OpenAI,GPT-4 Turbo,gpt-4-turbo,10,30,128000,premium
+gpt-4-turbo-preview,OpenAI,OpenAI: GPT-4 Turbo Preview,gpt-4-turbo-preview,10,30,128000,premium
+gpt-4.1,OpenAI,GPT-4.1,gpt-4.1,2,8,128000,premium
+gpt-4.1-mini,OpenAI,OpenAI: GPT-4.1 Mini,gpt-4.1-mini,0.4,1.6,1047576,budget
+gpt-4.1-nano,OpenAI,OpenAI: GPT-4.1 Nano,gpt-4.1-nano,0.1,0.4,1047576,budget
+gpt-4o,OpenAI,GPT-4o,gpt-4o,2.5,10,128000,premium
+gpt-4o-2024-05-13,OpenAI,OpenAI: GPT-4o (2024-05-13),gpt-4o-2024-05-13,5,15,128000,premium
+gpt-4o-2024-08-06,OpenAI,OpenAI: GPT-4o (2024-08-06),gpt-4o-2024-08-06,2.75,11,128000,standard
+gpt-4o-2024-11-20,OpenAI,OpenAI: GPT-4o (2024-11-20),gpt-4o-2024-11-20,2.75,11,128000,standard
+gpt-4o-audio-preview,OpenAI,OpenAI: GPT-4o Audio,gpt-4o-audio-preview,2.5,10,128000,standard
+gpt-4o-mini,OpenAI,GPT-4o Mini,gpt-4o-mini,0.15,0.6,128000,budget
+gpt-4o-mini-2024-07-18,OpenAI,OpenAI: GPT-4o-mini (2024-07-18),gpt-4o-mini-2024-07-18,0.165,0.66,128000,budget
+gpt-4o-mini-search-preview,OpenAI,OpenAI: GPT-4o-mini Search Preview,gpt-4o-mini-search-preview,0.15,0.6,128000,budget
+gpt-4o-search-preview,OpenAI,OpenAI: GPT-4o Search Preview,gpt-4o-search-preview,2.5,10,128000,standard
+gpt-5,OpenAI,OpenAI: GPT-5,gpt-5,1.25,10,400000,standard
+gpt-5-2025-08-07,OpenAI,GPT 5 2025 08 07,gpt-5-2025-08-07,1.375,11,272000,standard
+gpt-5-chat,OpenAI,OpenAI: GPT-5 Chat,gpt-5-chat,1.25,10,128000,standard
+gpt-5-chat-latest,OpenAI,GPT 5 Chat Latest,gpt-5-chat-latest,1.25,10,128000,standard
+gpt-5-codex,OpenAI,OpenAI: GPT-5 Codex,gpt-5-codex,1.25,10,400000,standard
+gpt-5-image,OpenAI,OpenAI: GPT-5 Image,gpt-5-image,10,10,400000,premium
+gpt-5-image-mini,OpenAI,OpenAI: GPT-5 Image Mini,gpt-5-image-mini,2.5,2,400000,standard
+gpt-5-mini,OpenAI,GPT-5 Mini,gpt-5-mini,0.25,2,128000,standard
+gpt-5-nano,OpenAI,OpenAI: GPT-5 Nano,gpt-5-nano,0.05,0.4,400000,budget
+gpt-5-nano-2025-08-07,OpenAI,GPT 5 Nano 2025 08 07,gpt-5-nano-2025-08-07,0.055,0.44,272000,budget
+gpt-5-pro,OpenAI,OpenAI: GPT-5 Pro,gpt-5-pro,15,120,400000,premium
+gpt-5-pro-2025-10-06,OpenAI,GPT 5 Pro 2025 10 06,gpt-5-pro-2025-10-06,15,120,128000,premium
+gpt-5-search-api,OpenAI,GPT 5 Search Api,gpt-5-search-api,1.25,10,272000,standard
+gpt-5-search-api-2025-10-14,OpenAI,GPT 5 Search Api 2025 10 14,gpt-5-search-api-2025-10-14,1.25,10,272000,standard
+gpt-5.1,OpenAI,OpenAI: GPT-5.1,gpt-5.1,1.38,11,400000,standard
+gpt-5.1-2025-11-13,OpenAI,GPT 5.1 2025 11 13,gpt-5.1-2025-11-13,1.25,10,272000,standard
+gpt-5.1-chat,OpenAI,OpenAI: GPT-5.1 Chat,gpt-5.1-chat,1.38,11,128000,standard
+gpt-5.1-chat-latest,OpenAI,GPT 5.1 Chat Latest,gpt-5.1-chat-latest,1.25,10,128000,standard
+gpt-5.1-codex,OpenAI,OpenAI: GPT-5.1-Codex,gpt-5.1-codex,1.38,11,400000,standard
+gpt-5.1-codex-max,OpenAI,OpenAI: GPT-5.1-Codex-Max,gpt-5.1-codex-max,1.25,10,400000,standard
+gpt-5.1-codex-mini,OpenAI,OpenAI: GPT-5.1-Codex-Mini,gpt-5.1-codex-mini,0.275,2.2,400000,budget
+gpt-5.2,OpenAI,GPT-5.2,gpt-5.2,1.75,14,200000,premium
+gpt-5.2-chat,OpenAI,OpenAI: GPT-5.2 Chat,gpt-5.2-chat,1.75,14,128000,standard
+gpt-5.2-codex,OpenAI,OpenAI: GPT-5.2-Codex,gpt-5.2-codex,1.75,14,400000,standard
+gpt-5.2-pro,OpenAI,OpenAI: GPT-5.2 Pro,gpt-5.2-pro,21,168,400000,premium
+gpt-5.3-chat-latest,OpenAI,GPT 5.3 Chat Latest,gpt-5.3-chat-latest,1.75,14,128000,standard
+gpt-5.3-codex,OpenAI,GPT 5.3 Codex,gpt-5.3-codex,1.75,14,272000,standard
+gpt-5.4,OpenAI,GPT 5.4,gpt-5.4,2.5,15,1050000,standard
+gpt-5.4-2026-03-05,OpenAI,GPT 5.4 2026 03 05,gpt-5.4-2026-03-05,2.5,15,1050000,standard
+gpt-5.4-mini,OpenAI,GPT 5.4 Mini,gpt-5.4-mini,0.75,4.5,272000,standard
+gpt-5.4-nano,OpenAI,GPT 5.4 Nano,gpt-5.4-nano,0.2,1.25,272000,budget
+gpt-5.4-pro,OpenAI,GPT 5.4 Pro,gpt-5.4-pro,30,180,1050000,premium
+gpt-5.4-pro-2026-03-05,OpenAI,GPT 5.4 Pro 2026 03 05,gpt-5.4-pro-2026-03-05,30,180,1050000,premium
+gpt-5.6-luna,OpenAI,GPT-5.6 Luna,gpt-5.6-luna,0.2,1.2,400000,budget
+gpt-5.6-sol,OpenAI,GPT-5.6 Sol,gpt-5.6-sol,5,30,400000,premium
+gpt-5.6-terra,OpenAI,GPT-5.6 Terra,gpt-5.6-terra,2,12,400000,standard
+gpt-audio,OpenAI,OpenAI: GPT Audio,gpt-audio,2.5,10,128000,standard
+gpt-audio-mini,OpenAI,OpenAI: GPT Audio Mini,gpt-audio-mini,0.6,2.4,128000,budget
+gpt-oss-120b,OpenAI,OpenAI: gpt-oss-120b,gpt-oss-120b,0.15,0.6,131072,budget
+gpt-oss-20b,OpenAI,OpenAI: gpt-oss-20b,gpt-oss-20b,0.04,0.15,131072,budget
+gpt-oss-safeguard-20b,OpenAI,OpenAI: gpt-oss-safeguard-20b,gpt-oss-safeguard-20b,0.075,0.3,131072,budget
+o1,OpenAI,o1,o1,15,60,200000,premium
+o1-mini,OpenAI,o1 Mini,o1-mini,1.21,4.84,128000,standard
+o1-pro,OpenAI,OpenAI: o1-pro,o1-pro,150,600,200000,premium
+o3,OpenAI,OpenAI: o3,o3,2,8,200000,standard
+o3-2025-04-16,OpenAI,o3 2025 04 16,o3-2025-04-16,2,8,200000,standard
+o3-deep-research,OpenAI,OpenAI: o3 Deep Research,o3-deep-research,10,40,200000,premium
+o3-deep-research-2025-06-26,OpenAI,o3 Deep Research 2025 06 26,o3-deep-research-2025-06-26,10,40,200000,premium
+o3-mini,OpenAI,OpenAI: o3 Mini,o3-mini,1.1,4.4,200000,standard
+o3-mini-2025-01-31,OpenAI,o3 Mini 2025 01 31,o3-mini-2025-01-31,1.21,4.84,200000,standard
+o3-mini-high,OpenAI,OpenAI: o3 Mini High,o3-mini-high,1.1,4.4,200000,standard
+o3-pro,OpenAI,OpenAI: o3 Pro,o3-pro,20,80,200000,premium
+o3-pro-2025-06-10,OpenAI,o3 Pro 2025 06 10,o3-pro-2025-06-10,20,80,200000,premium
+o4-mini,OpenAI,OpenAI: o4 Mini,o4-mini,1.1,4.4,200000,standard
+o4-mini-2025-04-16,OpenAI,o4 Mini 2025 04 16,o4-mini-2025-04-16,1.1,4.4,200000,standard
+o4-mini-deep-research,OpenAI,OpenAI: o4 Mini Deep Research,o4-mini-deep-research,2,8,200000,standard
+o4-mini-deep-research-2025-06-26,OpenAI,o4 Mini Deep Research 2025 06 26,o4-mini-deep-research-2025-06-26,2,8,200000,standard
+o4-mini-high,OpenAI,OpenAI: o4 Mini High,o4-mini-high,1.1,4.4,200000,standard
+openai.gpt-oss-120b-1:0,OpenAI,Openai.GPT Oss 120b 1:0,openai.gpt-oss-120b-1:0,0.15,0.6,128000,budget
+openai.gpt-oss-20b-1:0,OpenAI,Openai.GPT Oss 20b 1:0,openai.gpt-oss-20b-1:0,0.07,0.3,128000,budget
+openai.gpt-oss-safeguard-120b,OpenAI,Openai.GPT Oss Safeguard 120b,openai.gpt-oss-safeguard-120b,0.15,0.6,128000,budget
+openai.gpt-oss-safeguard-20b,OpenAI,Openai.GPT Oss Safeguard 20b,openai.gpt-oss-safeguard-20b,0.07,0.2,128000,budget
+glm-4.6:exacto,OpenRouter,Glm 4.6:Exacto,glm-4.6:exacto,0.45,1.9,202800,budget
+glm-4.7-flash,OpenRouter,Glm 4.7 Flash,glm-4.7-flash,0.07,0.4,200000,budget
+kimi-k2.5,OpenRouter,Kimi K2.5,kimi-k2.5,0.6,3,262144,budget
+minimax-m2.5,OpenRouter,Minimax M2.5,minimax-m2.5,0.3,1.1,196608,budget
+mistral-small-3.1-24b-instruct,OpenRouter,Mistral Small 3.1 24b Instruct,mistral-small-3.1-24b-instruct,0.1,0.3,32000,budget
+mistral-small-3.2-24b-instruct,OpenRouter,Mistral Small 3.2 24b Instruct,mistral-small-3.2-24b-instruct,0.1,0.3,32000,budget
+qwen-2.5-coder-32b-instruct,OpenRouter,Qwen 2.5 Coder 32b Instruct,qwen-2.5-coder-32b-instruct,0.18,0.18,33792,budget
+qwen-vl-plus,OpenRouter,Qwen Vl Plus,qwen-vl-plus,0.21,0.63,8192,budget
+qwen3-235b-a22b-2507,OpenRouter,Qwen3 235b A22b 2507,qwen3-235b-a22b-2507,0.071,0.1,262144,budget
+qwen3-coder-plus,OpenRouter,Qwen3 Coder Plus,qwen3-coder-plus,1,5,997952,standard
+qwen3.5-122b-a10b,OpenRouter,Qwen3.5 122b A10b,qwen3.5-122b-a10b,0.4,2,262144,budget
+qwen3.5-27b,OpenRouter,Qwen3.5 27b,qwen3.5-27b,0.3,2.4,262144,budget
+qwen3.5-35b-a3b,OpenRouter,Qwen3.5 35b A3b,qwen3.5-35b-a3b,0.25,2,262144,budget
+qwen3.5-397b-a17b,OpenRouter,Qwen3.5 397b A17b,qwen3.5-397b-a17b,0.6,3.6,262144,standard
+qwen3.5-flash-02-23,OpenRouter,Qwen3.5 Flash 02 23,qwen3.5-flash-02-23,0.1,0.4,1000000,budget
+qwen3.5-plus-02-15,OpenRouter,Qwen3.5 Plus 02 15,qwen3.5-plus-02-15,0.4,2.4,1000000,budget
+remm-slerp-l2-13b,OpenRouter,Remm Slerp L2 13b,remm-slerp-l2-13b,1.875,1.875,6144,budget
+router,OpenRouter,Router,router,0.85,3.4,131072,standard
+ui-tars-1.5-7b,OpenRouter,Ui Tars 1.5 7b,ui-tars-1.5-7b,0.1,0.2,131072,budget
+weaver,OpenRouter,Weaver,weaver,5.625,5.625,8000,standard
+cohere.command-a-03-2025,Oracle Cloud,Cohere.Command A 03 2025,cohere.command-a-03-2025,1.56,1.56,256000,budget
+cohere.command-a-reasoning-08-2025,Oracle Cloud,Cohere.Command A Reasoning 08 2025,cohere.command-a-reasoning-08-2025,1.56,1.56,256000,budget
+cohere.command-a-translate-08-2025,Oracle Cloud,Cohere.Command A Translate 08 2025,cohere.command-a-translate-08-2025,0.09,0.09,256000,budget
+cohere.command-a-vision-07-2025,Oracle Cloud,Cohere.Command A Vision 07 2025,cohere.command-a-vision-07-2025,1.56,1.56,128000,budget
+cohere.command-latest,Oracle Cloud,Cohere.Command Latest,cohere.command-latest,1.56,1.56,128000,budget
+cohere.command-plus-latest,Oracle Cloud,Cohere.Command Plus Latest,cohere.command-plus-latest,1.56,1.56,128000,budget
+cohere.command-r-08-2024,Oracle Cloud,Cohere.Command R 08 2024,cohere.command-r-08-2024,0.15,0.15,128000,budget
+cohere.command-r-plus-08-2024,Oracle Cloud,Cohere.Command R Plus 08 2024,cohere.command-r-plus-08-2024,1.56,1.56,128000,budget
+google.gemini-2.5-flash,Oracle Cloud,Google.Gemini 2.5 Flash,google.gemini-2.5-flash,0.15,0.6,1048576,budget
+google.gemini-2.5-flash-lite,Oracle Cloud,Google.Gemini 2.5 Flash Lite,google.gemini-2.5-flash-lite,0.075,0.3,1048576,budget
+google.gemini-2.5-pro,Oracle Cloud,Google.Gemini 2.5 Pro,google.gemini-2.5-pro,1.25,10,1048576,standard
+meta.llama-3.1-405b-instruct,Oracle Cloud,Meta.Llama 3.1 405b Instruct,meta.llama-3.1-405b-instruct,10.68,10.68,128000,premium
+meta.llama-3.1-70b-instruct,Oracle Cloud,Meta.Llama 3.1 70b Instruct,meta.llama-3.1-70b-instruct,0.72,0.72,128000,budget
+meta.llama-3.2-11b-vision-instruct,Oracle Cloud,Meta.Llama 3.2 11b Vision Instruct,meta.llama-3.2-11b-vision-instruct,2,2,128000,standard
+meta.llama-3.2-90b-vision-instruct,Oracle Cloud,Meta.Llama 3.2 90b Vision Instruct,meta.llama-3.2-90b-vision-instruct,2,2,128000,standard
+meta.llama-3.3-70b-instruct,Oracle Cloud,Meta.Llama 3.3 70b Instruct,meta.llama-3.3-70b-instruct,0.72,0.72,128000,budget
+meta.llama-3.3-70b-instruct-fp8-dynamic,Oracle Cloud,Meta.Llama 3.3 70b Instruct Fp8 Dynamic,meta.llama-3.3-70b-instruct-fp8-dynamic,0.72,0.72,128000,budget
+meta.llama-4-maverick-17b-128e-instruct-fp8,Oracle Cloud,Meta.Llama 4 Maverick 17b 128e Instruct Fp8,meta.llama-4-maverick-17b-128e-instruct-fp8,0.72,0.72,512000,budget
+meta.llama-4-scout-17b-16e-instruct,Oracle Cloud,Meta.Llama 4 Scout 17b 16e Instruct,meta.llama-4-scout-17b-16e-instruct,0.72,0.72,192000,budget
+xai.grok-3,Oracle Cloud,Xai.Grok 3,xai.grok-3,3,15,131072,standard
+xai.grok-3-fast,Oracle Cloud,Xai.Grok 3 Fast,xai.grok-3-fast,5,25,131072,premium
+xai.grok-3-mini,Oracle Cloud,Xai.Grok 3 Mini,xai.grok-3-mini,0.3,0.5,131072,budget
+xai.grok-3-mini-fast,Oracle Cloud,Xai.Grok 3 Mini Fast,xai.grok-3-mini-fast,0.6,4,131072,standard
+xai.grok-4,Oracle Cloud,Xai.Grok 4,xai.grok-4,3,15,128000,standard
+xai.grok-4-fast,Oracle Cloud,Xai.Grok 4 Fast,xai.grok-4-fast,5,25,131072,premium
+xai.grok-4.1-fast,Oracle Cloud,Xai.Grok 4.1 Fast,xai.grok-4.1-fast,5,25,131072,premium
+xai.grok-4.20,Oracle Cloud,Xai.Grok 4.20,xai.grok-4.20,3,15,131072,standard
+xai.grok-4.20-multi-agent,Oracle Cloud,Xai.Grok 4.20 Multi Agent,xai.grok-4.20-multi-agent,3,15,131072,standard
+xai.grok-code-fast-1,Oracle Cloud,Xai.Grok Code Fast 1,xai.grok-code-fast-1,5,25,131072,premium
+codellama-34b-instruct,Perplexity,Codellama 34b Instruct,codellama-34b-instruct,0.35,1.4,16384,budget
+codellama-70b-instruct,Perplexity,Codellama 70b Instruct,codellama-70b-instruct,0.7,2.8,16384,budget
+llama-3.1-sonar-huge-128k-online,Perplexity,Llama 3.1 Sonar Huge 128k Online,llama-3.1-sonar-huge-128k-online,5,5,127072,standard
+llama-3.1-sonar-large-128k-chat,Perplexity,Llama 3.1 Sonar Large 128k Chat,llama-3.1-sonar-large-128k-chat,1,1,131072,budget
+llama-3.1-sonar-large-128k-online,Perplexity,Llama 3.1 Sonar Large 128k Online,llama-3.1-sonar-large-128k-online,1,1,127072,budget
+llama-3.1-sonar-small-128k-chat,Perplexity,Llama 3.1 Sonar Small 128k Chat,llama-3.1-sonar-small-128k-chat,0.2,0.2,131072,budget
+llama-3.1-sonar-small-128k-online,Perplexity,Llama 3.1 Sonar Small 128k Online,llama-3.1-sonar-small-128k-online,0.2,0.2,127072,budget
+mistral-7b-instruct,Perplexity,Mistral 7b Instruct,mistral-7b-instruct,0.13,0.13,4096,budget
+pplx-70b-chat,Perplexity,Pplx 70b Chat,pplx-70b-chat,0.7,2.8,4096,budget
+pplx-70b-online,Perplexity,Pplx 70b Online,pplx-70b-online,0,2.8,4096,budget
+pplx-7b-chat,Perplexity,Pplx 7b Chat,pplx-7b-chat,0.07,0.28,8192,budget
+pplx-7b-online,Perplexity,Pplx 7b Online,pplx-7b-online,0,0.28,4096,budget
+sonar-deep-research,Perplexity,Sonar Deep Research,sonar-deep-research,2,8,128000,standard
+sonar-medium-chat,Perplexity,Sonar Medium Chat,sonar-medium-chat,0.6,1.8,16384,budget
+sonar-medium-online,Perplexity,Sonar Medium Online,sonar-medium-online,0,1.8,12000,budget
+sonar-small-chat,Perplexity,Sonar Small Chat,sonar-small-chat,0.07,0.28,16384,budget
+sonar-small-online,Perplexity,Sonar Small Online,sonar-small-online,0,0.28,12000,budget
+claude-4.5-sonnet,Replicate,Claude 4.5 Sonnet,claude-4.5-sonnet,3,15,128000,standard
+gemini-3-pro,Replicate,Gemini 3 Pro,gemini-3-pro,2,12,128000,standard
+granite-3.3-8b-instruct,Replicate,Granite 3.3 8b Instruct,granite-3.3-8b-instruct,0.03,0.25,128000,budget
+llama-2-13b,Replicate,Llama 2 13b,llama-2-13b,0.1,0.5,4096,budget
+llama-2-13b-chat,Replicate,Llama 2 13b Chat,llama-2-13b-chat,0.1,0.5,4096,budget
+llama-2-70b,Replicate,Llama 2 70b,llama-2-70b,0.65,2.75,4096,budget
+llama-2-70b-chat,Replicate,Llama 2 70b Chat,llama-2-70b-chat,0.7,2.8,4096,budget
+llama-2-7b,Replicate,Llama 2 7b,llama-2-7b,0.05,0.25,4096,budget
+llama-2-7b-chat,Replicate,Llama 2 7b Chat,llama-2-7b-chat,0.05,0.25,4096,budget
+mistral-7b-instruct-v0.2,Replicate,Mistral 7b Instruct V0.2,mistral-7b-instruct-v0.2,0.05,0.25,4096,budget
+mistral-7b-v0.1,Replicate,Mistral 7b V0.1,mistral-7b-v0.1,0.05,0.25,4096,budget
+mixtral-8x7b-instruct-v0.1,Replicate,Mixtral 8x7b Instruct V0.1,mixtral-8x7b-instruct-v0.1,0.3,1,4096,budget
+Llama-4-Maverick-17B-128E-Instruct,SambaNova,Llama 4 Maverick 17B 128E Instruct,Llama-4-Maverick-17B-128E-Instruct,0.63,1.8,131072,budget
+Meta-Llama-3.1-405B-Instruct,SambaNova,Meta Llama 3.1 405B Instruct,Meta-Llama-3.1-405B-Instruct,5.33,16,16384,standard
+Meta-Llama-3.1-8B-Instruct,SambaNova,Meta Llama 3.1 8B Instruct,Meta-Llama-3.1-8B-Instruct,0.3,0.61,16384,budget
+Meta-Llama-3.2-1B-Instruct,SambaNova,Meta Llama 3.2 1B Instruct,Meta-Llama-3.2-1B-Instruct,0.04,0.08,16384,budget
+Meta-Llama-3.2-3B-Instruct,SambaNova,Meta Llama 3.2 3B Instruct,Meta-Llama-3.2-3B-Instruct,0.08,0.16,4096,budget
+Meta-Llama-3.3-70B-Instruct,SambaNova,Meta Llama 3.3 70B Instruct,Meta-Llama-3.3-70B-Instruct,0.6,1.2,131072,budget
+Meta-Llama-Guard-3-8B,SambaNova,Meta Llama Guard 3 8B,Meta-Llama-Guard-3-8B,0.3,0.3,16384,budget
+QwQ-32B,SambaNova,QwQ 32B,QwQ-32B,0.15,0.4,16384,budget
+Qwen3-32B,SambaNova,Qwen3 32B,Qwen3-32B,0.1,0.28,8192,budget
+DeepSeek-R1-0528-tput,Together AI,DeepSeek R1 0528 Tput,DeepSeek-R1-0528-tput,0.55,2.19,128000,budget
+DeepSeek-V3,Together AI,DeepSeek V3,DeepSeek-V3,0.38,0.89,65536,budget
+GLM-4.5-Air-FP8,Together AI,GLM 4.5 Air FP8,GLM-4.5-Air-FP8,0.2,1.1,128000,budget
+GLM-4.6,Together AI,GLM 4.6,GLM-4.6,0.6,2.2,200000,budget
+GLM-4.7,Together AI,GLM 4.7,GLM-4.7,0.45,2,200000,budget
+Kimi-K2-Instruct-0905,Together AI,Kimi K2 Instruct 0905,Kimi-K2-Instruct-0905,0.5,2,262144,standard
+Kimi-K2.5,Together AI,Kimi K2.5,Kimi-K2.5,0.5,2.8,256000,budget
+Llama-3.3-70B-Instruct-Turbo,Together AI,Llama 3.3 70B Instruct Turbo,Llama-3.3-70B-Instruct-Turbo,0.13,0.39,128000,budget
+Llama-4-Maverick-17B-128E-Instruct-FP8,Together AI,Llama 4 Maverick 17B 128E Instruct FP8,Llama-4-Maverick-17B-128E-Instruct-FP8,1.41,0.35,128000,budget
+Meta-Llama-3.1-405B-Instruct-Turbo,Together AI,Meta Llama 3.1 405B Instruct Turbo,Meta-Llama-3.1-405B-Instruct-Turbo,3.5,3.5,128000,standard
+Meta-Llama-3.1-70B-Instruct-Turbo,Together AI,Meta Llama 3.1 70B Instruct Turbo,Meta-Llama-3.1-70B-Instruct-Turbo,0.1,0.28,128000,budget
+Meta-Llama-3.1-8B-Instruct-Turbo,Together AI,Meta Llama 3.1 8B Instruct Turbo,Meta-Llama-3.1-8B-Instruct-Turbo,0.02,0.03,128000,budget
+Mixtral-8x7B-Instruct-v0.1,Together AI,Mixtral 8x7B Instruct V0.1,Mixtral-8x7B-Instruct-v0.1,0.15,0.15,128000,budget
+Qwen3-235B-A22B-Instruct-2507-tput,Together AI,Qwen3 235B A22B Instruct 2507 Tput,Qwen3-235B-A22B-Instruct-2507-tput,0.2,6,262000,standard
+Qwen3-235B-A22B-fp8-tput,Together AI,Qwen3 235B A22B Fp8 Tput,Qwen3-235B-A22B-fp8-tput,0.2,0.6,40000,budget
+Qwen3-Coder-480B-A35B-Instruct-FP8,Together AI,Qwen3 Coder 480B A35B Instruct FP8,Qwen3-Coder-480B-A35B-Instruct-FP8,2,2,256000,standard
+Qwen3-Next-80B-A3B-Instruct,Together AI,Qwen3 Next 80B A3B Instruct,Qwen3-Next-80B-A3B-Instruct,0.14,1.4,262144,budget
+Qwen3-Next-80B-A3B-Thinking,Together AI,Qwen3 Next 80B A3B Thinking,Qwen3-Next-80B-A3B-Thinking,0.14,1.4,262144,budget
+Qwen3.5-397B-A17B,Together AI,Qwen3.5 397B A17B,Qwen3.5-397B-A17B,0.6,3.6,262144,standard
+llama-3.1-70b-instruct,Together AI,Llama 3.1 70b Instruct,llama-3.1-70b-instruct,1,1,131072,budget
+llama-3.1-8b-instruct,Together AI,Llama 3.1 8b Instruct,llama-3.1-8b-instruct,0.2,0.2,16384,budget
+llama-3.3-70b-instruct,Together AI,Llama 3.3 70b Instruct,llama-3.3-70b-instruct,0.135,0.4,131072,budget
+together-ai-21.1b-41b,Together AI,Together Ai 21.1b 41b,together-ai-21.1b-41b,0.8,0.8,128000,budget
+together-ai-4.1b-8b,Together AI,Together Ai 4.1b 8b,together-ai-4.1b-8b,0.2,0.2,128000,budget
+together-ai-41.1b-80b,Together AI,Together Ai 41.1b 80b,together-ai-41.1b-80b,0.9,0.9,128000,budget
+together-ai-8.1b-21b,Together AI,Together Ai 8.1b 21b,together-ai-8.1b-21b,0.3,0.3,1000,budget
+together-ai-81.1b-110b,Together AI,Together Ai 81.1b 110b,together-ai-81.1b-110b,1.8,1.8,128000,budget
+together-ai-up-to-4b,Together AI,Together Ai Up To 4b,together-ai-up-to-4b,0.1,0.1,128000,budget
+claude-3-7-sonnet,Vercel,Claude 3 7 Sonnet,claude-3-7-sonnet,3,15,200000,standard
+claude-3.5-haiku,Vercel,Claude 3.5 Haiku,claude-3.5-haiku,1,5,200000,standard
+codestral,Vercel,Codestral,codestral,0.3,0.9,256000,budget
+command-a,Vercel,Command A,command-a,2.5,10,256000,standard
+command-r,Vercel,Command R,command-r,0.15,0.6,128000,budget
+command-r-plus,Vercel,Command R Plus,command-r-plus,3,15,128000,standard
+deepseek-v3,Vercel,Deepseek V3,deepseek-v3,1.14,4.56,128000,budget
+gemini-2.0-flash-lite,Vercel,Gemini 2.0 Flash Lite,gemini-2.0-flash-lite,0.075,0.3,1048576,budget
+gemma-2-9b,Vercel,Gemma 2 9b,gemma-2-9b,0.2,0.2,8192,budget
+grok-3-fast,Vercel,Grok 3 Fast,grok-3-fast,5,25,131072,premium
+kimi-k2,Vercel,Kimi K2,kimi-k2,0.55,2.2,131072,budget
+llama-3-70b,Vercel,Llama 3 70b,llama-3-70b,0.65,2.75,8192,budget
+llama-3-8b,Vercel,Llama 3 8b,llama-3-8b,0.05,0.25,8192,budget
+llama-3.1-70b,Vercel,Llama 3.1 70b,llama-3.1-70b,0.72,0.72,128000,budget
+llama-3.2-11b,Vercel,Llama 3.2 11b,llama-3.2-11b,0.16,0.16,128000,budget
+llama-3.2-1b,Vercel,Llama 3.2 1b,llama-3.2-1b,0.1,0.1,128000,budget
+llama-3.2-90b,Vercel,Llama 3.2 90b,llama-3.2-90b,0.72,0.72,128000,budget
+llama-3.3-70b,Vercel,Llama 3.3 70b,llama-3.3-70b,0.85,1.2,128000,budget
+magistral-medium,Vercel,Magistral Medium,magistral-medium,2,5,128000,standard
+magistral-small,Vercel,Magistral Small,magistral-small,0.5,1.5,128000,budget
+mercury-coder-small,Vercel,Mercury Coder Small,mercury-coder-small,0.25,1,32000,budget
+ministral-3b,Vercel,Ministral 3b,ministral-3b,0.04,0.04,128000,budget
+ministral-8b,Vercel,Ministral 8b,ministral-8b,0.1,0.1,128000,budget
+mistral-saba-24b,Vercel,Mistral Saba 24b,mistral-saba-24b,0.79,0.79,32768,budget
+mistral-small,Vercel,Mistral Small,mistral-small,1,3,32000,budget
+morph-v3-fast,Vercel,Morph V3 Fast,morph-v3-fast,0.8,1.2,32768,budget
+morph-v3-large,Vercel,Morph V3 Large,morph-v3-large,0.9,1.9,32768,budget
+nova-lite,Vercel,Nova Lite,nova-lite,0.06,0.24,300000,budget
+nova-micro,Vercel,Nova Micro,nova-micro,0.035,0.14,128000,budget
+nova-pro,Vercel,Nova Pro,nova-pro,0.8,3.2,300000,standard
+pixtral-12b,Vercel,Pixtral 12b,pixtral-12b,0.15,0.15,128000,budget
+pixtral-large,Vercel,Pixtral Large,pixtral-large,2,6,128000,standard
+qwen-3-14b,Vercel,Qwen 3 14b,qwen-3-14b,0.08,0.24,40960,budget
+qwen-3-235b,Vercel,Qwen 3 235b,qwen-3-235b,0.2,0.6,40960,budget
+qwen-3-30b,Vercel,Qwen 3 30b,qwen-3-30b,0.1,0.3,40960,budget
+qwen-3-32b,Vercel,Qwen 3 32b,qwen-3-32b,0.4,0.8,40960,budget
+qwen3-coder,Vercel,Qwen3 Coder,qwen3-coder,0.22,0.95,262144,budget
+sonar,Vercel,Sonar,sonar,1,1,127000,budget
+sonar-pro,Vercel,Sonar Pro,sonar-pro,3,15,200000,standard
+sonar-reasoning,Vercel,Sonar Reasoning,sonar-reasoning,1,5,127000,standard
+sonar-reasoning-pro,Vercel,Sonar Reasoning Pro,sonar-reasoning-pro,2,8,127000,standard
+v0-1.0-md,Vercel,V0 1.0 Md,v0-1.0-md,3,15,128000,standard
+v0-1.5-md,Vercel,V0 1.5 Md,v0-1.5-md,3,15,128000,standard
+DeepSeek-V3-0324,Weights & Biases,DeepSeek V3 0324,DeepSeek-V3-0324,0.25,0.88,161000,premium
+DeepSeek-V3.1,Weights & Biases,DeepSeek V3.1,DeepSeek-V3.1,0.27,1,128000,premium
+GLM-4.5,Weights & Biases,GLM 4.5,GLM-4.5,0.4,1.6,131072,premium
+Kimi-K2-Instruct,Weights & Biases,Kimi K2 Instruct,Kimi-K2-Instruct,0.5,2,128000,budget
+Llama-3.1-8B-Instruct,Weights & Biases,Llama 3.1 8B Instruct,Llama-3.1-8B-Instruct,0.03,0.03,128000,premium
+Llama-3.3-70B-Instruct,Weights & Biases,Llama 3.3 70B Instruct,Llama-3.3-70B-Instruct,0.71,0.71,128000,premium
+Llama-4-Scout-17B-16E-Instruct,Weights & Biases,Llama 4 Scout 17B 16E Instruct,Llama-4-Scout-17B-16E-Instruct,0.2,0.78,64000,premium
+Phi-4-mini-instruct,Weights & Biases,Phi 4 Mini Instruct,Phi-4-mini-instruct,0.075,0.3,128000,premium
+Qwen3-235B-A22B-Instruct-2507,Weights & Biases,Qwen3 235B A22B Instruct 2507,Qwen3-235B-A22B-Instruct-2507,0.09,0.6,262144,premium
+Qwen3-235B-A22B-Thinking-2507,Weights & Biases,Qwen3 235B A22B Thinking 2507,Qwen3-235B-A22B-Thinking-2507,0.3,2.9,262144,premium
+Qwen3-Coder-480B-A35B-Instruct,Weights & Biases,Qwen3 Coder 480B A35B Instruct,Qwen3-Coder-480B-A35B-Instruct,0.4,1.6,262144,premium
+glm-4-32b-0414-128k,Zhipu AI,Glm 4 32b 0414 128k,glm-4-32b-0414-128k,0.1,0.1,128000,budget
+glm-4.5-airx,Zhipu AI,Glm 4.5 Airx,glm-4.5-airx,1.1,4.5,128000,standard
+glm-4.5-x,Zhipu AI,Glm 4.5 X,glm-4.5-x,2.2,8.9,128000,standard
+glm-5,Zhipu AI,Glm 5,glm-5,0.8,2.56,200000,standard
+glm-5-code,Zhipu AI,Glm 5 Code,glm-5-code,1.2,5,200000,standard
+DeepSeek-R1-Distill-Llama-8B,nScale,DeepSeek R1 Distill Llama 8B,DeepSeek-R1-Distill-Llama-8B,0.025,0.025,128000,budget
+DeepSeek-R1-Distill-Qwen-1.5B,nScale,DeepSeek R1 Distill Qwen 1.5B,DeepSeek-R1-Distill-Qwen-1.5B,0.09,0.09,128000,budget
+DeepSeek-R1-Distill-Qwen-14B,nScale,DeepSeek R1 Distill Qwen 14B,DeepSeek-R1-Distill-Qwen-14B,0.07,0.07,128000,budget
+DeepSeek-R1-Distill-Qwen-7B,nScale,DeepSeek R1 Distill Qwen 7B,DeepSeek-R1-Distill-Qwen-7B,0.2,0.2,128000,budget
+Qwen2.5-Coder-3B-Instruct,nScale,Qwen2.5 Coder 3B Instruct,Qwen2.5-Coder-3B-Instruct,0.01,0.03,128000,budget
+Qwen2.5-Coder-7B-Instruct,nScale,Qwen2.5 Coder 7B Instruct,Qwen2.5-Coder-7B-Instruct,0.01,0.03,128000,budget
+mixtral-8x22b-instruct-v0.1,nScale,Mixtral 8x22b Instruct V0.1,mixtral-8x22b-instruct-v0.1,0.6,0.6,128000,budget
+grok-2,xAI,Grok 2,grok-2,2,10,131072,standard
+grok-2-1212,xAI,Grok 2 1212,grok-2-1212,2,10,131072,standard
+grok-2-latest,xAI,Grok 2 Latest,grok-2-latest,2,10,131072,standard
+grok-2-vision,xAI,Grok 2 Vision,grok-2-vision,2,10,32768,standard
+grok-2-vision-1212,xAI,Grok 2 Vision 1212,grok-2-vision-1212,2,10,32768,standard
+grok-2-vision-latest,xAI,Grok 2 Vision Latest,grok-2-vision-latest,2,10,32768,standard
+grok-3,xAI,Grok 3,grok-3,3,15,131072,standard
+grok-3-beta,xAI,Grok 3 Beta,grok-3-beta,3,15,131072,standard
+grok-3-fast-beta,xAI,Grok 3 Fast Beta,grok-3-fast-beta,5,25,131072,premium
+grok-3-fast-latest,xAI,Grok 3 Fast Latest,grok-3-fast-latest,5,25,131072,premium
+grok-3-latest,xAI,Grok 3 Latest,grok-3-latest,3,15,131072,standard
+grok-3-mini,xAI,Grok 3 Mini,grok-3-mini,0.25,1.27,131072,budget
+grok-3-mini-beta,xAI,Grok 3 Mini Beta,grok-3-mini-beta,0.3,0.5,131072,budget
+grok-3-mini-fast,xAI,Grok 3 Mini Fast,grok-3-mini-fast,0.6,4,131072,standard
+grok-3-mini-fast-beta,xAI,Grok 3 Mini Fast Beta,grok-3-mini-fast-beta,0.6,4,131072,standard
+grok-3-mini-fast-latest,xAI,Grok 3 Mini Fast Latest,grok-3-mini-fast-latest,0.6,4,131072,standard
+grok-3-mini-latest,xAI,Grok 3 Mini Latest,grok-3-mini-latest,0.3,0.5,131072,budget
+grok-4,xAI,Grok 4,grok-4,3,15,256000,standard
+grok-4-0709,xAI,Grok 4 0709,grok-4-0709,3,15,256000,standard
+grok-4-1-fast,xAI,Grok 4 1 Fast,grok-4-1-fast,0.2,0.5,2000000,budget
+grok-4-1-fast-non-reasoning,xAI,Grok 4 1 Fast Non Reasoning,grok-4-1-fast-non-reasoning,0.2,0.5,2000000,budget
+grok-4-1-fast-non-reasoning-latest,xAI,Grok 4 1 Fast Non Reasoning Latest,grok-4-1-fast-non-reasoning-latest,0.2,0.5,2000000,budget
+grok-4-1-fast-reasoning,xAI,Grok 4 1 Fast Reasoning,grok-4-1-fast-reasoning,0.2,0.5,2000000,budget
+grok-4-1-fast-reasoning-latest,xAI,Grok 4 1 Fast Reasoning Latest,grok-4-1-fast-reasoning-latest,0.2,0.5,2000000,budget
+grok-4-fast-non-reasoning,xAI,Grok 4 Fast Non Reasoning,grok-4-fast-non-reasoning,0.2,0.5,2000000,budget
+grok-4-fast-reasoning,xAI,Grok 4 Fast Reasoning,grok-4-fast-reasoning,0.2,0.5,2000000,budget
+grok-4-latest,xAI,Grok 4 Latest,grok-4-latest,3,15,256000,standard
+grok-4.20-beta-0309-non-reasoning,xAI,Grok 4.20 Beta 0309 Non Reasoning,grok-4.20-beta-0309-non-reasoning,2,6,2000000,standard
+grok-4.20-beta-0309-reasoning,xAI,Grok 4.20 Beta 0309 Reasoning,grok-4.20-beta-0309-reasoning,2,6,2000000,standard
+grok-4.20-multi-agent-beta-0309,xAI,Grok 4.20 Multi Agent Beta 0309,grok-4.20-multi-agent-beta-0309,2,6,2000000,standard
+grok-4.5,xAI,Grok 4.5,grok-4.5,2,6,500000,standard
+grok-beta,xAI,Grok Beta,grok-beta,5,15,131072,premium
+grok-code-fast,xAI,Grok Code Fast,grok-code-fast,0.2,1.5,256000,budget
+grok-code-fast-1,xAI,Grok Code Fast 1,grok-code-fast-1,0.2,1.5,256000,budget
+grok-code-fast-1-0825,xAI,Grok Code Fast 1 0825,grok-code-fast-1-0825,0.2,1.5,256000,budget
+grok-vision-beta,xAI,Grok Vision Beta,grok-vision-beta,5,15,8192,premium

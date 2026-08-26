@@ -1,0 +1,6 @@
+node_modules/
+# The raw internal source catalog is fetched at generation time (see README/workflow)
+# and must never be committed here — only the generated data/prices.json and
+# data/prices.csv are public artifacts.
+data/source/
+*.log
