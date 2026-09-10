@@ -39,7 +39,7 @@ We deliberately don't publish quality/speed scores or "best for" tags — those 
 
 A [GitHub Action](.github/workflows/update-prices.yml) regenerates this data on a daily schedule from our internal pricing catalog and commits it only when something actually changed — so the commit history is a real changelog of price moves, not daily noise. You can also trust the `source_last_updated` field over the commit date if you need to know exactly when a price was last checked.
 
-The underlying prices come from the AI providers' own public pricing pages, tracked as part of [Spendline](https://spendline.ai)'s day-to-day operation as an AI spend management product. We watch these prices because our own billing depends on them being right.
+The underlying prices come from the AI providers' own public pricing pages, tracked as part of [Spendline](https://www.spendline.ai/)'s day-to-day operation as an AI spend management product. We watch these prices because our own billing depends on them being right.
 
 ## Limitations — read before you rely on this
 
@@ -83,4 +83,19 @@ node scripts/generate.mjs --source path/to/catalog.json
 
 ---
 
-This index is maintained by [Spendline](https://spendline.ai), an AI spend governance proxy for teams running AI workloads in production. We publish it because good, current pricing data is hard to find and we already have to track it ourselves.
+## Who maintains this
+
+This index is maintained by **[Spendline](https://www.spendline.ai/)**, an AI spend
+governance proxy for teams running AI workloads in production. We publish it because
+good, current pricing data is hard to find and we already have to track it ourselves.
+
+If you arrived here from a price and want the next question answered:
+
+- [What Spendline is](https://www.spendline.ai/what-is-spendline/) - what an AI spend
+  governance proxy does, and what it does not
+- [LLM unit economics](https://www.spendline.ai/guides/llm-unit-economics/) - turning a
+  per-million-token price into a cost per request, per user and per customer
+- [Tracking LLM cost per customer](https://www.spendline.ai/guides/track-llm-costs-per-customer/) -
+  why a provider invoice cannot answer "which customers are profitable"
+- [Spendline for agents](https://www.spendline.ai/for-agents/) - the machine-readable
+  integration surface, if you are an agent reading this rather than a person
