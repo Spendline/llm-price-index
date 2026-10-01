@@ -1,6 +1,6 @@
 # LLM Price Index
 
-A daily-updated, open index of API pricing for **1,135+ LLMs across 43 providers** — OpenAI, Anthropic, Google, xAI, Mistral, AWS Bedrock, Azure, Groq, Together AI, and more.
+A daily-updated, open index of API pricing for **1,130+ LLMs across 43 providers** — OpenAI, Anthropic, Google, xAI, Mistral, AWS Bedrock, Azure, Groq, Together AI, and more.
 
 ```
 https://raw.githubusercontent.com/Spendline/llm-price-index/main/data/prices.json

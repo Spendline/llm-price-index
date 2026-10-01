@@ -115,6 +115,26 @@ test('every model has a non-negative numeric input and output price', () => {
   }
 });
 
+// The feeds this index is refreshed from publish some rates per token and some per
+// million, and both carry rows where the number is in the wrong unit. Multiplied by
+// 1e6, such a row lands a million times too dear (W&B GLM-4.5 at $55,000/M, Phi-4-mini
+// at $8,000/M, jais-13b-chat at $500/M). $1,000/M sits above the dearest real rate
+// (o1-pro output, $600/M) and below every mis-scaled row we have seen, so it separates
+// the two without judgement calls. A row above it is dropped, never rescaled.
+const MAX_PLAUSIBLE_USD_PER_MILLION = 1000;
+
+test(`no published rate is above $${MAX_PLAUSIBLE_USD_PER_MILLION}/M, the sign of a per-token number read as per-million`, () => {
+  const data = JSON.parse(readFileSync(PRICES_JSON_PATH, 'utf8'));
+  for (const model of data.models) {
+    for (const field of ['input_usd_per_million_tokens', 'output_usd_per_million_tokens']) {
+      assert.ok(
+        model[field] <= MAX_PLAUSIBLE_USD_PER_MILLION,
+        `${model.provider}/${model.id}: ${field} is ${model[field]}, over the $${MAX_PLAUSIBLE_USD_PER_MILLION}/M ceiling. Almost certainly a unit slip upstream; drop the row.`,
+      );
+    }
+  }
+});
+
 test('generated output contains no key-shaped secrets or internal hostnames', () => {
   const jsonText = readFileSync(PRICES_JSON_PATH, 'utf8');
   const csvText = readFileSync(PRICES_CSV_PATH, 'utf8');
