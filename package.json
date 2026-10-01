@@ -4,6 +4,14 @@
   "private": true,
   "type": "module",
   "description": "A daily-updated public index of LLM API pricing across providers.",
+  "homepage": "https://www.spendline.ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Spendline/llm-price-index.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Spendline/llm-price-index/issues"
+  },
   "scripts": {
     "generate": "node scripts/generate.mjs --source data/source/model-catalog.json",
     "test": "node --test tests/"
