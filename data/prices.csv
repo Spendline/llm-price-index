@@ -148,7 +148,7 @@ mistral-7b-instruct-v0.1,Cloudflare,Mistral 7b Instruct V0.1,mistral-7b-instruct
 cohere.command-light-text-v14,Cohere,Cohere.Command Light Text V14,cohere.command-light-text-v14,0.3,0.6,4096,budget
 cohere.command-r-plus-v1:0,Cohere,Cohere.Command R Plus V1:0,cohere.command-r-plus-v1:0,3,15,128000,standard
 cohere.command-r-v1:0,Cohere,Cohere.Command R V1:0,cohere.command-r-v1:0,0.5,1.5,128000,budget
-cohere.command-text-v14,Cohere,Cohere.Command Text V14,cohere.command-text-v14,1,2,4096,budget
+cohere.command-text-v14,Cohere,Cohere.Command Text V14,cohere.command-text-v14,1.5,2,4096,budget
 command-a-03-2025,Cohere,Command A 03 2025,command-a-03-2025,2.5,10,256000,standard
 command-light,Cohere,Command Light,command-light,0.3,0.6,4096,budget
 command-nightly,Cohere,Command Nightly,command-nightly,1,2,4096,budget

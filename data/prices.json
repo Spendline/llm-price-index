@@ -1497,7 +1497,7 @@
       "provider": "Cohere",
       "name": "Cohere.Command Text V14",
       "api_model_id": "cohere.command-text-v14",
-      "input_usd_per_million_tokens": 1,
+      "input_usd_per_million_tokens": 1.5,
       "output_usd_per_million_tokens": 2,
       "context_window": 4096,
       "tier": "budget"
