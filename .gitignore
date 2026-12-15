@@ -4,3 +4,4 @@ node_modules/
 # data/prices.csv are public artifacts.
 data/source/
 *.log
+huggingface/prices.csv
