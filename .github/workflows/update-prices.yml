@@ -16,37 +16,34 @@ jobs:
       - name: Checkout llm-price-index
         uses: actions/checkout@v4
 
-      - name: Checkout private source catalog
-        uses: actions/checkout@v4
-        with:
-          repository: Spendline/Spendline
-          ssh-key: ${{ secrets.SOURCE_REPO_DEPLOY_KEY }}
-          sparse-checkout: |
-            server/data/model-catalog.json
-          sparse-checkout-cone-mode: false
-          path: _source
-
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
+
+      # The same public, no-key endpoint anyone can call. No secret is needed,
+      # so this job works the same in a fork.
+      - name: Fetch the public index from spendline.ai
+        run: |
+          mkdir -p data/source
+          curl -fsSL --retry 3 --max-time 60 \
+            https://www.spendline.ai/api/public/model-prices \
+            -o data/source/public-index.json
 
       - name: Generate prices.json / prices.csv
-        run: node scripts/generate.mjs --source _source/server/data/model-catalog.json
+        run: node scripts/generate.mjs --public data/source/public-index.json
 
       - name: Run tests
-        run: node --test tests/
-
-      - name: Remove checked-out source
-        run: rm -rf _source
+        run: node --test tests/*.mjs
 
       - name: Commit if changed
         run: |
+          rm -rf data/source
           git config user.name "llm-price-index-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/prices.json data/prices.csv
           if git diff --cached --quiet; then
-            echo "No price changes today — nothing to commit."
+            echo "No price changes today, nothing to commit."
             exit 0
           fi
           git commit -m "chore: update price index $(date -u +%Y-%m-%d)"

@@ -10,6 +10,17 @@ https://raw.githubusercontent.com/Spendline/llm-price-index/main/data/prices.jso
 curl -s https://raw.githubusercontent.com/Spendline/llm-price-index/main/data/prices.json | jq '.models[] | select(.provider == "OpenAI")'
 ```
 
+Or call the free API on spendline.ai. No key, no sign-up, CORS open:
+
+```bash
+curl -s https://www.spendline.ai/api/public/model-prices            # every model, JSON
+curl -s "https://www.spendline.ai/api/public/model-prices?format=csv"
+curl -s "https://www.spendline.ai/api/public/model-prices/changes?days=7"   # list price changes this week
+```
+
+Browse it, search it and see this week's price changes at
+[spendline.ai/llm-price-index](https://www.spendline.ai/llm-price-index/).
+
 Also available as CSV, for spreadsheets:
 
 ```
@@ -37,7 +48,7 @@ We deliberately don't publish quality/speed scores or "best for" tags — those 
 
 ## How it updates
 
-A [GitHub Action](.github/workflows/update-prices.yml) regenerates this data on a daily schedule from our internal pricing catalog and commits it only when something actually changed — so the commit history is a real changelog of price moves, not daily noise. You can also trust the `source_last_updated` field over the commit date if you need to know exactly when a price was last checked.
+A [GitHub Action](.github/workflows/update-prices.yml) fetches the public endpoint above every day, regenerates these files and commits them only when something actually changed — so the commit history is a real changelog of price moves, not daily noise. You can also trust the `source_last_updated` field over the commit date if you need to know exactly when a price was last checked.
 
 The underlying prices come from the AI providers' own public pricing pages, tracked as part of [Spendline](https://www.spendline.ai/)'s day-to-day operation as an AI spend management product. We watch these prices because our own billing depends on them being right.
 
@@ -97,5 +108,7 @@ If you arrived here from a price and want the next question answered:
   per-million-token price into a cost per request, per user and per customer
 - [Tracking LLM cost per customer](https://www.spendline.ai/guides/track-llm-costs-per-customer/) -
   why a provider invoice cannot answer "which customers are profitable"
+- [AI margin calculator](https://www.spendline.ai/ai-margin-calculator/) - what a model
+  costs you per customer at your own price
 - [Spendline for agents](https://www.spendline.ai/for-agents/) - the machine-readable
   integration surface, if you are an agent reading this rather than a person

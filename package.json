@@ -13,7 +13,7 @@
     "url": "https://github.com/Spendline/llm-price-index/issues"
   },
   "scripts": {
-    "generate": "node scripts/generate.mjs --source data/source/model-catalog.json",
+    "generate": "node scripts/generate.mjs --public data/source/public-index.json",
     "test": "node --test tests/*.mjs"
   },
   "license": "MIT",

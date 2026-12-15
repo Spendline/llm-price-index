@@ -157,3 +157,22 @@ test('generated output contains no key-shaped secrets or internal hostnames', ()
     }
   }
 });
+
+import { fromPublic } from '../scripts/generate.mjs';
+
+test('fromPublic() round-trips the committed dataset byte for byte', () => {
+  const committed = JSON.parse(readFileSync(PRICES_JSON_PATH, 'utf8'));
+  const withExtras = { ...committed, license: 'MIT', source: 'x', models: committed.models.map((m) => ({ ...m, internal_note: 'nope' })) };
+  const { json, csv } = fromPublic(withExtras);
+  assert.equal(JSON.stringify(json, null, 2) + '\n', readFileSync(PRICES_JSON_PATH, 'utf8'));
+  assert.equal(csv, readFileSync(PRICES_CSV_PATH, 'utf8'));
+  assert.ok(!JSON.stringify(json).includes('internal_note'));
+});
+
+test('fromPublic() refuses a collapsed or malformed index', () => {
+  assert.throws(() => fromPublic({ source_last_updated: '2026-12-16', models: [] }));
+  assert.throws(() => fromPublic({ models: [] }));
+  const committed = JSON.parse(readFileSync(PRICES_JSON_PATH, 'utf8'));
+  const bad = { ...committed, models: committed.models.map((m, i) => (i === 0 ? { ...m, input_usd_per_million_tokens: 'x' } : m)) };
+  assert.throws(() => fromPublic(bad));
+});

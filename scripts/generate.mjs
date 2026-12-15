@@ -81,6 +81,54 @@ export function generate(sourceData) {
   return { json, csv, excludedCount };
 }
 
+const PUBLIC_FIELDS = [
+  'id',
+  'provider',
+  'name',
+  'api_model_id',
+  'input_usd_per_million_tokens',
+  'output_usd_per_million_tokens',
+  'context_window',
+  'tier',
+];
+
+/**
+ * Re-shape the already-public JSON served by https://www.spendline.ai/api/public/model-prices
+ * into this repo's prices.json / prices.csv. Allow-lists the same fields as transformRecord,
+ * so an extra field the endpoint adds later can't slip into the dataset, and refuses obviously
+ * broken input rather than overwriting good data with it.
+ */
+export function fromPublic(publicData) {
+  if (!publicData || typeof publicData !== 'object' || !Array.isArray(publicData.models)) {
+    throw new Error('Public index is missing a "models" array.');
+  }
+  const sourceLastUpdated = String(publicData.source_last_updated ?? '');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(sourceLastUpdated)) {
+    throw new Error('Public index is missing a YYYY-MM-DD "source_last_updated".');
+  }
+  const models = publicData.models
+    .filter((m) => m && String(m.id ?? '').trim() && String(m.name ?? '').trim())
+    .map((m) => {
+      const out = {};
+      for (const key of PUBLIC_FIELDS) out[key] = m[key] ?? null;
+      for (const key of ['input_usd_per_million_tokens', 'output_usd_per_million_tokens']) {
+        const n = Number(out[key]);
+        if (!Number.isFinite(n) || n < 0) throw new Error(`Bad ${key} for ${out.id}`);
+        out[key] = n;
+      }
+      const cw = Number(out.context_window);
+      out.context_window = out.context_window === null || !Number.isFinite(cw) ? null : cw;
+      return out;
+    })
+    .sort(compareModels);
+  // A sudden collapse in model count means the endpoint is broken, not that 1,000 models died.
+  if (models.length < 100) {
+    throw new Error(`Public index has only ${models.length} models; refusing to overwrite the dataset.`);
+  }
+  const json = { source_last_updated: sourceLastUpdated, model_count: models.length, models };
+  return { json, csv: toCsv(models), excludedCount: publicData.models.length - models.length };
+}
+
 function csvEscape(value) {
   const str = value === null || value === undefined ? '' : String(value);
   if (/[",\n]/.test(str)) {
@@ -117,16 +165,17 @@ function main() {
   };
 
   const sourcePath = getFlag('source');
-  if (!sourcePath) {
-    console.error('Usage: node scripts/generate.mjs --source <path-to-model-catalog.json> [--out-dir <dir>]');
+  const publicPath = getFlag('public');
+  if (!sourcePath && !publicPath) {
+    console.error('Usage: node scripts/generate.mjs (--source <model-catalog.json> | --public <public-index.json>) [--out-dir <dir>]');
     process.exit(1);
   }
   const outDir = resolve(getFlag('out-dir', resolve(SCRIPT_DIR, '..', 'data')));
 
-  const raw = readFileSync(resolve(sourcePath), 'utf8');
+  const raw = readFileSync(resolve(publicPath || sourcePath), 'utf8');
   const sourceData = JSON.parse(raw);
 
-  const { json, csv, excludedCount } = generate(sourceData);
+  const { json, csv, excludedCount } = publicPath ? fromPublic(sourceData) : generate(sourceData);
 
   mkdirSync(outDir, { recursive: true });
   const jsonPath = resolve(outDir, 'prices.json');
