@@ -130,8 +130,13 @@ export function fromPublic(publicData) {
 }
 
 function csvEscape(value) {
-  const str = value === null || value === undefined ? '' : String(value);
-  if (/[",\n]/.test(str)) {
+  if (typeof value === 'number') return String(value);
+  let str = value === null || value === undefined ? '' : String(value);
+  // A text cell starting with = + - @ tab or CR is run as a formula by
+  // spreadsheet apps. Model names come partly from third-party catalogs, so
+  // neutralise them with a leading apostrophe. Numbers are never touched.
+  if (/^[=+\-@\t\r]/.test(str)) str = `'${str}`;
+  if (/[",\n\r]/.test(str)) {
     return `"${str.replace(/"/g, '""')}"`;
   }
   return str;
