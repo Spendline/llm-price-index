@@ -98,7 +98,19 @@ const PUBLIC_FIELDS = [
  * so an extra field the endpoint adds later can't slip into the dataset, and refuses obviously
  * broken input rather than overwriting good data with it.
  */
-export function fromPublic(publicData) {
+/** A plain public value: a string, a finite number, or null. Never an object. */
+function plainValue(value) {
+  if (typeof value === 'string') return value;
+  if (typeof value === 'number' && Number.isFinite(value)) return value;
+  return null;
+}
+
+/**
+ * Build the dataset from the public endpoint's JSON. `previousCount` is the
+ * model count of the dataset being replaced: a drop of more than 20% means the
+ * endpoint is broken, not that a fifth of the models died, so it is refused.
+ */
+export function fromPublic(publicData, { previousCount = 0 } = {}) {
   if (!publicData || typeof publicData !== 'object' || !Array.isArray(publicData.models)) {
     throw new Error('Public index is missing a "models" array.');
   }
@@ -106,24 +118,33 @@ export function fromPublic(publicData) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(sourceLastUpdated)) {
     throw new Error('Public index is missing a YYYY-MM-DD "source_last_updated".');
   }
+  const isBlank = (v) => v === null || v === undefined || v === '';
+  const seen = new Set();
   const models = publicData.models
-    .filter((m) => m && String(m.id ?? '').trim() && String(m.name ?? '').trim())
+    .filter((m) => m && typeof m.id === 'string' && m.id.trim() && typeof m.name === 'string' && m.name.trim())
+    // An unknown price is left out, never written as 0 (which reads as free).
+    .filter((m) => !isBlank(m.input_usd_per_million_tokens) && !isBlank(m.output_usd_per_million_tokens))
     .map((m) => {
       const out = {};
-      for (const key of PUBLIC_FIELDS) out[key] = m[key] ?? null;
+      for (const key of PUBLIC_FIELDS) out[key] = plainValue(m[key]);
       for (const key of ['input_usd_per_million_tokens', 'output_usd_per_million_tokens']) {
-        const n = Number(out[key]);
-        if (!Number.isFinite(n) || n < 0) throw new Error(`Bad ${key} for ${out.id}`);
+        const n = Number(m[key]);
+        if (typeof m[key] === 'object' || !Number.isFinite(n) || n < 0) throw new Error(`Bad ${key} for ${out.id}`);
         out[key] = n;
       }
       const cw = Number(out.context_window);
       out.context_window = out.context_window === null || !Number.isFinite(cw) ? null : cw;
+      if (seen.has(out.id)) throw new Error(`Public index has a duplicate id ${out.id}; refusing to overwrite the dataset.`);
+      seen.add(out.id);
       return out;
     })
     .sort(compareModels);
   // A sudden collapse in model count means the endpoint is broken, not that 1,000 models died.
   if (models.length < 100) {
     throw new Error(`Public index has only ${models.length} models; refusing to overwrite the dataset.`);
+  }
+  if (previousCount > 0 && models.length < previousCount * 0.8) {
+    throw new Error(`Public index has ${models.length} models against ${previousCount} last time; refusing to overwrite the dataset.`);
   }
   const json = { source_last_updated: sourceLastUpdated, model_count: models.length, models };
   return { json, csv: toCsv(models), excludedCount: publicData.models.length - models.length };
@@ -180,7 +201,13 @@ function main() {
   const raw = readFileSync(resolve(publicPath || sourcePath), 'utf8');
   const sourceData = JSON.parse(raw);
 
-  const { json, csv, excludedCount } = publicPath ? fromPublic(sourceData) : generate(sourceData);
+  let previousCount = 0;
+  try {
+    previousCount = Number(JSON.parse(readFileSync(resolve(outDir, 'prices.json'), 'utf8')).model_count) || 0;
+  } catch {
+    // No earlier dataset (first run): only the absolute floor applies.
+  }
+  const { json, csv, excludedCount } = publicPath ? fromPublic(sourceData, { previousCount }) : generate(sourceData);
 
   mkdirSync(outDir, { recursive: true });
   const jsonPath = resolve(outDir, 'prices.json');
@@ -194,7 +221,7 @@ function main() {
   console.log(`  ${jsonPath}`);
   console.log(`  ${csvPath}`);
   if (excludedCount > 0) {
-    console.log(`Skipped ${excludedCount} source record(s) with no id or display name.`);
+    console.log(`Skipped ${excludedCount} source record(s) with no id, display name or known price.`);
   }
 }
 

@@ -176,3 +176,41 @@ test('fromPublic() refuses a collapsed or malformed index', () => {
   const bad = { ...committed, models: committed.models.map((m, i) => (i === 0 ? { ...m, input_usd_per_million_tokens: 'x' } : m)) };
   assert.throws(() => fromPublic(bad));
 });
+
+// Break test, 16 Dec 2026: the daily job must never write a model as free when
+// its price is unknown, never let a non-scalar field through, never keep a
+// duplicate id, and never overwrite the dataset after a sudden collapse.
+const committedIndex = () => JSON.parse(readFileSync(PRICES_JSON_PATH, 'utf8'));
+
+test('fromPublic() leaves out a model whose price is unknown, never writes it as 0', () => {
+  const c = committedIndex();
+  const target = c.models[0].id;
+  for (const blank of [null, '', undefined]) {
+    const models = c.models.map((m, i) => (i === 0 ? { ...m, input_usd_per_million_tokens: blank } : m));
+    const { json, excludedCount } = fromPublic({ ...c, models });
+    assert.ok(!json.models.some((m) => m.id === target), `unknown price written for ${String(blank)}`);
+    assert.equal(excludedCount, 1);
+  }
+});
+
+test('fromPublic() keeps only plain values in every field', () => {
+  const c = committedIndex();
+  const models = c.models.map((m, i) => (i === 0 ? { ...m, tier: { secret: 'sk-internal' }, provider: ['x'] } : m));
+  const { json, csv } = fromPublic({ ...c, models });
+  const first = json.models.find((m) => m.id === c.models[0].id);
+  assert.equal(first.tier, null);
+  assert.equal(first.provider, null);
+  assert.ok(!csv.includes('[object Object]') && !csv.includes('sk-internal'));
+});
+
+test('fromPublic() refuses duplicate ids', () => {
+  const c = committedIndex();
+  assert.throws(() => fromPublic({ ...c, models: [...c.models, c.models[0]] }), /duplicate/i);
+});
+
+test('fromPublic() refuses a drop of more than 20% against the last dataset', () => {
+  const c = committedIndex();
+  const keep = Math.floor(c.models.length * 0.7);
+  assert.throws(() => fromPublic({ ...c, models: c.models.slice(0, keep) }, { previousCount: c.models.length }), /refusing/);
+  assert.doesNotThrow(() => fromPublic({ ...c, models: c.models.slice(0, Math.ceil(c.models.length * 0.9)) }, { previousCount: c.models.length }));
+});
