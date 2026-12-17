@@ -18,7 +18,7 @@ configs:
 
 # LLM Price Index
 
-List API prices for 1,100+ language models across 40+ providers, in USD per million input and output tokens, with context window. MIT licensed. Updated daily from the free endpoint at https://www.spendline.ai/api/public/model-prices and mirrored on GitHub at https://github.com/Spendline/llm-price-index.
+List API prices for 1,800+ language models, in USD per million input and output tokens, with context window. MIT licensed. Updated daily from the free endpoint at https://www.spendline.ai/api/public/model-prices and mirrored on GitHub at https://github.com/Spendline/llm-price-index.
 
 Maintained by [Spendline](https://www.spendline.ai/), which tracks AI cost per customer for software companies. Browse the data and this week's price changes at https://www.spendline.ai/llm-price-index/.
 

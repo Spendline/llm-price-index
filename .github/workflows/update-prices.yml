@@ -12,6 +12,9 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      # Optional. Set only in Spendline's own repo; forks skip the mirror step.
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
     steps:
       - name: Checkout llm-price-index
         uses: actions/checkout@v4
@@ -48,3 +51,14 @@ jobs:
           fi
           git commit -m "chore: update price index $(date -u +%Y-%m-%d)"
           git push
+
+      # Copies the same files to https://huggingface.co/datasets/spendline/llm-price-index
+      - name: Mirror to Hugging Face
+        if: ${{ env.HF_TOKEN != '' }}
+        run: |
+          pip install -q "huggingface_hub>=0.34,<2"
+          mkdir -p hf-out
+          cp data/prices.csv hf-out/prices.csv
+          cp huggingface/README.md hf-out/README.md
+          hf upload spendline/llm-price-index hf-out . --repo-type dataset \
+            --commit-message "Update price index $(date -u +%Y-%m-%d)"
