@@ -189,6 +189,7 @@ FW-Kimi-K2.5,Azure,FW Kimi K2.5,FW-Kimi-K2.5,0.66,3.3,262144,budget
 FW-Kimi-K2.6,Azure,FW Kimi K2.6,FW-Kimi-K2.6,1.045,4.4,262144,standard
 FW-Kimi-K2.7-Code,Azure,FW Kimi K2.7 Code,FW-Kimi-K2.7-Code,1.05,4.4,262144,standard
 FW-Kimi-K3,Azure,FW Kimi K3,FW-Kimi-K3,3,15,1048576,standard
+FW-Kimi-K3.1-Pro,Azure,FW Kimi K3.1 Pro,FW-Kimi-K3.1-Pro,2.5,12.5,1048576,standard
 FW-MiniMax-M2.5,Azure,FW MiniMax M2.5,FW-MiniMax-M2.5,0.33,1.32,1000000,budget
 FW-MiniMax-M3,Azure,FW MiniMax M3,FW-MiniMax-M3,0.33,1.32,512000,budget
 FW-Nemotron-3-Ultra-NVFP4,Azure,FW Nemotron 3 Ultra NVFP4,FW-Nemotron-3-Ultra-NVFP4,0.66,2.64,262144,budget
@@ -285,6 +286,9 @@ databricks-claude-fable-5,Databricks,Databricks Claude Fable 5,databricks-claude
 databricks-claude-fable-5-1,Databricks,Databricks Claude Fable 5 1,databricks-claude-fable-5-1,10,50,1000000,premium
 databricks-deepseek-v4-1-flash,Databricks,Databricks Deepseek V4 1 Flash,databricks-deepseek-v4-1-flash,0.3,1.2,1000000,budget
 databricks-deepseek-v4-1-flash-1017,Databricks,Databricks Deepseek V4 1 Flash 1017,databricks-deepseek-v4-1-flash-1017,0.3,1.2,1000000,budget
+databricks-deepseek-v4-1-flash-1017-fast,Databricks,Databricks Deepseek V4 1 Flash 1017 Fast,databricks-deepseek-v4-1-flash-1017-fast,0.6,2.4,1048576,budget
+databricks-deepseek-v4-1-flash-1214,Databricks,Databricks Deepseek V4 1 Flash 1214,databricks-deepseek-v4-1-flash-1214,0.25,1,1000000,budget
+databricks-deepseek-v4-1-flash-1214-fast,Databricks,Databricks Deepseek V4 1 Flash 1214 Fast,databricks-deepseek-v4-1-flash-1214-fast,0.5,2,1048576,budget
 databricks-deepseek-v4-flash-0731,Databricks,Databricks Deepseek V4 Flash 0731,databricks-deepseek-v4-flash-0731,0.14,0.28,1000000,budget
 databricks-deepseek-v4-pro-0813,Databricks,Databricks Deepseek V4 Pro 0813,databricks-deepseek-v4-pro-0813,1.32,3.96,1000000,standard
 databricks-gemini-2-5-flash,Databricks,Databricks Gemini 2 5 Flash,databricks-gemini-2-5-flash,0.3,2.5,1048576,budget
@@ -355,9 +359,12 @@ databricks-typesafeai-jev-1-14-0,Databricks,Databricks Typesafeai Jev 1 14 0,dat
 system.ai.gemini-4-carbon,Databricks,System.Ai.Gemini 4 Carbon,system.ai.gemini-4-carbon,5,25,1048576,standard
 system.ai.gemini-4-hydrogen,Databricks,System.Ai.Gemini 4 Hydrogen,system.ai.gemini-4-hydrogen,1.875,9.375,1048576,standard
 system.ai.gemini-4-neon,Databricks,System.Ai.Gemini 4 Neon,system.ai.gemini-4-neon,3.75,18.75,1048576,standard
+system.ai.gemini-helium,Databricks,System.Ai.Gemini Helium,system.ai.gemini-helium,1.5,7.5,1048576,standard
 system.ai.gpt-6-2-astra,Databricks,System.Ai.GPT 6 2 Astra,system.ai.gpt-6-2-astra,8,40,922000,premium
 system.ai.gpt-6-2-sol,Databricks,System.Ai.GPT 6 2 Sol,system.ai.gpt-6-2-sol,2,10,922000,standard
+system.ai.gpt-6-3-astra,Databricks,System.Ai.GPT 6 3 Astra,system.ai.gpt-6-3-astra,8,40,922000,premium
 system.ai.kimi-k3,Databricks,System.Ai.Kimi K3,system.ai.kimi-k3,3,15,1000000,standard
+system.ai.typesafeai-jev-1-16-0,Databricks,System.Ai.Typesafeai Jev 1 16 0,system.ai.typesafeai-jev-1-16-0,0.021,0,128000,budget
 DeepSeek-R1-0528-Turbo,DeepInfra,DeepSeek R1 0528 Turbo,DeepSeek-R1-0528-Turbo,1,3,32768,standard
 DeepSeek-R1-Turbo,DeepInfra,DeepSeek R1 Turbo,DeepSeek-R1-Turbo,1,3,40960,standard
 Hermes-3-Llama-3.1-405B,DeepInfra,Hermes 3 Llama 3.1 405B,Hermes-3-Llama-3.1-405B,1,1,131072,budget
@@ -480,6 +487,13 @@ deepseek-v4p1-flash-1017-spot,Fireworks AI,Deepseek V4p1 Flash 1017 Spot,deepsee
 deepseek-v4p1-flash-1017-ultrafast,Fireworks AI,Deepseek V4p1 Flash 1017 Ultrafast,deepseek-v4p1-flash-1017-ultrafast,2.4,9.6,1048576,standard
 deepseek-v4p1-flash-1017-us,Fireworks AI,Deepseek V4p1 Flash 1017 Us,deepseek-v4p1-flash-1017-us,0.45,1.8,1048576,budget
 deepseek-v4p1-flash-1017-us-spot,Fireworks AI,Deepseek V4p1 Flash 1017 Us Spot,deepseek-v4p1-flash-1017-us-spot,0.225,0.9,1048576,budget
+deepseek-v4p1-flash-1214,Fireworks AI,Deepseek V4p1 Flash 1214,deepseek-v4p1-flash-1214,0.15,0.6,1048576,budget
+deepseek-v4p1-flash-1214-flex,Fireworks AI,Deepseek V4p1 Flash 1214 Flex,deepseek-v4p1-flash-1214-flex,0.075,0.3,1048576,budget
+deepseek-v4p1-flash-1214-flex-spot,Fireworks AI,Deepseek V4p1 Flash 1214 Flex Spot,deepseek-v4p1-flash-1214-flex-spot,0.038,0.15,1048576,budget
+deepseek-v4p1-flash-1214-spot,Fireworks AI,Deepseek V4p1 Flash 1214 Spot,deepseek-v4p1-flash-1214-spot,0.075,0.3,1048576,budget
+deepseek-v4p1-flash-1214-ultrafast,Fireworks AI,Deepseek V4p1 Flash 1214 Ultrafast,deepseek-v4p1-flash-1214-ultrafast,0.375,1.5,1048576,budget
+deepseek-v4p1-flash-1214-us,Fireworks AI,Deepseek V4p1 Flash 1214 Us,deepseek-v4p1-flash-1214-us,0.188,0.75,1048576,budget
+deepseek-v4p1-flash-1214-us-spot,Fireworks AI,Deepseek V4p1 Flash 1214 Us Spot,deepseek-v4p1-flash-1214-us-spot,0.094,0.375,1048576,budget
 deepseek-v4p1-flash-spot,Fireworks AI,Deepseek V4p1 Flash Spot,deepseek-v4p1-flash-spot,0.21,0.84,1048576,budget
 deepseek-v4p1-flash-us,Fireworks AI,Deepseek V4p1 Flash Us,deepseek-v4p1-flash-us,0.45,1.8,1048576,budget
 deepseek-v4p1-flash-us-spot,Fireworks AI,Deepseek V4p1 Flash Us Spot,deepseek-v4p1-flash-us-spot,0.225,0.9,1048576,budget
@@ -528,6 +542,7 @@ glm-5p3-flash,Fireworks AI,Glm 5p3 Flash,glm-5p3-flash,0.15,0.5,1048576,budget
 glm-5p3-flash-flex,Fireworks AI,Glm 5p3 Flash Flex,glm-5p3-flash-flex,0.075,0.25,1048576,budget
 glm-5p3-flash-flex-spot,Fireworks AI,Glm 5p3 Flash Flex Spot,glm-5p3-flash-flex-spot,0.038,0.125,1048576,budget
 glm-5p3-flash-spot,Fireworks AI,Glm 5p3 Flash Spot,glm-5p3-flash-spot,0.075,0.25,1048576,budget
+glm-5p3-flash-ultrafast,Fireworks AI,Glm 5p3 Flash Ultrafast,glm-5p3-flash-ultrafast,0.375,1.25,1048576,budget
 glm-5p3-flash-us,Fireworks AI,Glm 5p3 Flash Us,glm-5p3-flash-us,0.225,0.75,1048576,budget
 glm-5p3-flash-us-spot,Fireworks AI,Glm 5p3 Flash Us Spot,glm-5p3-flash-us-spot,0.112,0.375,1048576,budget
 glm-5p3-flex,Fireworks AI,Glm 5p3 Flex,glm-5p3-flex,0.7,2.2,1048576,budget
@@ -599,6 +614,7 @@ minimax-latest,Fireworks AI,Minimax Latest,minimax-latest,0.3,1.2,512000,budget
 minimax-m2p1,Fireworks AI,Minimax M2p1,minimax-m2p1,0.3,1.2,204800,budget
 minimax-m2p7,Fireworks AI,Minimax M2p7,minimax-m2p7,0.3,1.2,196608,budget
 minimax-m3p1-flash,Fireworks AI,Minimax M3p1 Flash,minimax-m3p1-flash,0.15,0.6,1048576,budget
+minimax-m3p1-flash-spot,Fireworks AI,Minimax M3p1 Flash Spot,minimax-m3p1-flash-spot,0.075,0.3,1048576,budget
 ministral-3-14b-instruct-2512,Fireworks AI,Ministral 3 14b Instruct 2512,ministral-3-14b-instruct-2512,0.2,0.2,256000,budget
 ministral-3-3b-instruct-2512,Fireworks AI,Ministral 3 3b Instruct 2512,ministral-3-3b-instruct-2512,0.1,0.1,256000,budget
 ministral-3-8b-instruct-2512,Fireworks AI,Ministral 3 8b Instruct 2512,ministral-3-8b-instruct-2512,0.2,0.2,256000,budget
@@ -712,6 +728,7 @@ starcoder2-15b,Fireworks AI,Starcoder2 15b,starcoder2-15b,0.2,0.2,16384,budget
 starcoder2-3b,Fireworks AI,Starcoder2 3b,starcoder2-3b,0.1,0.1,16384,budget
 starcoder2-7b,Fireworks AI,Starcoder2 7b,starcoder2-7b,0.2,0.2,16384,budget
 toppy-m-7b,Fireworks AI,Toppy M 7b,toppy-m-7b,0.2,0.2,32768,budget
+ultramarine-1-flash,Fireworks AI,Ultramarine 1 Flash,ultramarine-1-flash,0.15,0.5,1048576,budget
 ultramarine-1-flash-us,Fireworks AI,Ultramarine 1 Flash Us,ultramarine-1-flash-us,0.225,0.75,1048576,budget
 yi-34b,Fireworks AI,Yi 34b,yi-34b,0.9,0.9,4096,budget
 yi-34b-200k-capybara,Fireworks AI,Yi 34b 200k Capybara,yi-34b-200k-capybara,0.9,0.9,200000,budget
@@ -841,11 +858,16 @@ gemini-4-live,Google,Gemini 4 Live,gemini-4-live,0.75,4.5,131072,standard
 gemini-4-neon,Google,Gemini 4 Neon,gemini-4-neon,3,15,1048576,standard
 gemini-4-neon:batch,Google,Gemini 4 Neon:Batch,gemini-4-neon:batch,1.5,7.5,1048576,standard
 gemini-decision-1,Google,Gemini Decision 1,gemini-decision-1,0.1,0,262144,budget
+gemini-decision-2,Google,Gemini Decision 2,gemini-decision-2,0.1,0,262144,budget
 gemini-exp-1206,Google,Gemini Exp 1206,gemini-exp-1206,0.3,2.5,1048576,budget
 gemini-flash-latest,Google,Gemini Flash Latest,gemini-flash-latest,0.75,3.75,1048576,budget
 gemini-flash-lite-latest,Google,Gemini Flash Lite Latest,gemini-flash-lite-latest,0.3,2.5,1048576,budget
 gemini-gemma-2-27b-it,Google,Gemini Gemma 2 27b It,gemini-gemma-2-27b-it,0.35,1.05,8192,budget
 gemini-gemma-2-9b-it,Google,Gemini Gemma 2 9b It,gemini-gemma-2-9b-it,0.35,1.05,8192,budget
+gemini-helium,Google,Gemini Helium,gemini-helium,1.5,7.5,1048576,standard
+gemini-helium:batch,Google,Gemini Helium:Batch,gemini-helium:batch,0.75,3.75,1048576,standard
+gemini-live-1,Google,Gemini Live 1,gemini-live-1,0.75,4.5,131072,standard
+gemini-live-duplex-1,Google,Gemini Live Duplex 1,gemini-live-duplex-1,1.5,7.5,128000,standard
 gemini-nano-banana-2.1,Google,Gemini Nano Banana 2.1,gemini-nano-banana-2.1,1.5,7.5,65536,standard
 gemini-nano-banana-3,Google,Gemini Nano Banana 3,gemini-nano-banana-3,1.5,7.5,131072,standard
 gemini-omni-1.1-flash,Google,Gemini Omni 1.1 Flash,gemini-omni-1.1-flash,1.5,9,131072,standard
@@ -936,6 +958,7 @@ mistral-nemo@2407,Google Vertex AI,Mistral Nemo@2407,mistral-nemo@2407,3,3,12800
 mistral-nemo@latest,Google Vertex AI,Mistral Nemo@Latest,mistral-nemo@latest,0.15,0.15,128000,budget
 mistral-small-2503@001,Google Vertex AI,Mistral Small 2503@001,mistral-small-2503@001,0.1,0.3,32000,standard
 muse-ember-1.0,Google Vertex AI,Muse Ember 1.0,muse-ember-1.0,0.1,0.5,1048576,budget
+muse-ember-1.1,Google Vertex AI,Muse Ember 1.1,muse-ember-1.1,0.07,0.35,1048576,budget
 muse-wonder-1.0,Google Vertex AI,Muse Wonder 1.0,muse-wonder-1.0,4,20,1048576,premium
 qwen3-235b-a22b-instruct-2507-maas,Google Vertex AI,Qwen3 235b A22b Instruct 2507 Maas,qwen3-235b-a22b-instruct-2507-maas,0.22,0.88,262144,budget
 qwen3-coder-480b-a35b-instruct-maas,Google Vertex AI,Qwen3 Coder 480b A35b Instruct Maas,qwen3-coder-480b-a35b-instruct-maas,0.22,1.8,262144,standard
@@ -1096,6 +1119,10 @@ ministral-3b-2512,Mistral,Mistral: Ministral 3 3B 2512,ministral-3b-2512,0.1,0.1
 ministral-3b-latest,Mistral,Ministral 3b Latest,ministral-3b-latest,0.1,0.1,131072,budget
 ministral-8b-2512,Mistral,Mistral: Ministral 3 8B 2512,ministral-8b-2512,0.15,0.15,262144,budget
 ministral-8b-latest,Mistral,Ministral 8b Latest,ministral-8b-latest,0.15,0.15,262144,budget
+mistral-5-0-flash,Mistral,Mistral 5 0 Flash,mistral-5-0-flash,0.21,0.6,1048576,budget
+mistral-5-0-nano,Mistral,Mistral 5 0 Nano,mistral-5-0-nano,0.105,0.3,1048576,budget
+mistral-5-flash,Mistral,Mistral 5 Flash,mistral-5-flash,0.084,0.24,1048576,budget
+mistral-5-nano,Mistral,Mistral 5 Nano,mistral-5-nano,0.042,0.12,1048576,budget
 mistral-code-agent-latest,Mistral,Mistral Code Agent Latest,mistral-code-agent-latest,0.4,2,256000,budget
 mistral-code-fim-latest,Mistral,Mistral Code Fim Latest,mistral-code-fim-latest,0.3,0.9,128000,budget
 mistral-code-latest,Mistral,Mistral Code Latest,mistral-code-latest,0.3,0.9,128000,budget
@@ -1356,6 +1383,7 @@ gpt-6-astra-pro:batch,OpenAI,GPT 6 Astra Pro:Batch,gpt-6-astra-pro:batch,5,25,10
 gpt-6-astra:batch,OpenAI,GPT 6 Astra:Batch,gpt-6-astra:batch,5,25,1050000,premium
 gpt-6-cyber,OpenAI,GPT 6 Cyber,gpt-6-cyber,20,100,922000,premium
 gpt-6-luna,OpenAI,GPT 6 Luna,gpt-6-luna,0.1,0.5,1050000,budget
+gpt-6-luna-healthcare,OpenAI,GPT 6 Luna Healthcare,gpt-6-luna-healthcare,0.1,0.5,922000,budget
 gpt-6-luna-pro,OpenAI,GPT 6 Luna Pro,gpt-6-luna-pro,0.1,0.5,1050000,budget
 gpt-6-luna-pro:batch,OpenAI,GPT 6 Luna Pro:Batch,gpt-6-luna-pro:batch,0.05,0.25,1050000,budget
 gpt-6-luna:batch,OpenAI,GPT 6 Luna:Batch,gpt-6-luna:batch,0.05,0.25,1050000,budget
@@ -1368,6 +1396,7 @@ gpt-6.1-sol,OpenAI,GPT 6.1 Sol,gpt-6.1-sol,2,10,1050000,standard
 gpt-6.1-sol-healthcare,OpenAI,GPT 6.1 Sol Healthcare,gpt-6.1-sol-healthcare,2,10,922000,standard
 gpt-6.1-sol-pro,OpenAI,GPT 6.1 Sol Pro,gpt-6.1-sol-pro,2,10,1050000,standard
 gpt-6.1-terra,OpenAI,GPT 6.1 Terra,gpt-6.1-terra,1,5,1050000,standard
+gpt-6.1-terra-healthcare,OpenAI,GPT 6.1 Terra Healthcare,gpt-6.1-terra-healthcare,1,5,922000,standard
 gpt-6.1-terra-pro,OpenAI,GPT 6.1 Terra Pro,gpt-6.1-terra-pro,1,5,1050000,standard
 gpt-6.1-terra-pro:batch,OpenAI,GPT 6.1 Terra Pro:Batch,gpt-6.1-terra-pro:batch,0.5,2.5,1050000,budget
 gpt-6.1-terra:batch,OpenAI,GPT 6.1 Terra:Batch,gpt-6.1-terra:batch,0.5,2.5,1050000,budget
@@ -1377,12 +1406,15 @@ gpt-6.2-astra-law,OpenAI,GPT 6.2 Astra Law,gpt-6.2-astra-law,8,40,922000,premium
 gpt-6.2-astra-pro,OpenAI,GPT 6.2 Astra Pro,gpt-6.2-astra-pro,8,40,1050000,premium
 gpt-6.2-astra-pro:batch,OpenAI,GPT 6.2 Astra Pro:Batch,gpt-6.2-astra-pro:batch,4,20,1050000,premium
 gpt-6.2-astra:batch,OpenAI,GPT 6.2 Astra:Batch,gpt-6.2-astra:batch,4,20,1050000,premium
+gpt-6.2-cyber,OpenAI,GPT 6.2 Cyber,gpt-6.2-cyber,40,200,1050000,premium
 gpt-6.2-sol,OpenAI,GPT 6.2 Sol,gpt-6.2-sol,2,10,1050000,standard
 gpt-6.2-sol-healthcare,OpenAI,GPT 6.2 Sol Healthcare,gpt-6.2-sol-healthcare,2,10,922000,standard
 gpt-6.2-sol-pro,OpenAI,GPT 6.2 Sol Pro,gpt-6.2-sol-pro,2,10,1050000,standard
 gpt-6.2-sol-pro:batch,OpenAI,GPT 6.2 Sol Pro:Batch,gpt-6.2-sol-pro:batch,1,5,1050000,standard
 gpt-6.2-sol:batch,OpenAI,GPT 6.2 Sol:Batch,gpt-6.2-sol:batch,1,5,1050000,standard
 gpt-6.3-astra,OpenAI,GPT 6.3 Astra,gpt-6.3-astra,8,40,1050000,premium
+gpt-6.3-astra-healthcare,OpenAI,GPT 6.3 Astra Healthcare,gpt-6.3-astra-healthcare,8,40,922000,premium
+gpt-6.3-astra-law,OpenAI,GPT 6.3 Astra Law,gpt-6.3-astra-law,8,40,922000,premium
 gpt-6.3-astra:batch,OpenAI,GPT 6.3 Astra:Batch,gpt-6.3-astra:batch,4,20,1050000,premium
 gpt-audio,OpenAI,OpenAI: GPT Audio,gpt-audio,2.5,10,128000,standard
 gpt-audio-mini,OpenAI,OpenAI: GPT Audio Mini,gpt-audio-mini,0.6,2.4,128000,budget
@@ -1683,6 +1715,8 @@ DeepSeek-V3,Together AI,DeepSeek V3,DeepSeek-V3,1.25,1.25,65536,budget
 DeepSeek-V4.1-Flash-1017,Together AI,DeepSeek V4.1 Flash 1017,DeepSeek-V4.1-Flash-1017,0.3,1.2,1048576,budget
 DeepSeek-V4.1-Flash-1017-fast,Together AI,DeepSeek V4.1 Flash 1017 Fast,DeepSeek-V4.1-Flash-1017-fast,0.6,2.4,1048576,budget
 DeepSeek-V4.1-Flash-1017-spot,Together AI,DeepSeek V4.1 Flash 1017 Spot,DeepSeek-V4.1-Flash-1017-spot,0.2,0.8,1048576,budget
+DeepSeek-V4.1-Flash-1214-fast,Together AI,DeepSeek V4.1 Flash 1214 Fast,DeepSeek-V4.1-Flash-1214-fast,0.48,1.92,1048576,budget
+DeepSeek-V4.1-Flash-1214-spot,Together AI,DeepSeek V4.1 Flash 1214 Spot,DeepSeek-V4.1-Flash-1214-spot,0.06,0.24,1048576,budget
 GLM-4.5-Air-FP8,Together AI,GLM 4.5 Air FP8,GLM-4.5-Air-FP8,0.2,1.1,128000,budget
 GLM-4.6,Together AI,GLM 4.6,GLM-4.6,0.5,2,200000,budget
 GLM-4.7,Together AI,GLM 4.7,GLM-4.7,0.4,1.75,200000,budget
@@ -1752,6 +1786,7 @@ grok-3-fast,Vercel,Grok 3 Fast,grok-3-fast,5,25,131072,premium
 jev,Vercel,Jev,jev,0.042,0,32000,budget
 jev-1.13.0,Vercel,Jev 1.13.0,jev-1.13.0,0.042,0,32000,budget
 jev-1.14.0,Vercel,Jev 1.14.0,jev-1.14.0,0.042,0,32000,budget
+jev-1.16.0,Vercel,Jev 1.16.0,jev-1.16.0,0.021,0,32000,budget
 kimi-k2,Vercel,Kimi K2,kimi-k2,0.55,2.2,131072,budget
 llama-3-70b,Vercel,Llama 3 70b,llama-3-70b,0.59,0.79,8192,budget
 llama-3-8b,Vercel,Llama 3 8b,llama-3-8b,0.05,0.08,8192,budget
@@ -1800,6 +1835,7 @@ Qwen3-14B-Instruct,Weights & Biases,Qwen3 14B Instruct,Qwen3-14B-Instruct,0.05,0
 Qwen3-235B-A22B-Instruct-2507,Weights & Biases,Qwen3 235B A22B Instruct 2507,Qwen3-235B-A22B-Instruct-2507,0.09,0.55,262144,premium
 Qwen3-235B-A22B-Thinking-2507,Weights & Biases,Qwen3 235B A22B Thinking 2507,Qwen3-235B-A22B-Thinking-2507,0.3,2.9,262144,premium
 Qwen3-Coder-480B-A35B-Instruct,Weights & Biases,Qwen3 Coder 480B A35B Instruct,Qwen3-Coder-480B-A35B-Instruct,0.4,1.6,262144,premium
+Qwen4-35B-A3B,Weights & Biases,Qwen4 35B A3B,Qwen4-35B-A3B,0.06,0.36,1048576,budget
 granite-4.1-8b,Weights & Biases,Granite 4.1 8b,granite-4.1-8b,0.06,0.25,131072,budget
 granite-4.2-8b,Weights & Biases,Granite 4.2 8b,granite-4.2-8b,0.06,0.25,128000,budget
 glm-4-32b-0414-128k,Zhipu AI,Glm 4 32b 0414 128k,glm-4-32b-0414-128k,0.1,0.1,128000,budget
