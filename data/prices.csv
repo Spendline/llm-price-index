@@ -1084,7 +1084,7 @@ minimax-m1,MiniMax,Minimax M1,minimax-m1,0.55,2.2,1000000,budget
 minimax-m2-her,MiniMax,Minimax M2 Her,minimax-m2-her,0.3,1.2,65536,budget
 minimax-m2.7,MiniMax,Minimax M2.7,minimax-m2.7,0.6,1.8,204800,budget
 minimax-m3,MiniMax,Minimax M3,minimax-m3,0.3,1.2,1048576,budget
-minimax-m3.1-flash,MiniMax,Minimax M3.1 Flash,minimax-m3.1-flash,0.15,0.6,1048576,budget
+minimax-m3.1-flash,MiniMax,Minimax M3.1 Flash,minimax-m3.1-flash,0.075,0.3,1048576,budget
 minimax-m3:batch,MiniMax,Minimax M3:Batch,minimax-m3:batch,0.224,0.88,524288,budget
 minimax-m4,MiniMax,Minimax M4,minimax-m4,0.8,3.1,1000000,budget
 codestral-2405,Mistral,Codestral 2405,codestral-2405,1,3,32000,standard

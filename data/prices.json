@@ -1,5 +1,5 @@
 {
-  "source_last_updated": "2026-12-23",
+  "source_last_updated": "2026-12-24",
   "model_count": 1926,
   "models": [
     {
@@ -10857,8 +10857,8 @@
       "provider": "MiniMax",
       "name": "Minimax M3.1 Flash",
       "api_model_id": "minimax-m3.1-flash",
-      "input_usd_per_million_tokens": 0.15,
-      "output_usd_per_million_tokens": 0.6,
+      "input_usd_per_million_tokens": 0.075,
+      "output_usd_per_million_tokens": 0.3,
       "context_window": 1048576,
       "tier": "budget"
     },
