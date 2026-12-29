@@ -1,6 +1,6 @@
 {
-  "source_last_updated": "2026-12-27",
-  "model_count": 1926,
+  "source_last_updated": "2026-12-28",
+  "model_count": 1932,
   "models": [
     {
       "id": "ai21.j2-mid-v1",
@@ -5513,6 +5513,26 @@
       "tier": "standard"
     },
     {
+      "id": "glm-5p4",
+      "provider": "Fireworks AI",
+      "name": "Glm 5p4",
+      "api_model_id": "glm-5p4",
+      "input_usd_per_million_tokens": 1.4,
+      "output_usd_per_million_tokens": 4.4,
+      "context_window": 1048576,
+      "tier": "standard"
+    },
+    {
+      "id": "glm-5p4-spot",
+      "provider": "Fireworks AI",
+      "name": "Glm 5p4 Spot",
+      "api_model_id": "glm-5p4-spot",
+      "input_usd_per_million_tokens": 0.7,
+      "output_usd_per_million_tokens": 2.2,
+      "context_window": 1048576,
+      "tier": "budget"
+    },
+    {
       "id": "glm-fast-latest",
       "provider": "Fireworks AI",
       "name": "Glm Fast Latest",
@@ -5579,6 +5599,16 @@
       "api_model_id": "hy4-flash-spot",
       "input_usd_per_million_tokens": 0.035,
       "output_usd_per_million_tokens": 0.141,
+      "context_window": 524288,
+      "tier": "budget"
+    },
+    {
+      "id": "hy4p1-flash",
+      "provider": "Fireworks AI",
+      "name": "Hy4p1 Flash",
+      "api_model_id": "hy4p1-flash",
+      "input_usd_per_million_tokens": 0.07,
+      "output_usd_per_million_tokens": 0.281,
       "context_window": 524288,
       "tier": "budget"
     },
@@ -8207,8 +8237,8 @@
       "provider": "Google",
       "name": "Google: Gemini 2.5 Pro",
       "api_model_id": "gemini-2.5-pro",
-      "input_usd_per_million_tokens": 1.25,
-      "output_usd_per_million_tokens": 10,
+      "input_usd_per_million_tokens": 0.75,
+      "output_usd_per_million_tokens": 3.75,
       "context_window": 1048576,
       "tier": "standard"
     },
@@ -9259,6 +9289,16 @@
       "api_model_id": "gemini-4-neon-cyber-permissive",
       "input_usd_per_million_tokens": 3,
       "output_usd_per_million_tokens": 15,
+      "context_window": 1048576,
+      "tier": "standard"
+    },
+    {
+      "id": "gemini-helium-cyber-permissive",
+      "provider": "Google Vertex AI",
+      "name": "Gemini Helium Cyber Permissive",
+      "api_model_id": "gemini-helium-cyber-permissive",
+      "input_usd_per_million_tokens": 1.5,
+      "output_usd_per_million_tokens": 7.5,
       "context_window": 1048576,
       "tier": "standard"
     },
@@ -13707,8 +13747,8 @@
       "provider": "OpenAI",
       "name": "GPT-5.6 Sol",
       "api_model_id": "gpt-5.6-sol",
-      "input_usd_per_million_tokens": 4,
-      "output_usd_per_million_tokens": 20,
+      "input_usd_per_million_tokens": 5,
+      "output_usd_per_million_tokens": 30,
       "context_window": 400000,
       "tier": "premium"
     },
@@ -16320,6 +16360,26 @@
       "input_usd_per_million_tokens": 0.7,
       "output_usd_per_million_tokens": 2.8,
       "context_window": 16384,
+      "tier": "budget"
+    },
+    {
+      "id": "guardian-1-decider",
+      "provider": "Perplexity",
+      "name": "Guardian 1 Decider",
+      "api_model_id": "guardian-1-decider",
+      "input_usd_per_million_tokens": 0.02,
+      "output_usd_per_million_tokens": 0,
+      "context_window": 262144,
+      "tier": "budget"
+    },
+    {
+      "id": "hydra-1-flash",
+      "provider": "Perplexity",
+      "name": "Hydra 1 Flash",
+      "api_model_id": "hydra-1-flash",
+      "input_usd_per_million_tokens": 0.15,
+      "output_usd_per_million_tokens": 0.5,
+      "context_window": 1048576,
       "tier": "budget"
     },
     {

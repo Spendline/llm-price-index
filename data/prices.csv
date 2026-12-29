@@ -550,6 +550,8 @@ glm-5p3-flex-spot,Fireworks AI,Glm 5p3 Flex Spot,glm-5p3-flex-spot,0.35,1.1,1048
 glm-5p3-spot,Fireworks AI,Glm 5p3 Spot,glm-5p3-spot,0.98,3.08,1048576,standard
 glm-5p3-us,Fireworks AI,Glm 5p3 Us,glm-5p3-us,2.1,6.6,1048576,standard
 glm-5p3-us-spot,Fireworks AI,Glm 5p3 Us Spot,glm-5p3-us-spot,1.05,3.3,1048576,standard
+glm-5p4,Fireworks AI,Glm 5p4,glm-5p4,1.4,4.4,1048576,standard
+glm-5p4-spot,Fireworks AI,Glm 5p4 Spot,glm-5p4-spot,0.7,2.2,1048576,budget
 glm-fast-latest,Fireworks AI,Glm Fast Latest,glm-fast-latest,2.1,6.6,1048576,standard
 gpt-oss-safeguard-120b,Fireworks AI,GPT Oss Safeguard 120b,gpt-oss-safeguard-120b,1.2,1.2,131072,budget
 gte-base,Fireworks AI,Gte Base,gte-base,0.008,0,512,budget
@@ -557,6 +559,7 @@ gte-large,Fireworks AI,Gte Large,gte-large,0.016,0,512,budget
 hermes-2-pro-mistral-7b,Fireworks AI,Hermes 2 Pro Mistral 7b,hermes-2-pro-mistral-7b,0.2,0.2,32768,budget
 hy4-flash,Fireworks AI,Hy4 Flash,hy4-flash,0.07,0.281,524288,budget
 hy4-flash-spot,Fireworks AI,Hy4 Flash Spot,hy4-flash-spot,0.035,0.141,524288,budget
+hy4p1-flash,Fireworks AI,Hy4p1 Flash,hy4p1-flash,0.07,0.281,524288,budget
 inkling,Fireworks AI,Inkling,inkling,1,4.05,1048576,standard
 inkling-2-mini,Fireworks AI,Inkling 2 Mini,inkling-2-mini,0.15,0.5,1040000,budget
 inkling-2-mini-spot,Fireworks AI,Inkling 2 Mini Spot,inkling-2-mini-spot,0.075,0.25,1048576,budget
@@ -819,7 +822,7 @@ gemini-2.5-flash-lite-preview-09-2025,Google,Google: Gemini 2.5 Flash Lite Previ
 gemini-2.5-flash-preview-04-17,Google,Gemini 2.5 Flash Preview 04 17,gemini-2.5-flash-preview-04-17,0.15,0.6,1048576,budget
 gemini-2.5-flash-preview-05-20,Google,Gemini 2.5 Flash Preview 05 20,gemini-2.5-flash-preview-05-20,0.3,2.5,1048576,budget
 gemini-2.5-flash-preview-09-2025,Google,Gemini 2.5 Flash Preview 09 2025,gemini-2.5-flash-preview-09-2025,0.3,2.5,1048576,budget
-gemini-2.5-pro,Google,Google: Gemini 2.5 Pro,gemini-2.5-pro,1.25,10,1048576,standard
+gemini-2.5-pro,Google,Google: Gemini 2.5 Pro,gemini-2.5-pro,0.75,3.75,1048576,standard
 gemini-2.5-pro-exp-03-25,Google,Gemini 2.5 Pro Exp 03 25,gemini-2.5-pro-exp-03-25,1.25,10,1048576,standard
 gemini-2.5-pro-preview,Google,Google: Gemini 2.5 Pro Preview 06-05,gemini-2.5-pro-preview,1.25,10,1048576,standard
 gemini-2.5-pro-preview-03-25,Google,Gemini 2.5 Pro Preview 03 25,gemini-2.5-pro-preview-03-25,1.25,10,1048576,standard
@@ -925,6 +928,7 @@ gemini-3.5-transcribe-preview,Google Vertex AI,Gemini 3.5 Transcribe Preview,gem
 gemini-4-argon-cyber-permissive,Google Vertex AI,Gemini 4 Argon Cyber Permissive,gemini-4-argon-cyber-permissive,4,20,1048576,premium
 gemini-4-carbon-cyber-permissive,Google Vertex AI,Gemini 4 Carbon Cyber Permissive,gemini-4-carbon-cyber-permissive,4,20,1048576,premium
 gemini-4-neon-cyber-permissive,Google Vertex AI,Gemini 4 Neon Cyber Permissive,gemini-4-neon-cyber-permissive,3,15,1048576,standard
+gemini-helium-cyber-permissive,Google Vertex AI,Gemini Helium Cyber Permissive,gemini-helium-cyber-permissive,1.5,7.5,1048576,standard
 gemini-omni-1.1-flash-preview,Google Vertex AI,Gemini Omni 1.1 Flash Preview,gemini-omni-1.1-flash-preview,1.5,9,57920,standard
 gemini-robotics-er-2,Google Vertex AI,Gemini Robotics Er 2,gemini-robotics-er-2,1,5,128000,standard
 gemma-4-26b-a4b-it-maas,Google Vertex AI,Gemma 4 26b A4b It Maas,gemma-4-26b-a4b-it-maas,0.15,0.6,256000,budget
@@ -1369,7 +1373,7 @@ gpt-5.6-cyber,OpenAI,GPT 5.6 Cyber,gpt-5.6-cyber,12.5,75,400000,premium
 gpt-5.6-luna,OpenAI,GPT-5.6 Luna,gpt-5.6-luna,0.2,1.2,400000,budget
 gpt-5.6-luna-pro,OpenAI,GPT 5.6 Luna Pro,gpt-5.6-luna-pro,0.2,1.2,1050000,budget
 gpt-5.6-luna-pro:batch,OpenAI,GPT 5.6 Luna Pro:Batch,gpt-5.6-luna-pro:batch,0.1,0.6,1050000,budget
-gpt-5.6-sol,OpenAI,GPT-5.6 Sol,gpt-5.6-sol,4,20,400000,premium
+gpt-5.6-sol,OpenAI,GPT-5.6 Sol,gpt-5.6-sol,5,30,400000,premium
 gpt-5.6-sol-pro,OpenAI,GPT 5.6 Sol Pro,gpt-5.6-sol-pro,2,10,1050000,premium
 gpt-5.6-sol-pro:batch,OpenAI,GPT 5.6 Sol Pro:Batch,gpt-5.6-sol-pro:batch,1,5,1050000,standard
 gpt-5.6-terra,OpenAI,GPT-5.6 Terra,gpt-5.6-terra,2,12,400000,standard
@@ -1631,6 +1635,8 @@ xai.grok-4.20-reasoning,Oracle Cloud,Xai.Grok 4.20 Reasoning,xai.grok-4.20-reaso
 xai.grok-code-fast-1,Oracle Cloud,Xai.Grok Code Fast 1,xai.grok-code-fast-1,5,25,131072,premium
 codellama-34b-instruct,Perplexity,Codellama 34b Instruct,codellama-34b-instruct,0.35,1.4,16384,budget
 codellama-70b-instruct,Perplexity,Codellama 70b Instruct,codellama-70b-instruct,0.7,2.8,16384,budget
+guardian-1-decider,Perplexity,Guardian 1 Decider,guardian-1-decider,0.02,0,262144,budget
+hydra-1-flash,Perplexity,Hydra 1 Flash,hydra-1-flash,0.15,0.5,1048576,budget
 llama-3.1-sonar-huge-128k-online,Perplexity,Llama 3.1 Sonar Huge 128k Online,llama-3.1-sonar-huge-128k-online,5,5,127072,standard
 llama-3.1-sonar-large-128k-chat,Perplexity,Llama 3.1 Sonar Large 128k Chat,llama-3.1-sonar-large-128k-chat,1,1,131072,budget
 llama-3.1-sonar-large-128k-online,Perplexity,Llama 3.1 Sonar Large 128k Online,llama-3.1-sonar-large-128k-online,1,1,127072,budget
