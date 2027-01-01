@@ -822,7 +822,7 @@ gemini-2.5-flash-lite-preview-09-2025,Google,Google: Gemini 2.5 Flash Lite Previ
 gemini-2.5-flash-preview-04-17,Google,Gemini 2.5 Flash Preview 04 17,gemini-2.5-flash-preview-04-17,0.15,0.6,1048576,budget
 gemini-2.5-flash-preview-05-20,Google,Gemini 2.5 Flash Preview 05 20,gemini-2.5-flash-preview-05-20,0.3,2.5,1048576,budget
 gemini-2.5-flash-preview-09-2025,Google,Gemini 2.5 Flash Preview 09 2025,gemini-2.5-flash-preview-09-2025,0.3,2.5,1048576,budget
-gemini-2.5-pro,Google,Google: Gemini 2.5 Pro,gemini-2.5-pro,0.75,3.75,1048576,standard
+gemini-2.5-pro,Google,Google: Gemini 2.5 Pro,gemini-2.5-pro,1.5,7.5,1048576,standard
 gemini-2.5-pro-exp-03-25,Google,Gemini 2.5 Pro Exp 03 25,gemini-2.5-pro-exp-03-25,1.25,10,1048576,standard
 gemini-2.5-pro-preview,Google,Google: Gemini 2.5 Pro Preview 06-05,gemini-2.5-pro-preview,1.25,10,1048576,standard
 gemini-2.5-pro-preview-03-25,Google,Gemini 2.5 Pro Preview 03 25,gemini-2.5-pro-preview-03-25,1.25,10,1048576,standard
@@ -843,10 +843,10 @@ gemini-3.5-flash:batch,Google,Gemini 3.5 Flash:Batch,gemini-3.5-flash:batch,0.75
 gemini-3.5-live-translate-preview,Google,Gemini 3.5 Live Translate Preview,gemini-3.5-live-translate-preview,3.5,21,128000,premium
 gemini-3.5-transcribe,Google,Gemini 3.5 Transcribe,gemini-3.5-transcribe,0,12,128000,standard
 gemini-3.5-transcribe-live,Google,Gemini 3.5 Transcribe Live,gemini-3.5-transcribe-live,0,21,128000,premium
-gemini-3.6-flash,Google,Google: Gemini 3.6 Flash,gemini-3.6-flash,0.75,3.75,1048576,standard
+gemini-3.6-flash,Google,Google: Gemini 3.6 Flash,gemini-3.6-flash,1.5,7.5,1048576,standard
 gemini-3.7-flash,Google,Gemini 3.7 Flash,gemini-3.7-flash,0.75,3.75,1048576,budget
 gemini-3.7-flash:batch,Google,Gemini 3.7 Flash:Batch,gemini-3.7-flash:batch,0.375,1.875,1048576,budget
-gemini-3.8-flash,Google,Gemini 3.8 Flash,gemini-3.8-flash,0.75,3.75,1048576,standard
+gemini-3.8-flash,Google,Gemini 3.8 Flash,gemini-3.8-flash,1.5,7.5,1048576,standard
 gemini-3.8-flash-cyber,Google,Gemini 3.8 Flash Cyber,gemini-3.8-flash-cyber,1.5,7.5,1048576,standard
 gemini-3.8-flash:batch,Google,Gemini 3.8 Flash:Batch,gemini-3.8-flash:batch,0.375,1.875,1048576,budget
 gemini-3.8-live,Google,Gemini 3.8 Live,gemini-3.8-live,0.75,4.5,131072,standard

@@ -1,5 +1,5 @@
 {
-  "source_last_updated": "2026-12-30",
+  "source_last_updated": "2026-12-31",
   "model_count": 1932,
   "models": [
     {
@@ -8237,8 +8237,8 @@
       "provider": "Google",
       "name": "Google: Gemini 2.5 Pro",
       "api_model_id": "gemini-2.5-pro",
-      "input_usd_per_million_tokens": 0.75,
-      "output_usd_per_million_tokens": 3.75,
+      "input_usd_per_million_tokens": 1.5,
+      "output_usd_per_million_tokens": 7.5,
       "context_window": 1048576,
       "tier": "standard"
     },
@@ -8447,8 +8447,8 @@
       "provider": "Google",
       "name": "Google: Gemini 3.6 Flash",
       "api_model_id": "gemini-3.6-flash",
-      "input_usd_per_million_tokens": 0.75,
-      "output_usd_per_million_tokens": 3.75,
+      "input_usd_per_million_tokens": 1.5,
+      "output_usd_per_million_tokens": 7.5,
       "context_window": 1048576,
       "tier": "standard"
     },
@@ -8477,8 +8477,8 @@
       "provider": "Google",
       "name": "Gemini 3.8 Flash",
       "api_model_id": "gemini-3.8-flash",
-      "input_usd_per_million_tokens": 0.75,
-      "output_usd_per_million_tokens": 3.75,
+      "input_usd_per_million_tokens": 1.5,
+      "output_usd_per_million_tokens": 7.5,
       "context_window": 1048576,
       "tier": "standard"
     },
