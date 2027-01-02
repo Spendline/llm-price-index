@@ -233,7 +233,7 @@ gpt-5.1-codex-mini-2025-11-13,Azure,GPT 5.1 Codex Mini 2025 11 13,gpt-5.1-codex-
 gpt-5.3-chat,Azure,GPT 5.3 Chat,gpt-5.3-chat,1.925,15.4,128000,standard
 gpt-5.5-2026-04-24,Azure,GPT 5.5 2026 04 24,gpt-5.5-2026-04-24,5.5,33,1050000,premium
 gpt-5.6-luna-2026-07-09,Azure,GPT 5.6 Luna 2026 07 09,gpt-5.6-luna-2026-07-09,0.2,1.2,922000,budget
-gpt-5.6-sol-2026-07-09,Azure,GPT 5.6 Sol 2026 07 09,gpt-5.6-sol-2026-07-09,4,20,922000,premium
+gpt-5.6-sol-2026-07-09,Azure,GPT 5.6 Sol 2026 07 09,gpt-5.6-sol-2026-07-09,5,30,922000,premium
 gpt-5.6-terra-2026-07-09,Azure,GPT 5.6 Terra 2026 07 09,gpt-5.6-terra-2026-07-09,2,12,922000,standard
 gpt-6-astra-2026-09-03,Azure,GPT 6 Astra 2026 09 03,gpt-6-astra-2026-09-03,10,50,922000,premium
 gpt-6-luna-2026-09-22,Azure,GPT 6 Luna 2026 09 22,gpt-6-luna-2026-09-22,0.1,0.5,922000,budget
@@ -299,8 +299,8 @@ databricks-gemini-3-1-pro,Databricks,Databricks Gemini 3 1 Pro,databricks-gemini
 databricks-gemini-3-5-flash,Databricks,Databricks Gemini 3 5 Flash,databricks-gemini-3-5-flash,1.875,11.25,1048576,standard
 databricks-gemini-3-5-flash-lite,Databricks,Databricks Gemini 3 5 Flash Lite,databricks-gemini-3-5-flash-lite,0.375,3.125,1048576,budget
 databricks-gemini-3-6-flash,Databricks,Databricks Gemini 3 6 Flash,databricks-gemini-3-6-flash,0.75,3.75,1048576,standard
-databricks-gemini-3-7-flash,Databricks,Databricks Gemini 3 7 Flash,databricks-gemini-3-7-flash,0.75,3.75,1048576,standard
-databricks-gemini-3-8-flash,Databricks,Databricks Gemini 3 8 Flash,databricks-gemini-3-8-flash,0.75,3.75,1048576,standard
+databricks-gemini-3-7-flash,Databricks,Databricks Gemini 3 7 Flash,databricks-gemini-3-7-flash,1.5,7.5,1048576,standard
+databricks-gemini-3-8-flash,Databricks,Databricks Gemini 3 8 Flash,databricks-gemini-3-8-flash,1.5,7.5,1048576,standard
 databricks-gemini-3-flash,Databricks,Databricks Gemini 3 Flash,databricks-gemini-3-flash,0.625,3.75,1048576,standard
 databricks-gemini-3-pro,Databricks,Databricks Gemini 3 Pro,databricks-gemini-3-pro,2.5,15,1048576,standard
 databricks-gemini-4-argon,Databricks,Databricks Gemini 4 Argon,databricks-gemini-4-argon,5,25,1048576,standard
@@ -364,7 +364,7 @@ system.ai.gpt-6-2-astra,Databricks,System.Ai.GPT 6 2 Astra,system.ai.gpt-6-2-ast
 system.ai.gpt-6-2-sol,Databricks,System.Ai.GPT 6 2 Sol,system.ai.gpt-6-2-sol,2,10,922000,standard
 system.ai.gpt-6-3-astra,Databricks,System.Ai.GPT 6 3 Astra,system.ai.gpt-6-3-astra,8,40,922000,premium
 system.ai.kimi-k3,Databricks,System.Ai.Kimi K3,system.ai.kimi-k3,3,15,1000000,standard
-system.ai.typesafeai-jev-1-16-0,Databricks,System.Ai.Typesafeai Jev 1 16 0,system.ai.typesafeai-jev-1-16-0,0.021,0,128000,budget
+system.ai.typesafeai-jev-1-16-0,Databricks,System.Ai.Typesafeai Jev 1 16 0,system.ai.typesafeai-jev-1-16-0,0.042,0,128000,budget
 DeepSeek-R1-0528-Turbo,DeepInfra,DeepSeek R1 0528 Turbo,DeepSeek-R1-0528-Turbo,1,3,32768,standard
 DeepSeek-R1-Turbo,DeepInfra,DeepSeek R1 Turbo,DeepSeek-R1-Turbo,1,3,40960,standard
 Hermes-3-Llama-3.1-405B,DeepInfra,Hermes 3 Llama 3.1 405B,Hermes-3-Llama-3.1-405B,1,1,131072,budget
@@ -1088,7 +1088,7 @@ minimax-m1,MiniMax,Minimax M1,minimax-m1,0.55,2.2,1000000,budget
 minimax-m2-her,MiniMax,Minimax M2 Her,minimax-m2-her,0.3,1.2,65536,budget
 minimax-m2.7,MiniMax,Minimax M2.7,minimax-m2.7,0.6,1.8,204800,budget
 minimax-m3,MiniMax,Minimax M3,minimax-m3,0.3,1.2,1048576,budget
-minimax-m3.1-flash,MiniMax,Minimax M3.1 Flash,minimax-m3.1-flash,0.075,0.3,1048576,budget
+minimax-m3.1-flash,MiniMax,Minimax M3.1 Flash,minimax-m3.1-flash,0.15,0.6,1048576,budget
 minimax-m3:batch,MiniMax,Minimax M3:Batch,minimax-m3:batch,0.224,0.88,524288,budget
 minimax-m4,MiniMax,Minimax M4,minimax-m4,0.8,3.1,1000000,budget
 codestral-2405,Mistral,Codestral 2405,codestral-2405,1,3,32000,standard
@@ -1792,7 +1792,7 @@ grok-3-fast,Vercel,Grok 3 Fast,grok-3-fast,5,25,131072,premium
 jev,Vercel,Jev,jev,0.042,0,32000,budget
 jev-1.13.0,Vercel,Jev 1.13.0,jev-1.13.0,0.042,0,32000,budget
 jev-1.14.0,Vercel,Jev 1.14.0,jev-1.14.0,0.042,0,32000,budget
-jev-1.16.0,Vercel,Jev 1.16.0,jev-1.16.0,0.021,0,32000,budget
+jev-1.16.0,Vercel,Jev 1.16.0,jev-1.16.0,0.042,0,32000,budget
 kimi-k2,Vercel,Kimi K2,kimi-k2,0.55,2.2,131072,budget
 llama-3-70b,Vercel,Llama 3 70b,llama-3-70b,0.59,0.79,8192,budget
 llama-3-8b,Vercel,Llama 3 8b,llama-3-8b,0.05,0.08,8192,budget
